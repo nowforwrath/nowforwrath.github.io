@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.11.28.00"
+    "contentVersion": "2026.12.02.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -9186,7 +9186,7 @@
         "unavailableWith": [
           "Grogu"
         ],
-        "factions": [1, 2, 4, 5, 8]
+        "factions": [8]
       },
       {
         "id": 22661,
@@ -11170,7 +11170,36 @@
         "exhausts": null,
         "unique": false,
         "ttsName": "Offensive Stance",
-        "availableIn": []
+        "availableIn": [
+          "3",
+          "4",
+          "20",
+          "41",
+          "46",
+          "47",
+          "49",
+          "73",
+          "74",
+          "764",
+          "4551",
+          "13582",
+          "15014",
+          "19108",
+          "19109",
+          "29671",
+          "31842",
+          "31843",
+          "32593",
+          "33575",
+          "33769",
+          "33776",
+          "33777",
+          "33791",
+          "33792",
+          "33793",
+          "33794",
+          "36283"
+        ]
       },
       {
         "id": 129,
@@ -13459,7 +13488,36 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [],
+        "availableIn": [
+          "3",
+          "4",
+          "20",
+          "41",
+          "46",
+          "47",
+          "49",
+          "73",
+          "74",
+          "764",
+          "4551",
+          "13582",
+          "15014",
+          "19108",
+          "19109",
+          "29671",
+          "31842",
+          "31843",
+          "32593",
+          "33575",
+          "33769",
+          "33776",
+          "33777",
+          "33791",
+          "33792",
+          "33793",
+          "33794",
+          "36283"
+        ],
         "addProperties": [
           [
             {
@@ -30474,6 +30532,18 @@
           "description": "Narrative status from Liberate the System Turning Point loss."
         },
         {
+          "id": "jury-rigged-weapons",
+          "effectTypeId": "definingTrait",
+          "name": "Jury Rigged Weapons",
+          "description": "The first time this unit attacks, during Form Attack Pool, choose 1 Attack Pool and upgrade all its attack dice. After the attack, roll 4 black attack; suffer 1 Wound per hit/crit."
+        },
+        {
+          "id": "infamous-reputation",
+          "effectTypeId": "definingTrait",
+          "name": "Infamous Reputation",
+          "description": "Increase the SP cost of Active Recruiting by 1. (Scorched Earth loss: Paragon also gains Demoralize 1; Request Assistance and Heroic Intervention cost +1 SP.)"
+        },
+        {
           "id": "resilient",
           "effectTypeId": "commendation",
           "name": "Resilient",
@@ -32688,6 +32758,518 @@
               "name": "Hemmed In",
               "description": "During Issue Orders, if this unit is the nominated Commander, issue 1 fewer Order from Command Cards (minimum 1). When a unit in your army is issued an Order, it gains 1 Aim or 1 Dodge. Resolves after 2 games.",
               "actId": "hold-at-all-costs"
+            }
+          ]
+        },
+        {
+          "id": "claim-jumper",
+          "name": "Claim Jumper",
+          "narrative": "Enemy forces have discovered a deposit of valuable ore, used in a powerful station they are developing. Luckily, your agents have discovered this information before your adversaries have garnered enough of the resource to complete their goals. The time has come to take what is yours!",
+          "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/claim-jumper.png?version=8",
+          "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/claim-jumper-flavor.png?version=8",
+          "objectives": [
+            {
+              "id": "geological-testing",
+              "name": "Geological Testing",
+              "description": "Once per Round, at end of an allied Corps unit's Activation, may place a Geological Sounding (Advantage) within Range 1/2 of its leader, not within Range 2 of another Sounding or a battlefield edge. End of game: 2+ Soundings → progress once; 4+ → again. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Per progression, choose a different Corps unit; each gains 2 XP.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/geological-testing-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/geological-testing-2.jpg?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lab-work",
+              "name": "Lab Work",
+              "description": "Setup: 2 Trooper units gain a Sample (Asset); Troopers have Claim Sample. End of each Round: token if 1+ units with a Sample are contesting a POI. Post-game: 3+ tokens → progress once; 5+ → again. Complete at 4 progress.",
+              "completionRequired": 4,
+              "rewardDescription": "Per progression: gain 1 SP and choose a different non-Corps unit; it gains 1 XP.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/lab-work-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/lab-work-2.jpg?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 1
+                  }
+                ],
+                "resourcePiecesPerProgression": [
+                  {
+                    "type": "awardResource",
+                    "resourceId": "supplyPoints",
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "territorial-dispute",
+              "name": "Territorial Dispute",
+              "description": "End of each Round: token if you have more units in Contested Territory than your opponent; another if you have more units in enemy Territory than they have in their friendly Territory. Post-game: 3+ tokens → progress once; 5+ → again. Complete at 4 progress.",
+              "completionRequired": 4,
+              "rewardDescription": "Per progression, choose a different Commander or Operative unit; it gains 1 XP and makes a free Supplies and Provisions Aid Request.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/territorial-dispute-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/territorial-dispute-2.jpg?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "climax": {
+            "id": "stake-your-claim",
+            "name": "Stake Your Claim",
+            "briefing": "After weeks of testing, searching, and claiming territory, the source of the material has been found. This will be the final battle. Danger still lurks, dig sites don't react well to a battle raging over them, and rumblings can be heard from deep in the planet's core.",
+            "specialRules": "Place 5 Dig Sites (POI) as shown on the map. Story Arc player is Blue; opponent is Red. End of each Round: for each Dig Site with no Rubble, roll 3 black attack; per hit/crit add 1 Rubble, and per Rubble each player picks a different allied unit contesting it to suffer 1 Wound. From Round 2 End Phase: 1 VP per Secured Dig Site with no Rubble; most Dig Sites Secured in Contested Territory scores 1 more. Troopers have Clear Rubble (remove 1 Rubble within Range 1/2).",
+            "secondaryObjectives": "From Round 2 End Phase: 1 VP if allied Commander or Operative units contest 1+ Secured, Rubble-free Dig Sites outside friendly Territory; 1 more VP if one is in enemy Territory.",
+            "advantages": "Red: up to 2 Troopers gain Personal Protective Equipment (ignore Wounds from Special Rules); Troopers have Claim Personal Protective Equipment. Blue: up to 2 Troopers gain Digging Equipment (Clear Rubble as a free card action); Troopers have Claim Digging Equipment.",
+            "victoryRewardDescription": "3 units: +1 XP or clear Setbacks. Paragon gains Empowered Armaments; clear Jury Rigged Weapons.",
+            "lossRewardDescription": "Roll 5 red defense; per Block: a different unit +2 XP or remove 1 Setback. Paragon gains Jury Rigged Weapons.",
+            "lossDieFace": "block",
+            "victoryClearsStatus": "jury-rigged-weapons",
+            "lossAppliesStatus": "jury-rigged-weapons",
+            "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/claim-jumper-tp-1.jpg?version=8",
+            "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/claim-jumper-tp-2.jpg?version=8",
+            "rewards": {
+              "victory": {
+                "maxUnits": 3,
+                "unitOptions": [
+                  {
+                    "id": "unit-xp",
+                    "label": "+1 XP",
+                    "requiresEntry": true,
+                    "pieces": [
+                      {
+                        "type": "grantExperience",
+                        "amount": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "unit-clear",
+                    "label": "Clear all Setbacks",
+                    "requiresEntry": true,
+                    "requiresHasEffectTypeId": "setback",
+                    "pieces": [
+                      {
+                        "type": "removeEntryEffects",
+                        "effectTypeId": "setback",
+                        "count": "all"
+                      }
+                    ]
+                  }
+                ],
+                "keywordChoices": [
+                  "Empowered Armaments"
+                ]
+              },
+              "loss": {
+                "dice": {
+                  "kind": "defense",
+                  "color": "red",
+                  "count": 5,
+                  "successFace": "block"
+                },
+                "unitOptions": [
+                  {
+                    "id": "unit-xp",
+                    "label": "+2 XP",
+                    "requiresEntry": true,
+                    "pieces": [
+                      {
+                        "type": "grantExperience",
+                        "amount": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "unit-clear",
+                    "label": "Remove 1 Setback",
+                    "requiresEntry": true,
+                    "requiresHasEffectTypeId": "setback",
+                    "pieces": [
+                      {
+                        "type": "removeEntryEffects",
+                        "effectTypeId": "setback",
+                        "count": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "unlockClimaxWhen": {
+            "objectivesCompletedAtLeast": 2
+          },
+          "mustPlayClimaxWhen": {
+            "objectivesCompletedAtLeast": 3
+          },
+          "unitEffects": [
+            {
+              "id": "rock-hound",
+              "effectTypeId": "commendation",
+              "name": "Rock Hound",
+              "description": "While this unit has Cover, increase that Cover by 1. This unit may reroll up to 2 dice in its Cover Pool.",
+              "actId": "claim-jumper"
+            },
+            {
+              "id": "played-out",
+              "effectTypeId": "setback",
+              "name": "Played Out",
+              "description": "During the Post-Battle Sequence, before spending XP, roll 1 red defense die per XP this unit gained this battle. Each Blank reduces the XP gained by 1.",
+              "actId": "claim-jumper"
+            },
+            {
+              "id": "down-on-their-luck",
+              "effectTypeId": "definingTrait",
+              "name": "Down on Their Luck",
+              "description": "When this unit defends, during Roll Defense Dice, reroll 1 Block result, if able. Resolves after 2 games.",
+              "actId": "claim-jumper"
+            }
+          ]
+        },
+        {
+          "id": "rescue-mission",
+          "name": "Rescue Mission",
+          "narrative": "You've been sent to investigate a distant, little-known system. It would benefit your faction to have a presence there, but everyone sent to investigate in the past has gone missing, so an enemy presence in the area is suspected. Recently, another expeditionary force led by a high-profile commander has disappeared. You must follow behind them, find out what's been causing these groups to go missing, and rescue any survivors.",
+          "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/rescue-mission.jpg?version=8",
+          "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/rescue-mission-flavor.jpg?version=8",
+          "objectives": [
+            {
+              "id": "last-known-location",
+              "name": "Last Known Location",
+              "description": "Allied units have Scan for Survivors (place a Scan Area (Advantage) in base contact, not within Range 2 of another Scan Area or a battlefield edge). Token per Scan Area placed. Post-game: 2+ tokens → progress once; 5+ → again. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Draw Order tokens equal to progressions; matching units gain 2 XP each. A unit may only be chosen once per game.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/last-known-location-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/last-known-location-2.jpg?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "establish-contact",
+              "name": "Establish Contact",
+              "description": "Within Range 2 of 2 battlefield edges, non-Special Forces units have Deploy Signal Booster (card action) and Special Forces have it as a free card action. Progress if 2+ allied Signal Boosters are not within Range 2 of another; again if 4 are. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Per progression: choose a unit; clear all Setbacks, or +2 XP if it had none. A unit may only be chosen once per game.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/establish-contact-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/establish-contact-2.jpg?version=8",
+              "rewards": {
+                "kind": "chooseOnePerProgression",
+                "options": [
+                  {
+                    "id": "clear-setbacks",
+                    "label": "Clear all Setbacks",
+                    "requiresEntry": true,
+                    "requiresHasEffectTypeId": "setback",
+                    "pieces": [
+                      {
+                        "type": "removeEntryEffects",
+                        "effectTypeId": "setback",
+                        "count": "all"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "xp",
+                    "label": "+2 XP (if no Setbacks)",
+                    "requiresEntry": true,
+                    "requiresLacksEffectTypeId": "setback",
+                    "pieces": [
+                      {
+                        "type": "grantExperience",
+                        "amount": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "infiltration",
+              "name": "Infiltration",
+              "description": "Setup: place 2 Intelligence (Asset) in enemy Territory; opponent places 2 more. Start of End Phase: if an allied unit that suffered no Wounds this Round is within Range 1/2 of an Intelligence, put one on this card. Post-game: 2+ Intelligence → progress once; 4 → again. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Gain 2 SP per progression. If you won, gain 1 additional SP.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/infiltration-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/infiltration-2.jpg?version=8",
+              "rewards": {
+                "kind": "autoPerProgression",
+                "resourcePiecesPerProgression": [
+                  {
+                    "type": "awardResource",
+                    "resourceId": "supplyPoints",
+                    "amount": 2
+                  }
+                ],
+                "ifWonResources": [
+                  {
+                    "type": "awardResource",
+                    "resourceId": "supplyPoints",
+                    "amount": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "climax": {
+            "id": "daring-rescue",
+            "name": "Daring Rescue",
+            "briefing": "An hour ago, a survivor from the last expedition stumbled into your camp, having escaped captivity. The remaining prisoners are set to be transferred to an unknown location before the end of the day. It's up to you to rescue the prisoners and their commanding officer from their captors. With any luck, reinforcements will arrive soon.",
+            "specialRules": "Place 4 Holding Cells (POI) and 1 VIP (Asset) as shown; for each Holding Cell roll 3 black attack and add 1 Wound per hit/crit. Story Arc player is Blue; opponent is Red. Start of each Command Phase: each Holding Cell without a Prisoner gains 1. Blue units have Rescue (take a Prisoner from a contested Holding Cell; free if Secured) and Claim: Prisoner; all units have Claim: VIP. From Round 2 End Phase: Blue 1 VP per Prisoner held; Red 1 VP per Holding Cell Secured; holder of the VIP 1 VP. Remove all Prisoners at end of each End Phase.",
+            "secondaryObjectives": "Start of End Phase: +1 Wound on each Holding Cell Red Secures; Red removes a Secured Holding Cell with 3+ Wounds (not Round 1) and scores 2 VP each. Start of Score VPs: remove 1 Wound from each Holding Cell Blue Secures; Blue scores 1 VP if Securing 2+ Holding Cells with no Wounds.",
+            "advantages": "Red: when a unit defeats a unit with a Prisoner, add a Wound to a Holding Cell and an allied unit within Range 2 gains Aim and Dodge. Blue: a unit gaining a Prisoner or the VIP gains 1 Dodge; within Range 1/2 of a Holding Cell or holding the VIP, Courage +1.",
+            "victoryRewardDescription": "Make a free Active Recruiting Aid Request and add 1 Operative unit to your Register, then up to 3 free Supplies and Provisions Aid Requests for that unit.",
+            "lossRewardDescription": "Roll 5 red defense; per Block: a different unit +2 XP or remove 1 Setback. Paragon gains Spread Thin.",
+            "lossDieFace": "block",
+            "lossAppliesStatus": "spread-thin",
+            "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/rescue-mission-tp-1.jpg?version=8",
+            "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/rescue-mission-tp-2.jpg?version=8",
+            "rewards": {
+              "victory": {
+                "maxUnits": 0,
+                "unitOptions": []
+              },
+              "loss": {
+                "dice": {
+                  "kind": "defense",
+                  "color": "red",
+                  "count": 5,
+                  "successFace": "block"
+                },
+                "unitOptions": [
+                  {
+                    "id": "unit-xp",
+                    "label": "+2 XP",
+                    "requiresEntry": true,
+                    "pieces": [
+                      {
+                        "type": "grantExperience",
+                        "amount": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "unit-clear",
+                    "label": "Remove 1 Setback",
+                    "requiresEntry": true,
+                    "requiresHasEffectTypeId": "setback",
+                    "pieces": [
+                      {
+                        "type": "removeEntryEffects",
+                        "effectTypeId": "setback",
+                        "count": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "unlockClimaxWhen": {
+            "objectivesCompletedAtLeast": 2
+          },
+          "mustPlayClimaxWhen": {
+            "objectivesCompletedAtLeast": 3
+          },
+          "unitEffects": [
+            {
+              "id": "brothers-in-arms",
+              "effectTypeId": "commendation",
+              "name": "Brothers in Arms",
+              "description": "At the end of this unit's Activation, it may remove 1 of its Aim, Dodge, or Surge tokens; if it does, an allied unit within Range 2 gains 1 token of that type.",
+              "requirements": "VR 2",
+              "actId": "rescue-mission"
+            },
+            {
+              "id": "depleted",
+              "effectTypeId": "setback",
+              "name": "Depleted",
+              "description": "This unit gains Wound 1.",
+              "actId": "rescue-mission"
+            },
+            {
+              "id": "spread-thin",
+              "effectTypeId": "definingTrait",
+              "name": "Spread Thin",
+              "description": "Reduce the SP you gain after each game by 1. Resolves after 2 games.",
+              "actId": "rescue-mission"
+            }
+          ]
+        },
+        {
+          "id": "scorched-earth",
+          "name": "Scorched Earth",
+          "narrative": "The battle for this system is not going well. The enemy is overwhelming your forces and it is time to draw back to a more fortified position. That being said, you have no interest in leaving behind resources for the enemy to take advantage of. If they want this system they can have it, but you will ensure it is nothing but a liability before you go.",
+          "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/scorched-earth.jpg?version=8",
+          "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/scorched-earth-flavor.jpg?version=8",
+          "objectives": [
+            {
+              "id": "strip-down-assets",
+              "name": "Strip Down Assets",
+              "description": "Setup: 2 Military Assets (Advantage) within Range 2 of 2 battlefield edges. Troopers have Gather Materiel (1 Wound on a Military Asset within Range 1/2; at 3+ Wounds put it on this card). Post-game: 1+ → progress once; 2+ → again. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Per progression, choose a different unit; it gains 1 XP and makes a free Supplies and Provisions Aid Request (does not count against Aid Requests this Post-Battle Sequence).",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/strip-down-assets-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/strip-down-assets-2.png?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "destroy-critical-equipment",
+              "name": "Destroy Critical Equipment",
+              "description": "Troopers have Destroy Equipment: if contesting 1+ POIs, put a token on this card (+1 the first time an Operative unit does this game). Post-game: 3+ tokens → progress once; 6+ → again. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Per progression, choose an Operative or Special Forces unit; it gains 2 XP.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/destroy-critical-equipment-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/destroy-critical-equipment-2.jpg?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lay-waste",
+              "name": "Lay Waste",
+              "description": "End of each Round: choose an allied unit and roll black attack — 2 in friendly, 3 completely in Contested, 5 completely in enemy Territory (+1 if Heavy). 1+ hit/crit → 1 token; 3+ → 2 tokens. Post-game: 3+ tokens → progress once; 5+ → again, then remove all tokens. Complete at 3 progress.",
+              "completionRequired": 3,
+              "rewardDescription": "Per progression, choose a different Heavy or Support unit; it gains 2 XP.",
+              "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/lay-waste-1.jpg?version=8",
+              "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/agendas/lay-waste-2.jpg?version=8",
+              "rewards": {
+                "kind": "pickEntries",
+                "countFromProgressions": true,
+                "entryPieces": [
+                  {
+                    "type": "grantExperience",
+                    "amount": 2
+                  }
+                ]
+              }
+            }
+          ],
+          "climax": {
+            "id": "block-by-block",
+            "name": "Block by Block",
+            "briefing": "After constant conflict, there is one last thing in the system which needs to be preserved: the people. The natives of this system need to be relocated, either to deny your enemy a resource, or simply for their safety as this conflict intensifies. Mobilize your forces to the evacuation centers and get them away from here.",
+            "specialRules": "Place 6 Evacuation Sites (POI) as shown on the map. Story Arc player is Blue; opponent is Red. End of Score VPs: remove each Evacuation Site Blue Secures. From Round 2 End Phase: Red scores 1 VP each for Contesting 2+, 3+, and 4+ Evacuation Sites. Blue scores per Secured Evacuation Site: 1 VP in friendly, 2 VP completely in Contested, 3 VP in enemy Territory.",
+            "secondaryObjectives": "Setup: Blue places 2 Evacuees (Asset), Red places 1. Blue units have Guide Evacuee (move a Secured Evacuee within Range 1/2 up to Range 1). Red: 1 VP once per Round for defeating an enemy within Range 1 of an Evacuee; from Round 2, 1 VP if Securing 1+ Evacuees. When an Evacuation Site is removed, remove Evacuees within Range 1/2; Blue scores 2 VP each.",
+            "advantages": "Red: 2 Reinforcement tokens; each End Phase spend 1 to return a non-unique unit undeployed and fully restored with Infiltrate (it makes a Casualty roll post-battle). Blue: during Rally, units contesting an Evacuation Site or Evacuee may reroll any dice.",
+            "victoryRewardDescription": "Choose 3 free Aid Requests (repeats allowed): Active Recruiting, Request Reinforcements, Supplies and Provisions, or Request Medical Supplies. They do not count against your Aid Requests this Post-Battle Sequence.",
+            "lossRewardDescription": "Roll 5 red defense; per Block: a unit (different Ranks if able) +2 XP or remove 1 Setback. Paragon gains Infamous Reputation and Demoralize 1; Request Assistance and Heroic Intervention cost +1 SP.",
+            "lossDieFace": "block",
+            "lossAppliesStatus": "infamous-reputation",
+            "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/scorched-earth-tp-1.jpg?version=8",
+            "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/scorched-earth-tp-2.jpg?version=8",
+            "rewards": {
+              "victory": {
+                "maxUnits": 0,
+                "unitOptions": []
+              },
+              "loss": {
+                "dice": {
+                  "kind": "defense",
+                  "color": "red",
+                  "count": 5,
+                  "successFace": "block"
+                },
+                "unitOptions": [
+                  {
+                    "id": "unit-xp",
+                    "label": "+2 XP",
+                    "requiresEntry": true,
+                    "pieces": [
+                      {
+                        "type": "grantExperience",
+                        "amount": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "unit-clear",
+                    "label": "Remove 1 Setback",
+                    "requiresEntry": true,
+                    "requiresHasEffectTypeId": "setback",
+                    "pieces": [
+                      {
+                        "type": "removeEntryEffects",
+                        "effectTypeId": "setback",
+                        "count": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "unlockClimaxWhen": {
+            "objectivesCompletedAtLeast": 2
+          },
+          "mustPlayClimaxWhen": {
+            "objectivesCompletedAtLeast": 3
+          },
+          "unitEffects": [
+            {
+              "id": "fighting-retreat",
+              "effectTypeId": "commendation",
+              "name": "Fighting Retreat",
+              "description": "After making an Attack action while Engaged, may roll 3 white defense; suffer 1 Wound per Block or Surge. Then until end of turn, this unit may Withdraw even if it has attacked this turn.",
+              "requirements": "Trooper Only, VR 3",
+              "actId": "scorched-earth"
+            },
+            {
+              "id": "faltering-loyalty",
+              "effectTypeId": "setback",
+              "name": "Faltering Loyalty",
+              "description": "This unit cannot use another unit's Courage when checking Panic, and other units cannot use its Courage.",
+              "actId": "scorched-earth"
+            },
+            {
+              "id": "feared-not-respected",
+              "effectTypeId": "definingTrait",
+              "name": "Feared Not Respected",
+              "description": "Allied units cannot use this unit's Courage when checking Panic. Other allied units within Range 1 have Indomitable.",
+              "actId": "scorched-earth"
             }
           ]
         }
