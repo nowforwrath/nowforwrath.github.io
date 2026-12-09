@@ -5,7 +5,7 @@
 	"appVersion": 2,
 	"update": {
 		"manifestUrl": "https://nowforwrath.github.io/data2024.update.json",
-		"contentVersion": "2026.11.27.00"
+		"contentVersion": "2026.12.09.00"
 	},
 	"disallowMultipleFactions": true,
 	"colors": {
@@ -2027,6 +2027,131 @@
 			"expendable": true
 		}
 	],
+	"combatSimulator": {
+		"engine": "duel",
+		"profileSources": [
+			"warriors",
+			"heroes"
+		],
+		"dieSides": 6,
+		"stats": {
+			"attacks": "attack",
+			"fight": "fight",
+			"strength": "strength",
+			"defence": "defence",
+			"wounds": "wounds",
+			"might": "might",
+			"fate": "fate"
+		},
+		"gearProperties": [
+			"wargear"
+		],
+		"woundChart": {
+			"byDifference": [
+				{
+					"upTo": -2,
+					"roll": "3+"
+				},
+				{
+					"upTo": 0,
+					"roll": "4+"
+				},
+				{
+					"upTo": 2,
+					"roll": "5+"
+				},
+				{
+					"upTo": 4,
+					"roll": "6+"
+				},
+				{
+					"upTo": 5,
+					"roll": "6/4+"
+				},
+				{
+					"upTo": 6,
+					"roll": "6/5+"
+				},
+				{
+					"upTo": 7,
+					"roll": "6/6+"
+				}
+			]
+		},
+		"tieRollOffTarget": 4,
+		"supports": {
+			"duelDice": "attacks",
+			"canStrike": true,
+			"fightCountsForTies": true
+		},
+		"gearRules": [
+			{
+				"label": "Spear",
+				"pattern": "\\b(spear|glaive|halberd)\\b",
+				"exclude": "throwing|^(exchange|swap|replace)\\b.*\\b(spear|glaive|halberd)\\b.*\\b(for|with)\\b",
+				"effects": {
+					"supportDepth": 1
+				}
+			},
+			{
+				"label": "Pike",
+				"pattern": "\\bpike\\b",
+				"exclude": "^(exchange|swap|replace)\\b.*\\bpike\\b.*\\b(for|with)\\b",
+				"effects": {
+					"supportDepth": 2
+				}
+			},
+			{
+				"label": "Shield",
+				"pattern": "\\bshield\\b",
+				"exclude": "light shield|iron shield|^(exchange|swap|replace)\\b.*\\bshield\\b.*\\b(for|with)\\b",
+				"effects": {
+					"stats": {
+						"defence": 1
+					}
+				}
+			},
+			{
+				"label": "Iron Shield",
+				"pattern": "\\biron shield\\b",
+				"effects": {
+					"duelMod": -1,
+					"stats": {
+						"defence": 3
+					}
+				}
+			},
+			{
+				"label": "Elven weapon",
+				"pattern": "\\b(elven|elf)\\b",
+				"exclude": "cloak|bow|throwing|^(exchange|swap|replace)\\b.*\\b(elven|elf)\\b.*\\b(for|with)\\b",
+				"effects": {
+					"tieRollOffTarget": 3
+				}
+			},
+			{
+				"label": "Banner",
+				"pattern": "\\bbanner\\b",
+				"exclude": "^(exchange|swap|replace)\\b.*\\bbanner\\b.*\\b(for|with)\\b",
+				"effects": {
+					"duelMod": -1,
+					"duelRerollReach": 3
+				}
+			},
+			{
+				"label": "Two-handed weapon",
+				"pattern": "two-handed|mattock",
+				"exclude": "^(exchange|swap|replace)\\b.*\\b(two-handed|mattock)\\b.*\\b(for|with)\\b",
+				"effects": {
+					"duelMod": -1,
+					"woundMod": 1
+				}
+			}
+		],
+		"heroes": {
+			"fateSave": 4
+		}
+	},
 	"dataTableKeys": [
 		"heroes",
 		"warriors"
@@ -2941,7 +3066,7 @@
 				"alignment": "evil",
 				"additionalRules": [
 					"A Serpent Horde Army must always contain Suladan, who is always the Army's General",
-					"A Serpent Horde Army may have up to 50% of its Warrior models aremed with bows rather than the usual 33%"
+					"A Serpent Horde Army may have up to 50% of its Warrior models armed with bows rather than the usual 33%"
 				],
 				"armyBonuses": [
 					"The Scorpion's Sting",
@@ -49442,7 +49567,7 @@
 			},
 			{
 				"name": "Master Burglar",
-				"definition": "Whilst Bilbo is wearing the One Ring and is Insvisible, if he Moves through an enemy model that is holding an Objective Marker in Scenarios where this is relevant, Bilbo may roll a D6; on a 2+, Bilbo immediately gains control of the Objective Marker. Bilbo cannot use this ability if he cannot carry the Objective Marker in question for whatever reason."
+				"definition": "Whilst Bilbo is wearing the One Ring and is Invisible, if he Moves through an enemy model that is holding an Objective Marker in Scenarios where this is relevant, Bilbo may roll a D6; on a 2+, Bilbo immediately gains control of the Objective Marker. Bilbo cannot use this ability if he cannot carry the Objective Marker in question for whatever reason."
 			},
 			{
 				"name": "March to the Lonely Mountain",
