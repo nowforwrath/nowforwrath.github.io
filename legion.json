@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.09.00"
+    "contentVersion": "2026.12.10.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -90,7 +90,13 @@
     },
     {
       "name": "Courage",
-      "abbreviation": "Cour."
+      "abbreviation": "Cour.",
+      "zeroDisplay": "–"
+    },
+    {
+      "name": "Resilience",
+      "abbreviation": "Res.",
+      "zeroDisplay": "–"
     },
     {
       "name": "Speed",
@@ -3928,6 +3934,37 @@
     }
   ],
   "defaultDiceSystemId": "legion",
+  "profileCard": {
+    "enabled": true,
+    "dataSources": ["units"],
+    "imageProperty": "portraitUrl",
+    "subtitleProperty": "title",
+    "showTier": true,
+    "figuresProperty": "figures",
+    "upgradeImageProperty": "highResImageUrl",
+    "upgradeAbilities": {
+      "property": "keywords",
+      "dataSource": "keywords",
+      "valuesProperty": "keywordValues",
+      "detailsProperty": "keywordDetails",
+      "textProperty": "cardText"
+    },
+    "fields": [
+      { "property": "defenseDie", "label": "Defense", "values": { "red": "Red", "white": "White" } },
+      { "property": "defenseSurge", "label": "Defense surge", "values": { "true": "Block", "false": "" } },
+      { "property": "attackSurge", "label": "Attack surge", "values": { "hit": "Hit", "crit": "Critical" } }
+    ],
+    "weapons": {
+      "property": "weapons",
+      "keywordCollection": "keywords",
+      "addedFiguresProperty": "addsFigures",
+      "dice": [
+        { "key": "red", "label": "Red", "color": "#b3261e" },
+        { "key": "black", "label": "Black", "color": "#1f1f1f" },
+        { "key": "white", "label": "White", "color": "#f2f2f2" }
+      ]
+    }
+  },
   "combatSimulator": {
     "engine": "attackPool",
     "diceSystemId": "legion",
@@ -3936,7 +3973,7 @@
     "keywords": [
       { "id": 62, "field": "precise" },
       { "id": 8, "field": "sharpshooter" },
-      { "id": 183, "field": "ram" },
+      { "id": 183, "field": "ram", "from": "weapon" },
       { "id": 178, "field": "critical", "from": "weapon" },
       { "id": 202, "field": "impact", "from": "weapon" },
       { "id": 207, "field": "pierce", "from": "weapon" },
@@ -4194,7 +4231,9 @@
               "propertyName": "keywords",
               "label": "Keywords",
               "type": "static",
-              "dataSource": "keywords"
+              "dataSource": "keywords",
+              "valuesProperty": "keywordValues",
+              "detailsProperty": "keywordDetails"
             },
             {
               "propertyName": "upgrades",
@@ -4242,7 +4281,9 @@
                   "propertyName": "keywords",
                   "label": "Keywords",
                   "type": "static",
-                  "dataSource": "keywords"
+                  "dataSource": "keywords",
+                  "valuesProperty": "keywordValues",
+                  "detailsProperty": "keywordDetails"
                 }
               ]
             },
@@ -4549,7 +4590,13 @@
             }
           ]
         ],
-        "requiresTier": [2]
+        "requiresTier": [2],
+        "keywordValues": {
+          "199": 1
+        },
+        "keywordDetails": {
+          "199": "Capacity 2"
+        }
       },
       {
         "id": 960,
@@ -4613,7 +4660,10 @@
         "exhausts": null,
         "unique": false,
         "availableIn": [29928, 27],
-        "ttsName": "A-180 Config"
+        "ttsName": "A-180 Config",
+        "keywordValues": {
+          "207": 1
+        }
       },
       {
         "id": 142,
@@ -4725,7 +4775,10 @@
               "value": [6, 127]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 2
+        }
       },
       {
         "id": 24100,
@@ -4748,7 +4801,11 @@
               "value": [95, 6, 151]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1,
+          "151": 1
+        }
       },
       {
         "id": 20268,
@@ -4778,7 +4835,11 @@
               "value": [95, 6, 151]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1,
+          "151": 1
+        }
       },
       {
         "id": 22901,
@@ -4967,7 +5028,7 @@
           [
             {
               "property": "unitType",
-              "value": 1
+              "value": [1, 4, 5, 6, 7, 8, 9]
             }
           ]
         ]
@@ -5024,7 +5085,10 @@
               "value": [87, 2, 134]
             }
           ]
-        ]
+        ],
+        "keywordDetails": {
+          "134": "Dodge 1"
+        }
       },
       {
         "id": 45,
@@ -5224,7 +5288,13 @@
             }
           ]
         ],
-        "requiresTier": [2]
+        "requiresTier": [2],
+        "keywordValues": {
+          "196": 1
+        },
+        "keywordDetails": {
+          "196": "Capacity 2"
+        }
       },
       {
         "id": 20,
@@ -5394,7 +5464,10 @@
               "value": [211, 62]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "62": 2
+        }
       },
       {
         "id": 27,
@@ -5504,7 +5577,10 @@
               "value": [14, 134]
             }
           ]
-        ]
+        ],
+        "keywordDetails": {
+          "134": "Aim 1 or Dodge 1"
+        }
       },
       {
         "id": 94,
@@ -5798,7 +5874,14 @@
               "value": [107, 217, 164]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "107": 2,
+          "217": 2
+        },
+        "keywordDetails": {
+          "164": "BARC Speeder"
+        }
       },
       {
         "id": 112,
@@ -6005,7 +6088,10 @@
           }
         ],
         "addsFigures": 1,
-        "availableIn": [24, 1527, 1529, 1563, 37051, 37052]
+        "availableIn": [24, 1527, 1529, 1563, 37051, 37052],
+        "keywordValues": {
+          "79": 1
+        }
       },
       {
         "id": 145,
@@ -6250,7 +6336,18 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [134]
+            }
+          ]
+        ],
+        "keywordDetails": {
+          "134": "Surge 1"
+        }
       },
       {
         "id": 16554,
@@ -6274,10 +6371,13 @@
           [
             {
               "property": "keywords",
-              "value": [23, 37]
+              "value": [23]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "23": 1
+        }
       },
       {
         "id": 22513,
@@ -6332,7 +6432,13 @@
               "value": [68, 211]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "207": 1
+        },
+        "keywordDetails": {
+          "211": "Aim, Attack"
+        }
       },
       {
         "id": 51,
@@ -6441,7 +6547,11 @@
               "value": [85, 143]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "85": 2,
+          "143": 2
+        }
       },
       {
         "id": 159,
@@ -6659,7 +6769,10 @@
           "Cassian Andor"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 24]
+        "factions": [1, 2, 4, 5, 24],
+        "keywordValues": {
+          "11": 1
+        }
       },
       {
         "id": 23148,
@@ -6842,7 +6955,10 @@
               "value": [36, 241, 204, 202, 207]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "36": 1
+        }
       },
       {
         "id": 22597,
@@ -7030,7 +7146,10 @@
               "value": [92, 36]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "36": 1
+        }
       },
       {
         "id": 20802,
@@ -7086,7 +7205,11 @@
               "value": [6, 75]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1,
+          "75": 1
+        }
       },
       {
         "id": 21910,
@@ -7132,7 +7255,10 @@
               "value": [226, 62]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "62": 1
+        }
       },
       {
         "id": 200,
@@ -7241,7 +7367,13 @@
               "value": [196]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "196": 1
+        },
+        "keywordDetails": {
+          "196": "Capacity 1"
+        }
       },
       {
         "id": 20770,
@@ -7286,7 +7418,13 @@
               "value": 5
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "199": 1
+        },
+        "keywordDetails": {
+          "199": "Capacity 1"
+        }
       },
       {
         "id": 202,
@@ -7542,7 +7680,10 @@
               "value": [85]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "85": 2
+        }
       },
       {
         "id": 20274,
@@ -7710,7 +7851,11 @@
               "value": [62]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "62": 1,
+          "178": 1
+        }
       },
       {
         "id": 21916,
@@ -7830,7 +7975,10 @@
             "range": [3, 4]
           }
         ],
-        "availableIn": [23656, 24084]
+        "availableIn": [23656, 24084],
+        "keywordValues": {
+          "204": 1
+        }
       },
       {
         "id": 22660,
@@ -7856,7 +8004,11 @@
               "value": [73, 8]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "8": 1,
+          "73": 1
+        }
       },
       {
         "id": 20270,
@@ -7886,7 +8038,13 @@
               "value": [161, 141, 61]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "61": 1
+        },
+        "keywordDetails": {
+          "161": "Emplacement Trooper Unit"
+        }
       },
       {
         "id": 24098,
@@ -7909,7 +8067,13 @@
               "value": [161, 141, 61]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "61": 1
+        },
+        "keywordDetails": {
+          "161": "Emplacement Trooper Unit"
+        }
       },
       {
         "id": 961,
@@ -7982,7 +8146,13 @@
         "unavailableWith": [
           "Del Meeko"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "keywordValues": {
+          "196": 2
+        },
+        "keywordDetails": {
+          "196": "Capacity 1"
+        }
       },
       {
         "id": 22905,
@@ -8151,7 +8321,10 @@
               "value": [1]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "1": 2
+        }
       },
       {
         "id": 174,
@@ -8187,7 +8360,10 @@
           }
         ],
         "addsFigures": 1,
-        "availableIn": [63, 64, 25982]
+        "availableIn": [63, 64, 25982],
+        "keywordValues": {
+          "224": 1
+        }
       },
       {
         "id": 84,
@@ -8271,6 +8447,40 @@
         ]
       },
       {
+        "id": 23968,
+        "name": "DLT-19 Stormtrooper",
+        "points": 18,
+        "type": 4,
+        "keywords": [202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23968.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23968.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 0
+            },
+            "name": "DLT-19 Blaster Rifle",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              }
+            ],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [36806],
+        "ttsName": "DLT-19 Stormtrooper (Wet)"
+      },
+      {
         "id": 7,
         "name": "DLT-19 Stormtrooper",
         "points": 20,
@@ -8350,40 +8560,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": 23968,
-        "name": "DLT-19 Stormtrooper",
-        "points": 18,
-        "type": 4,
-        "keywords": [202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23968.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23968.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 0
-            },
-            "name": "DLT-19 Blaster Rifle",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              }
-            ],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [36806],
-        "ttsName": "DLT-19 Stormtrooper (Wet)"
       },
       {
         "id": 52,
@@ -8573,7 +8749,10 @@
               "value": [2]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        }
       },
       {
         "id": 16572,
@@ -8754,6 +8933,55 @@
         "unique": false
       },
       {
+        "id": 19830,
+        "name": "Dug In",
+        "points": 6,
+        "type": [10, 23],
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19830.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19830.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "requiredProperties": [
+          [
+            {
+              "property": "unitType",
+              "value": 4
+            }
+          ]
+        ]
+      },
+      {
+        "id": 24149,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24149.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24149.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31669, 31670]
+      },
+      {
+        "id": 21987,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/21987.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/21987.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31668, 31667]
+      },
+      {
         "id": 20319,
         "name": "Dug In",
         "points": 6,
@@ -8899,55 +9127,6 @@
         "exhausts": null,
         "unique": null,
         "availableIn": [31842, 31843]
-      },
-      {
-        "id": 19830,
-        "name": "Dug In",
-        "points": 6,
-        "type": [10, 23],
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19830.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19830.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "requiredProperties": [
-          [
-            {
-              "property": "unitType",
-              "value": 4
-            }
-          ]
-        ]
-      },
-      {
-        "id": 24149,
-        "name": "Dug In",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24149.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24149.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31669, 31670]
-      },
-      {
-        "id": 21987,
-        "name": "Dug In",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/21987.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/21987.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31668, 31667]
       },
       {
         "id": 24,
@@ -9158,7 +9337,10 @@
           [25980]
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 16]
+        "factions": [1, 2, 4, 5, 16],
+        "keywordValues": {
+          "75": 1
+        }
       },
       {
         "id": 19063,
@@ -9177,7 +9359,10 @@
         "unavailableWith": [
           "Echo, Clone Force 99"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "keywordValues": {
+          "75": 3
+        }
       },
       {
         "id": 22655,
@@ -9221,7 +9406,18 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [61]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "61": 1
+        }
       },
       {
         "id": 155,
@@ -9548,7 +9744,11 @@
               "value": [8]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "8": 1,
+          "204": 1
+        }
       },
       {
         "id": 37,
@@ -9611,7 +9811,13 @@
               "value": [199]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "199": 1
+        },
+        "keywordDetails": {
+          "199": "Capacity 2"
+        }
       },
       {
         "id": 16564,
@@ -9869,7 +10075,10 @@
               "value": [18]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        }
       },
       {
         "id": 16552,
@@ -10156,7 +10365,10 @@
               "value": [85]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "85": 1
+        }
       },
       {
         "id": 102,
@@ -10201,7 +10413,10 @@
           }
         ],
         "addsFigures": 1,
-        "availableIn": [19103]
+        "availableIn": [19103],
+        "keywordValues": {
+          "206": 1
+        }
       },
       {
         "id": 9,
@@ -10260,7 +10475,10 @@
               "value": [37]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "37": 1
+        }
       },
       {
         "id": 57,
@@ -10361,7 +10579,13 @@
               "value": [161, 40, 71, 18]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        },
+        "keywordDetails": {
+          "161": "Rebel Trooper Unit"
+        }
       },
       {
         "id": 22662,
@@ -10405,7 +10629,13 @@
         "unavailableIn": [
           [6180],
           [23657]
-        ]
+        ],
+        "keywordValues": {
+          "199": 1
+        },
+        "keywordDetails": {
+          "199": "Capacity 2"
+        }
       },
       {
         "id": 22657,
@@ -10496,6 +10726,39 @@
         ]
       },
       {
+        "id": 22419,
+        "name": "GALAAR-90 Sniper Rifle",
+        "points": 35,
+        "type": 4,
+        "keywords": [204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22419.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22419.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 1,
+              "white": 0
+            },
+            "name": "GALAAR-90 Sniper Rifle",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              }
+            ],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [33772, 33773, 33796, 34890, 4767]
+      },
+      {
         "id": 22654,
         "name": "GALAAR-90 Sniper Rifle",
         "points": 5,
@@ -10537,40 +10800,10 @@
               "value": [8]
             }
           ]
-        ]
-      },
-      {
-        "id": 22419,
-        "name": "GALAAR-90 Sniper Rifle",
-        "points": 35,
-        "type": 4,
-        "keywords": [204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22419.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22419.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 0
-            },
-            "name": "GALAAR-90 Sniper Rifle",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 4]
-          }
         ],
-        "addsFigures": 1,
-        "availableIn": [33772, 33773, 33796, 34890, 4767]
+        "keywordValues": {
+          "8": 1
+        }
       },
       {
         "id": 21339,
@@ -10602,7 +10835,10 @@
               "value": [217]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "217": 2
+        }
       },
       {
         "id": 22613,
@@ -10767,7 +11003,14 @@
               "value": [107, 164, 6]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1,
+          "107": 2
+        },
+        "keywordDetails": {
+          "164": "Clone Trooper"
+        }
       },
       {
         "id": 25,
@@ -10809,7 +11052,10 @@
               "value": [53, 127]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "53": 2
+        }
       },
       {
         "id": 11864,
@@ -11162,7 +11408,10 @@
               "value": [10, 134]
             }
           ]
-        ]
+        ],
+        "keywordDetails": {
+          "134": "Aim 1"
+        }
       },
       {
         "id": 22914,
@@ -11283,7 +11532,10 @@
               "value": [53]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "53": 2
+        }
       },
       {
         "id": 20275,
@@ -11327,7 +11579,11 @@
               "value": [8, 73]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "8": 1,
+          "73": 1
+        }
       },
       {
         "id": 16580,
@@ -11666,7 +11922,10 @@
               "value": [6]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1
+        }
       },
       {
         "id": 207,
@@ -11699,7 +11958,10 @@
               "value": [8]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "8": 1
+        }
       },
       {
         "id": 203,
@@ -11725,7 +11987,10 @@
               "value": [110]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "110": 4
+        }
       },
       {
         "id": 41,
@@ -11772,7 +12037,10 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [58]
+        "availableIn": [58],
+        "keywordValues": {
+          "207": 1
+        }
       },
       {
         "id": 167,
@@ -11808,7 +12076,12 @@
         "unavailableWith": [
           "Iden's ID10 Seeker Droid"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "keywordValues": {
+          "85": 1,
+          "110": 1,
+          "143": 1
+        }
       },
       {
         "id": 168,
@@ -11826,7 +12099,11 @@
         "unavailableWith": [
           "Iden's TL-50 Repeater"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "keywordValues": {
+          "178": 1,
+          "202": 1
+        }
       },
       {
         "id": 883,
@@ -12065,7 +12342,10 @@
               "value": [6]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1
+        }
       },
       {
         "id": 21906,
@@ -12090,7 +12370,10 @@
         ],
         "unavailableIn": [
           [6180]
-        ]
+        ],
+        "keywordValues": {
+          "110": 1
+        }
       },
       {
         "id": 204,
@@ -12218,24 +12501,6 @@
         "unique": false
       },
       {
-        "id": 186,
-        "name": "J-19 Bo-rifle",
-        "points": 5,
-        "type": 12,
-        "keywords": [204, 195, 2, 4],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/186.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/186.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "availableIn": [81, 29931],
-        "unavailableWith": [
-          "J-19 Bo-rifle"
-        ],
-        "factions": [1, 2, 4, 5]
-      },
-      {
         "id": 20429,
         "name": "Jedi Consular",
         "points": 3,
@@ -12350,7 +12615,10 @@
               "value": [2]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "204": 1
+        }
       },
       {
         "id": 32,
@@ -12430,7 +12698,10 @@
               "value": [1]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "1": 2
+        }
       },
       {
         "id": 20435,
@@ -12450,10 +12721,14 @@
           [
             {
               "property": "keywords",
-              "value": [87]
+              "value": [87, 1]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "1": 1,
+          "178": 1
+        }
       },
       {
         "id": 20436,
@@ -12476,7 +12751,10 @@
               "value": [141, 75, 48]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "75": 2
+        }
       },
       {
         "id": 20437,
@@ -12590,14 +12868,17 @@
               "value": [13, 42]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "13": 2
+        }
       },
       {
         "id": 166,
         "name": "Jyn's SE-14 Blaster",
         "points": 10,
         "type": 12,
-        "keywords": [62, 187],
+        "keywords": [187],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/166.webp?version=11",
         "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/166.webp?version=11",
         "limit": 1,
@@ -12710,46 +12991,6 @@
         ]
       },
       {
-        "id": 20841,
-        "name": "Kraken",
-        "points": 24,
-        "type": 4,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20841.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20841.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 1,
-              "white": 1
-            },
-            "name": "Kraken's Blaster",
-            "melee": true,
-            "keywords": [],
-            "range": [1, 3]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [19077],
-        "unavailableWith": [
-          "Kraken",
-          {
-            "id": "20803",
-            "propertyName": "upgrades"
-          }
-        ],
-        "unavailableIn": [
-          [19103]
-        ],
-        "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 20]
-      },
-      {
         "id": 20803,
         "name": "Kraken",
         "points": 24,
@@ -12780,6 +13021,46 @@
           "Kraken",
           {
             "id": "20841",
+            "propertyName": "upgrades"
+          }
+        ],
+        "unavailableIn": [
+          [19103]
+        ],
+        "chooseOneKey": "leader",
+        "factions": [1, 2, 4, 5, 20]
+      },
+      {
+        "id": 20841,
+        "name": "Kraken",
+        "points": 24,
+        "type": 4,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20841.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20841.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 1,
+              "white": 1
+            },
+            "name": "Kraken's Blaster",
+            "melee": true,
+            "keywords": [],
+            "range": [1, 3]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [19077],
+        "unavailableWith": [
+          "Kraken",
+          {
+            "id": "20803",
             "propertyName": "upgrades"
           }
         ],
@@ -12841,7 +13122,10 @@
               "value": [6]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 2
+        }
       },
       {
         "id": 20432,
@@ -12936,7 +13220,10 @@
               "value": [73]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "73": 1
+        }
       },
       {
         "id": 21594,
@@ -13047,7 +13334,10 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [60]
+        "availableIn": [60],
+        "keywordValues": {
+          "207": 1
+        }
       },
       {
         "id": 21908,
@@ -13254,7 +13544,10 @@
           }
         ],
         "addsFigures": 1,
-        "availableIn": [4417]
+        "availableIn": [4417],
+        "keywordValues": {
+          "224": 1
+        }
       },
       {
         "id": 19064,
@@ -13268,7 +13561,18 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [72, 71]
+        "availableIn": [72, 71],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [85]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "85": 2
+        }
       },
       {
         "id": 22417,
@@ -13379,7 +13683,10 @@
               "value": [185]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "185": 4
+        }
       },
       {
         "id": 6320,
@@ -13990,7 +14297,10 @@
               "value": [18]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        }
       },
       {
         "id": 15628,
@@ -14186,7 +14496,10 @@
               "value": [54]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "54": 1
+        }
       },
       {
         "id": 22920,
@@ -14212,7 +14525,10 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "keywordValues": {
+          "202": 1
+        }
       },
       {
         "id": 20452,
@@ -14299,7 +14615,18 @@
         "unavailableWith": [
           "Pao"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [6]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "6": 1
+        }
       },
       {
         "id": 22510,
@@ -14395,7 +14722,11 @@
               "value": [85, 143]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "85": 1,
+          "143": 1
+        }
       },
       {
         "id": 88,
@@ -14516,7 +14847,42 @@
               "value": [196, 212]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "196": 1
+        },
+        "keywordDetails": {
+          "196": "Capacity 2"
+        }
+      },
+      {
+        "id": 24097,
+        "name": "Platoon Commander",
+        "points": 8,
+        "type": 24,
+        "keywords": [8, 145],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=11",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31667],
+        "factions": [22],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [8]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "8": 1
+        },
+        "keywordDetails": {
+          "145": "Imperial Agent"
+        }
       },
       {
         "id": 20271,
@@ -14546,60 +14912,13 @@
               "value": [8]
             }
           ]
-        ]
-      },
-      {
-        "id": 24097,
-        "name": "Platoon Commander",
-        "points": 8,
-        "type": 24,
-        "keywords": [8, 145],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=11",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31667],
-        "factions": [22],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [8]
-            }
-          ]
-        ]
-      },
-      {
-        "id": 150,
-        "name": "Plo Koon",
-        "points": 9,
-        "type": 7,
-        "keywords": [50],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": true,
-        "exhausts": null,
-        "unique": true,
-        "availableIn": [53],
-        "unavailableWith": [
-          "Plo Koon",
-          {
-            "id": "22964",
-            "propertyName": "upgrades"
-          }
         ],
-        "factions": [1, 2, 4, 5],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [50]
-            }
-          ]
-        ]
+        "keywordValues": {
+          "8": 1
+        },
+        "keywordDetails": {
+          "145": "Imperial Agent"
+        }
       },
       {
         "id": 22964,
@@ -14664,6 +14983,39 @@
         ]
       },
       {
+        "id": 150,
+        "name": "Plo Koon",
+        "points": 9,
+        "type": 7,
+        "keywords": [50],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": true,
+        "exhausts": null,
+        "unique": true,
+        "availableIn": [53],
+        "unavailableWith": [
+          "Plo Koon",
+          {
+            "id": "22964",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [50]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "50": 2
+        }
+      },
+      {
         "id": 180,
         "name": "Portable Scanner",
         "points": 3,
@@ -14682,7 +15034,10 @@
               "value": [5]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "5": 1
+        }
       },
       {
         "id": 2609,
@@ -14766,7 +15121,10 @@
           }
         ],
         "addsFigures": 1,
-        "availableIn": [13, 14, 25979]
+        "availableIn": [13, 14, 25979],
+        "keywordValues": {
+          "224": 1
+        }
       },
       {
         "id": 20280,
@@ -14815,7 +15173,18 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [134]
+            }
+          ]
+        ],
+        "keywordDetails": {
+          "134": "Surge 1"
+        }
       },
       {
         "id": 21338,
@@ -15084,7 +15453,18 @@
           ]
         ],
         "requiresTier": [2],
-        "ttsName": "Rebel Officer"
+        "ttsName": "Rebel Officer",
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [6]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "6": 1
+        }
       },
       {
         "id": 12,
@@ -15259,7 +15639,10 @@
               "value": [37]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "37": 1
+        }
       },
       {
         "id": 20281,
@@ -15332,51 +15715,10 @@
               "value": [62]
             }
           ]
-        ]
-      },
-      {
-        "id": 2718,
-        "name": "Rook Kast",
-        "points": 35,
-        "type": 4,
-        "keywords": [145, 192],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2718.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2718.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 2
-            },
-            "name": "Rook's Blaster Pistols",
-            "melee": true,
-            "keywords": [],
-            "range": [1, 2]
-          }
         ],
-        "addsFigures": 1,
-        "availableIn": [4767],
-        "unavailableWith": [
-          "Rook Kast",
-          {
-            "id": "22593",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [145]
-            }
-          ]
-        ]
+        "keywordValues": {
+          "62": 2
+        }
       },
       {
         "id": 22593,
@@ -15414,6 +15756,50 @@
             "value": 1083
           }
         ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [145]
+            }
+          ]
+        ]
+      },
+      {
+        "id": 2718,
+        "name": "Rook Kast",
+        "points": 35,
+        "type": 4,
+        "keywords": [145, 192],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2718.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2718.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 2
+            },
+            "name": "Rook's Blaster Pistols",
+            "melee": true,
+            "keywords": [],
+            "range": [1, 2]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [4767],
+        "unavailableWith": [
+          "Rook Kast",
+          {
+            "id": "22593",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8],
         "addProperties": [
           [
             {
@@ -15969,7 +16355,14 @@
               "value": [23, 145]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "23": 2
+        },
+        "keywordDetails": {
+          "23": "Imperial High Command",
+          "145": "Imperial Commander"
+        }
       },
       {
         "id": 20450,
@@ -15991,7 +16384,11 @@
               "value": [115, 17, 73]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "73": 1,
+          "115": 1
+        }
       },
       {
         "id": 20273,
@@ -16013,7 +16410,12 @@
               "value": [143, 85, 110]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "85": 1,
+          "110": 1,
+          "143": 1
+        }
       },
       {
         "id": 185,
@@ -16530,7 +16932,10 @@
               }
             ]
           }
-        ]
+        ],
+        "keywordValues": {
+          "224": 1
+        }
       },
       {
         "id": 2610,
@@ -16833,7 +17238,10 @@
               "value": [151]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "151": 1
+        }
       },
       {
         "id": 62,
@@ -16936,7 +17344,10 @@
               "value": [134]
             }
           ]
-        ]
+        ],
+        "keywordDetails": {
+          "134": "Aim or Dodge"
+        }
       },
       {
         "id": 22924,
@@ -17514,7 +17925,11 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
-        "unique": null
+        "unique": null,
+        "keywordValues": {
+          "202": 2,
+          "233": 2
+        }
       },
       {
         "id": 20453,
@@ -17549,7 +17964,10 @@
               "value": [62]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "62": 1
+        }
       },
       {
         "id": 15988,
@@ -17576,7 +17994,13 @@
               "value": [121, 18]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        },
+        "keywordDetails": {
+          "121": "Aim 1 and Dodge 1"
+        }
       },
       {
         "id": 54,
@@ -17662,16 +18086,27 @@
             "property": "affiliation",
             "value": 965
           }
-        ]
+        ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [75]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "75": 2
+        }
       },
       {
-        "id": 22610,
+        "id": 22611,
         "name": "The Darksaber",
         "points": 10,
         "type": 12,
-        "keywords": [2, 4, 115, 202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=11",
+        "keywords": [4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22611.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22611.webp?version=11",
         "limit": 1,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -17698,10 +18133,14 @@
             "range": null
           }
         ],
-        "availableIn": [34888],
-        "ttsName": "The Darksaber (Gar)",
+        "availableIn": [6179, 34881],
+        "ttsName": "The Darksaber (Din)",
         "unavailableWith": [
           "The Darksaber",
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          },
           {
             "id": "6132",
             "propertyName": "upgrades"
@@ -17711,20 +18150,76 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
+            "id": "22610",
             "propertyName": "upgrades"
           }
         ],
-        "factions": [1, 2, 4, 5, 9, 8],
+        "factions": [1, 2, 4, 5, 9, 8]
+      },
+      {
+        "id": 22612,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [118, 4, 232],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22612.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22612.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [33771],
+        "factions": [8],
+        "ttsName": "The Darksaber (Bo-Katan)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          }
+        ],
+        "poolBonuses": [
+          "extraMercenary"
+        ],
         "addProperties": [
           [
             {
               "property": "keywords",
-              "value": [2, 4, 115]
+              "value": [118, 4, 232]
             }
           ]
         ]
@@ -17768,11 +18263,7 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
+            "id": "22611",
             "propertyName": "upgrades"
           },
           {
@@ -17780,7 +18271,11 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22611",
+            "id": "71",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
             "propertyName": "upgrades"
           }
         ],
@@ -17832,11 +18327,7 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
+            "id": "22611",
             "propertyName": "upgrades"
           },
           {
@@ -17844,7 +18335,11 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22611",
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
             "propertyName": "upgrades"
           }
         ],
@@ -17859,13 +18354,13 @@
         ]
       },
       {
-        "id": 22612,
+        "id": 22610,
         "name": "The Darksaber",
         "points": 10,
         "type": 12,
-        "keywords": [118, 4, 232],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22612.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22612.webp?version=11",
+        "keywords": [2, 4, 115, 202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=11",
         "limit": 1,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -17892,96 +18387,36 @@
             "range": null
           }
         ],
-        "availableIn": [33771],
-        "factions": [8],
-        "ttsName": "The Darksaber (Bo-Katan)",
+        "availableIn": [34888],
+        "ttsName": "The Darksaber (Gar)",
         "unavailableWith": [
           "The Darksaber",
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
           {
             "id": "22611",
-            "propertyName": "upgrades"
-          }
-        ],
-        "poolBonuses": [
-          "extraMercenary"
-        ],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [118, 4, 232]
-            }
-          ]
-        ]
-      },
-      {
-        "id": 22611,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22611.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22611.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [6179, 34881],
-        "ttsName": "The Darksaber (Din)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
             "propertyName": "upgrades"
           },
           {
             "id": "22612",
             "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
           }
         ],
-        "factions": [1, 2, 4, 5, 9, 8]
+        "factions": [1, 2, 4, 5, 9, 8],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [2, 4, 115]
+            }
+          ]
+        ]
       },
       {
         "id": 2632,
@@ -18096,7 +18531,14 @@
               "value": [161, 164, 18]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        },
+        "keywordDetails": {
+          "161": "Empire Trooper Unit",
+          "164": "Corps Trooper Unit"
+        }
       },
       {
         "id": 20269,
@@ -18126,7 +18568,14 @@
               "value": [161, 164, 18]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "18": 1
+        },
+        "keywordDetails": {
+          "161": "Empire Trooper Unit",
+          "164": "Corps Trooper Unit"
+        }
       },
       {
         "id": 19831,
@@ -18235,7 +18684,10 @@
               "value": [62]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "62": 2
+        }
       },
       {
         "id": 19827,
@@ -18300,7 +18752,10 @@
               "value": [75]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "75": 1
+        }
       },
       {
         "id": 120,
@@ -18379,6 +18834,37 @@
         "availableIn": [2108]
       },
       {
+        "id": 16578,
+        "name": "Twin Blaster Cannons",
+        "points": 5,
+        "type": 8,
+        "keywords": [181],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/trimmed/16578.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/16578.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 2,
+              "white": 0
+            },
+            "name": "Twin Blaster Cannons",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 181
+              }
+            ],
+            "range": [1, 3]
+          }
+        ],
+        "availableIn": [25966]
+      },
+      {
         "id": 964,
         "name": "Twin Blaster Cannons",
         "points": 20,
@@ -18413,37 +18899,6 @@
         ],
         "availableIn": [2108],
         "ttsName": "Twin Blaster Cannons (ISP)"
-      },
-      {
-        "id": 16578,
-        "name": "Twin Blaster Cannons",
-        "points": 5,
-        "type": 8,
-        "keywords": [181],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/trimmed/16578.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/16578.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 2,
-              "white": 0
-            },
-            "name": "Twin Blaster Cannons",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 181
-              }
-            ],
-            "range": [1, 3]
-          }
-        ],
-        "availableIn": [25966]
       },
       {
         "id": 151,
@@ -18718,7 +19173,18 @@
             "property": "affiliation",
             "value": 1082
           }
-        ]
+        ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [36]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "36": 1
+        }
       },
       {
         "id": 178,
@@ -18946,7 +19412,10 @@
               "value": [110]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "110": 2
+        }
       },
       {
         "id": 24088,
@@ -18974,7 +19443,18 @@
           }
         ],
         "addsFigures": 1,
-        "factions": [21]
+        "factions": [21],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [50, 87]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "50": 1
+        }
       },
       {
         "id": 24089,
@@ -19085,7 +19565,18 @@
             "range": [1, 3]
           }
         ],
-        "factions": [21]
+        "factions": [21],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [53]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "53": 2
+        }
       },
       {
         "id": 24090,
@@ -19150,7 +19641,13 @@
               "value": [164, 6]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "6": 1
+        },
+        "keywordDetails": {
+          "164": "Mercenary Trooper"
+        }
       },
       {
         "id": 16553,
@@ -19175,10 +19672,13 @@
           [
             {
               "property": "keywords",
-              "value": [74, 37]
+              "value": [74]
             }
           ]
-        ]
+        ],
+        "keywordValues": {
+          "74": 2
+        }
       },
       {
         "id": 29,
@@ -19347,7 +19847,11 @@
         "exhausts": null,
         "unique": null,
         "availableIn": [37050],
-        "factions": [21]
+        "factions": [21],
+        "keywordValues": {
+          "6": 2,
+          "115": 2
+        }
       },
       {
         "id": 24091,
@@ -21498,10 +22002,11 @@
         "faction": 1,
         "unitType": 3,
         "health": 6,
-        "courage": 4,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 4,
         "attackSurge": "crit",
         "keywordValues": {
           "37": 1,
@@ -21575,10 +22080,11 @@
         "faction": 2,
         "unitType": 2,
         "health": 3,
-        "courage": 0,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 0,
         "attackSurge": "hit",
         "keywordValues": {
           "54": 1,
@@ -22141,10 +22647,11 @@
         "faction": 2,
         "unitType": 3,
         "health": 11,
-        "courage": 8,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 8,
         "keywordValues": {
           "53": 2,
           "79": 5,
@@ -22209,10 +22716,11 @@
         "faction": 1,
         "unitType": 2,
         "health": 7,
-        "courage": 5,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 5,
         "attackSurge": "crit",
         "keywordValues": {
           "44": 3,
@@ -22321,7 +22829,7 @@
             "rank": 2
           }
         ],
-        "upgradeTypes": [4, 1, 2, 3, {
+        "upgradeTypes": [4, 1, 2, 3, 26, {
             "id": 4,
             "unlockedBy": 21907
           },
@@ -23091,10 +23599,11 @@
         "faction": 2,
         "unitType": 3,
         "health": 8,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 6,
         "keywordValues": {
           "53": 2,
           "78": 1,
@@ -23167,10 +23676,11 @@
         "faction": 1,
         "unitType": 2,
         "health": 6,
-        "courage": 4,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 4,
         "attackSurge": "hit",
         "keywordValues": {
           "53": 3,
@@ -23869,10 +24379,11 @@
         "faction": 4,
         "unitType": 3,
         "health": 5,
-        "courage": 3,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 3,
         "attackSurge": "hit",
         "keywordValues": {
           "53": 2,
@@ -24489,10 +25000,11 @@
         "faction": 4,
         "unitType": 3,
         "health": 9,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 6,
         "attackSurge": "hit",
         "keywordValues": {
           "53": 2,
@@ -24555,10 +25067,11 @@
         "faction": 5,
         "unitType": 3,
         "health": 9,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 6,
         "attackSurge": "hit",
         "keywordValues": {
           "53": 2,
@@ -25030,10 +25543,11 @@
         "faction": 5,
         "unitType": 2,
         "health": 3,
-        "courage": 0,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": false,
+        "resilience": 0,
         "keywordValues": {
           "50": 1,
           "54": 1,
@@ -25095,10 +25609,11 @@
         "faction": 4,
         "unitType": 3,
         "health": 6,
-        "courage": 4,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 4,
         "attackSurge": "hit",
         "keywordValues": {
           "37": 1,
@@ -25777,10 +26292,11 @@
         "faction": 4,
         "unitType": 2,
         "health": 8,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 6,
         "keywordValues": {
           "53": 2,
           "54": 1,
@@ -25835,10 +26351,11 @@
         "faction": 1,
         "unitType": 2,
         "health": 8,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 6,
         "keywordValues": {
           "79": 5,
           "155": 2
@@ -25882,10 +26399,11 @@
         "faction": 2,
         "unitType": 2,
         "health": 8,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 6,
         "keywordValues": {
           "53": 2,
           "54": 1,
@@ -26418,10 +26936,11 @@
         "faction": 4,
         "unitType": 2,
         "health": 6,
-        "courage": 3,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 3,
         "attackSurge": "hit",
         "keywordValues": {
           "54": 2,
@@ -26472,10 +26991,11 @@
         "faction": 5,
         "unitType": 2,
         "health": 6,
-        "courage": 4,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 4,
         "attackSurge": "hit",
         "keywordValues": {
           "79": 3,
@@ -26529,10 +27049,11 @@
         "faction": 4,
         "unitType": 2,
         "health": 7,
-        "courage": 5,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 5,
         "attackSurge": "hit",
         "keywordValues": {
           "54": 1,
@@ -26580,10 +27101,11 @@
         "faction": 5,
         "unitType": 3,
         "health": 11,
-        "courage": 7,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 7,
         "attackSurge": "hit",
         "keywordValues": {
           "53": 2,
@@ -26712,6 +27234,9 @@
         "keywordValues": {
           "13": 2
         },
+        "keywordDetails": {
+          "134": "Dodge 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -26805,8 +27330,10 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "keywordValues": {
-          "13": 2,
-          "134": 1
+          "13": 2
+        },
+        "keywordDetails": {
+          "134": "Dodge 1"
         },
         "weapons": [
           {
@@ -26881,8 +27408,10 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "keywordValues": {
-          "62": 1,
-          "134": 1
+          "62": 1
+        },
+        "keywordDetails": {
+          "134": "Aim 1"
         },
         "weapons": [
           {
@@ -27018,8 +27547,8 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
-        "keywordValues": {
-          "134": 1
+        "keywordDetails": {
+          "134": "Aim 1"
         },
         "weapons": [
           {
@@ -27064,8 +27593,10 @@
         "defenseSurge": true,
         "keywordValues": {
           "1": 2,
-          "36": 1,
-          "134": 1
+          "36": 1
+        },
+        "keywordDetails": {
+          "134": "Aim 1"
         },
         "weapons": [
           {
@@ -27192,10 +27723,11 @@
         "faction": 6,
         "unitType": 2,
         "health": 8,
-        "courage": 6,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 6,
         "keywordValues": {
           "79": 5,
           "155": 2
@@ -27251,7 +27783,8 @@
         "attackSurge": "crit",
         "keywordValues": {
           "21": 3,
-          "69": 3
+          "69": 3,
+          "235": 2
         },
         "weapons": [
           {
@@ -27339,6 +27872,9 @@
           "1": 2,
           "8": 2,
           "53": 2
+        },
+        "keywordDetails": {
+          "134": "Aim 1 or Dodge 1"
         },
         "weapons": [
           {
@@ -27471,6 +28007,7 @@
         "keywordValues": {
           "1": 1,
           "8": 1,
+          "11": 3,
           "13": 3
         },
         "weapons": [
@@ -27572,14 +28109,18 @@
         "faction": 6,
         "unitType": 2,
         "health": 3,
-        "courage": 0,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 0,
         "attackSurge": "hit",
         "keywordValues": {
           "54": 1,
           "58": 1
+        },
+        "keywordDetails": {
+          "134": "Aim 1 or Dodge 1"
         },
         "weapons": [
           {
@@ -27709,8 +28250,10 @@
           "1": 1,
           "8": 1,
           "18": 1,
-          "53": 2,
-          "134": 1
+          "53": 2
+        },
+        "keywordDetails": {
+          "134": "Standby 1"
         },
         "weapons": [
           {
@@ -27789,6 +28332,7 @@
         "attackSurge": "crit",
         "keywordValues": {
           "8": 1,
+          "44": 1,
           "53": 2,
           "79": 1
         },
@@ -27883,6 +28427,7 @@
         "attackSurge": "hit",
         "keywordValues": {
           "8": 1,
+          "44": 1,
           "79": 1
         },
         "weapons": [
@@ -28173,6 +28718,9 @@
         "keywordValues": {
           "1": 2
         },
+        "keywordDetails": {
+          "134": "Dodge 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -28306,8 +28854,10 @@
         "keywordValues": {
           "8": 2,
           "37": 1,
-          "90": 2,
-          "134": 1
+          "90": 2
+        },
+        "keywordDetails": {
+          "134": "Dodge 1"
         },
         "weapons": [
           {
@@ -28473,10 +29023,11 @@
         "faction": 6,
         "unitType": 2,
         "health": 11,
-        "courage": 8,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 8,
         "attackSurge": "crit",
         "keywordValues": {
           "6": 3,
@@ -28601,8 +29152,10 @@
         "defenseDie": "white",
         "defenseSurge": false,
         "keywordValues": {
-          "73": 1,
-          "134": 1
+          "73": 1
+        },
+        "keywordDetails": {
+          "134": "Surge 1"
         },
         "weapons": [
           {
@@ -28667,6 +29220,9 @@
         "keywordValues": {
           "6": 2
         },
+        "keywordDetails": {
+          "134": "Aim 1 or Dodge 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -28712,10 +29268,11 @@
         "faction": 2,
         "unitType": 2,
         "health": 11,
-        "courage": 8,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 8,
         "attackSurge": "hit",
         "keywordValues": {
           "44": 5,
@@ -28817,10 +29374,11 @@
         "faction": 5,
         "unitType": 3,
         "health": 11,
-        "courage": 7,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 7,
         "keywordValues": {
           "53": 3,
           "79": 5,
@@ -28941,10 +29499,11 @@
         "faction": 4,
         "unitType": 2,
         "health": 6,
-        "courage": 3,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 3,
         "attackSurge": "hit",
         "keywordValues": {
           "54": 2,
@@ -29447,6 +30006,11 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "73": 1,
+          "85": 1,
+          "143": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -29510,7 +30074,8 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "keywordValues": {
-          "79": 1
+          "79": 1,
+          "215": 1
         },
         "weapons": [
           {
@@ -29578,6 +30143,14 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "73": 2,
+          "85": 1,
+          "143": 1
+        },
+        "keywordDetails": {
+          "134": "Recover"
+        },
         "weapons": [
           {
             "dice": {
@@ -29833,10 +30406,11 @@
         "faction": 5,
         "unitType": 3,
         "health": 5,
-        "courage": 3,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 3,
         "attackSurge": "hit",
         "keywordValues": {
           "37": 1,
@@ -30148,6 +30722,7 @@
         "keywordValues": {
           "8": 1,
           "18": 1,
+          "36": 1,
           "37": 2
         },
         "weapons": [
@@ -30344,6 +30919,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "79": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -30424,6 +31002,10 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "37": 1,
+          "110": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -30480,6 +31062,13 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 2,
+          "37": 1
+        },
+        "keywordDetails": {
+          "134": "Recover"
+        },
         "weapons": [
           {
             "dice": {
@@ -30583,6 +31172,12 @@
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": false,
+        "keywordDetails": {
+          "11": "X",
+          "53": "X",
+          "75": "X",
+          "134": "Dodge X"
+        },
         "weapons": [
           {
             "dice": {
@@ -30648,6 +31243,13 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "8": 1,
+          "50": 1
+        },
+        "keywordDetails": {
+          "134": "Move"
+        },
         "weapons": [
           {
             "dice": {
@@ -30724,6 +31326,11 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "8": 1,
+          "13": 3,
+          "18": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -30788,6 +31395,9 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "110": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -30858,6 +31468,9 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "crit",
+        "keywordValues": {
+          "79": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -31009,6 +31622,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "6": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -31071,6 +31687,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "6": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -31137,6 +31756,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordDetails": {
+          "134": "Dodge 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -31218,6 +31840,9 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "28": 1
+        },
         "ttsName": "Jedi Knight General Strong in the Force"
       },
       {
@@ -31459,11 +32084,16 @@
         "faction": 5,
         "unitType": 3,
         "health": 8,
-        "courage": 0,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 0,
         "attackSurge": "crit",
+        "keywordValues": {
+          "79": 1,
+          "217": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -31635,6 +32265,10 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "hit",
+        "keywordValues": {
+          "18": 1,
+          "151": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -31773,6 +32407,11 @@
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "keywordValues": {
+          "110": 3,
+          "111": 1,
+          "185": 3
+        },
         "weapons": [
           {
             "dice": {
@@ -31857,6 +32496,9 @@
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "keywordDetails": {
+          "134": "Aim 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -31969,10 +32611,19 @@
         "faction": 6,
         "unitType": 2,
         "health": 10,
-        "courage": 6,
+        "courage": null,
         "speed": 1,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 6,
+        "keywordValues": {
+          "53": 2,
+          "79": 5,
+          "155": 2
+        },
+        "keywordDetails": {
+          "155": "Rear"
+        },
         "weapons": [
           {
             "dice": {
@@ -32039,6 +32690,11 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "hit",
+        "keywordValues": {
+          "5": 1,
+          "6": 2,
+          "61": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32128,6 +32784,13 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "11": 3,
+          "53": 2
+        },
+        "keywordDetails": {
+          "134": "Aim 1 and Dodge 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -32200,11 +32863,15 @@
         "faction": 5,
         "unitType": 3,
         "health": 3,
-        "courage": 0,
+        "courage": null,
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 0,
         "attackSurge": "hit",
+        "keywordValues": {
+          "79": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32276,6 +32943,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 1,
+          "28": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32352,6 +33023,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "6": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32418,6 +33092,14 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 0,
+        "keywordValues": {
+          "54": 2,
+          "58": 1
+        },
+        "keywordDetails": {
+          "134": "Aim 2 or Surge 2"
+        },
         "weapons": [
           {
             "dice": {
@@ -32522,6 +33204,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2,
+          "18": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32596,6 +33282,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 2,
+          "18": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32669,6 +33359,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2,
+          "18": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -32733,6 +33427,9 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -32808,6 +33505,12 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "128": 2
+        },
+        "keywordDetails": {
+          "134": "Aim 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -32870,6 +33573,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "11": 2
+        },
         "ttsName": "Han & Chewie Notorious Scoundrels",
         "unavailableWith": [
           "Han & Chewie"
@@ -32913,10 +33619,17 @@
         "faction": 4,
         "unitType": 2,
         "health": 5,
-        "courage": 0,
+        "courage": null,
         "speed": 3,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 0,
+        "keywordValues": {
+          "36": 1,
+          "54": 1,
+          "58": 1,
+          "217": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -32993,6 +33706,11 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "1": 2,
+          "13": 1,
+          "28": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33100,6 +33818,9 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -33264,6 +33985,9 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -33342,6 +34066,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2,
+          "231": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -33413,6 +34141,11 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 1,
+          "6": 2,
+          "36": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33466,6 +34199,11 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "1": 1,
+          "21": 2,
+          "115": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33546,6 +34284,11 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "1": 1,
+          "21": 2,
+          "115": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33628,6 +34371,9 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33684,6 +34430,10 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": true,
+        "keywordValues": {
+          "1": 2,
+          "75": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33756,6 +34506,10 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2,
+          "8": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33833,6 +34587,9 @@
         "defenseDie": "red",
         "defenseSurge": false,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -33910,6 +34667,10 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 3,
+          "196": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -33983,6 +34744,13 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "18": 1,
+          "53": 2
+        },
+        "keywordDetails": {
+          "134": "Aim 1 and Dodge 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -34063,6 +34831,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 2,
+          "73": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -34116,6 +34888,9 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -34176,6 +34951,10 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "crit",
+        "keywordValues": {
+          "1": 2,
+          "215": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -34258,6 +35037,11 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2,
+          "6": 1,
+          "107": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -34307,6 +35091,13 @@
         "defenseDie": "red",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "1": 2,
+          "36": 1
+        },
+        "keywordDetails": {
+          "134": "Aim 1"
+        },
         "weapons": [
           {
             "dice": {
@@ -34359,6 +35150,10 @@
         "speed": 3,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "1": 2,
+          "73": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -34482,10 +35277,17 @@
         "faction": 4,
         "unitType": 2,
         "health": 6,
-        "courage": 0,
+        "courage": null,
         "speed": 3,
         "defenseDie": "red",
         "defenseSurge": true,
+        "resilience": 0,
+        "keywordValues": {
+          "28": 1,
+          "54": 1,
+          "58": 1,
+          "217": 3
+        },
         "weapons": [
           {
             "dice": {
@@ -34699,6 +35501,9 @@
         "defenseDie": "white",
         "defenseSurge": true,
         "attackSurge": "hit",
+        "keywordValues": {
+          "50": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -34870,11 +35675,16 @@
         "faction": 4,
         "unitType": 2,
         "health": 6,
-        "courage": 3,
+        "courage": null,
         "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
+        "resilience": 3,
         "attackSurge": "hit",
+        "keywordValues": {
+          "54": 2,
+          "58": 2
+        },
         "weapons": [
           {
             "dice": {
@@ -34916,6 +35726,9 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "148": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -34972,6 +35785,12 @@
         "speed": 3,
         "defenseDie": "red",
         "defenseSurge": false,
+        "keywordValues": {
+          "44": 4,
+          "54": 1,
+          "85": 3,
+          "143": 1
+        },
         "weapons": [
           {
             "dice": {
@@ -39392,7 +40211,7 @@
       {
         "id": 161,
         "name": "Aid",
-        "definition": "When this unit, if it is not Suppressed, would gain 1 or more Aim tokens, Dodge tokens, or Surge tokens, choose another allied unit that has the A\u001Aliation or unit type listed within Range 2 and in LOS of this unit. The chosen unit may gain 1 of those tokens instead. If the chosen unit does, this unit gains 1 Suppression token, if able."
+        "definition": "When this unit, if it is not Suppressed, would gain 1 or more Aim tokens, Dodge tokens, or Surge tokens, choose another allied unit that has the Affiliation or unit type listed within Range 2 and in LOS of this unit. The chosen unit may gain 1 of those tokens instead. If the chosen unit does, this unit gains 1 Suppression token, if able."
       },
       {
         "id": 96,
