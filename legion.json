@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.10.00"
+    "contentVersion": "2026.12.10.01"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -4610,7 +4610,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [2108]
+        "availableIn": [2108],
+        "cardText": "When this unit performs an attack action, after the action is resolved, each defending unit gains 1 observation token."
       },
       {
         "id": 22,
@@ -4805,7 +4806,8 @@
         "keywordValues": {
           "6": 1,
           "151": 1
-        }
+        },
+        "cardText": "Increase this unit's courage by 1."
       },
       {
         "id": 20268,
@@ -4839,7 +4841,8 @@
         "keywordValues": {
           "6": 1,
           "151": 1
-        }
+        },
+        "cardText": "Increase this unit's courage by 1."
       },
       {
         "id": 22901,
@@ -4860,7 +4863,8 @@
               "value": 6
             }
           ]
-        ]
+        ],
+        "cardText": "When another allied unit equipped with Adaptive Combat Network suffers 1 or more wounds, you may exhaust this card. If you do, this unit gains 1 aim token.\nAt the start of the End Phase, ready this card."
       },
       {
         "id": 206,
@@ -4977,7 +4981,8 @@
           "Agent Kallus"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 10]
+        "factions": [1, 2, 4, 5, 10],
+        "cardText": "This unit increases its courage by 1 and gains 1 heavy weapon upgrade icon.\nExhaust, free card action: Choose an enemy unit engaged with this unit. The chosen unit gains 2 immobilize tokens."
       },
       {
         "id": 22902,
@@ -5031,7 +5036,8 @@
               "value": [1, 4, 5, 6, 7, 8, 9]
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit starts a Climb, you may exhaust this card. If you do, this unit uses the movement tool matching its speed during this Climb, instead of the speed-1 tool."
       },
       {
         "id": 18909,
@@ -5104,7 +5110,8 @@
         "unique": false,
         "requiredDivisions": [
           "Dark"
-        ]
+        ],
+        "cardText": "When this unit suffers 1 or more wounds, after the effect is resolved, it gains 1 aim token."
       },
       {
         "id": 22903,
@@ -5117,7 +5124,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": null
+        "unique": null,
+        "cardText": "When an enemy unit within range 2 of this unit uses a Force upgrade that is not Annul, if this unit is not Suppressed, this unit may gain up to 3 suppression tokens. For each suppression token gained in this way, roll 1 red defense die. If the roll contains any block or defense surge results, cancel the effect of the enemy Force upgrade."
       },
       {
         "id": 18476,
@@ -5220,7 +5228,8 @@
           "Asajj Ventress"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "This unit loses AI and gains 1 heavy weapon upgrade icon."
       },
       {
         "id": 173,
@@ -5241,7 +5250,8 @@
               "value": [41]
             }
           ]
-        ]
+        ],
+        "cardText": "Exhaust, free card action: This unit gains Scale until the end of its Activation."
       },
       {
         "id": 16581,
@@ -5265,7 +5275,8 @@
             "in": "33788"
           }
         ],
-        "ttsName": "Astromech"
+        "ttsName": "Astromech",
+        "cardText": "When this unit ends a move within range 1 of 1 or more objective tokens, it gains 1 dodge token."
       },
       {
         "id": 63,
@@ -5634,7 +5645,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 125,
@@ -5657,7 +5669,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "At the start of this unit's Activation, you may exhaust this card. If you do, this unit loses AI: Attack until the end of its Activation."
       },
       {
         "id": 141,
@@ -5814,7 +5827,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 23144,
@@ -5851,7 +5865,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [772, 4919]
+        "availableIn": [772, 4919],
+        "cardText": "Card action: Choose an allied non-Droid Trooper unit within range 1 of this unit and in LOS. Remove 1 wound or poison token from, or restore 1 defeated miniature to, the chosen unit. Then roll 2 white defense dice. The chosen unit gains 1 suppression token for each block and defense surge result rolled."
       },
       {
         "id": 24184,
@@ -5881,7 +5896,8 @@
         },
         "keywordDetails": {
           "164": "BARC Speeder"
-        }
+        },
+        "cardText": "This unit's rank becomes Commander.\nWhen an allied unit within range 2 starts its Activation, you may remove 1 aim token, 1 dodge token, or 1 surge token from this unit. If you do, the allied unit gains 1 token of the corresponding type."
       },
       {
         "id": 112,
@@ -5924,7 +5940,8 @@
             "range": [1, 3]
           }
         ],
-        "availableIn": [44]
+        "availableIn": [44],
+        "cardText": "Reduce your maximum speed by 1."
       },
       {
         "id": 113,
@@ -5956,7 +5973,8 @@
             "range": [2, 4]
           }
         ],
-        "availableIn": [44]
+        "availableIn": [44],
+        "cardText": "This unit reduces its maximum speed by 1."
       },
       {
         "id": 100,
@@ -5987,7 +6005,8 @@
             "range": [1, 3]
           }
         ],
-        "availableIn": [44]
+        "availableIn": [44],
+        "cardText": "This unit reduces its maximum speed by 1."
       },
       {
         "id": 205,
@@ -6016,7 +6035,8 @@
         "unavailableWith": [
           "Baron Rudor"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "After this unit makes a Recover action, it gains 1 aim token."
       },
       {
         "id": 40,
@@ -6029,7 +6049,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When this unit makes an attack with a ranged weapon that has Fixed, during the Form Attack Pool step you may exhaust this card. If you do, add 2 white attack dice to the attack pool and the attack pool gains Suppressive."
       },
       {
         "id": 22659,
@@ -6047,7 +6068,8 @@
         "unavailableWith": [
           "Battlemaster"
         ],
-        "factions": [1, 2, 4, 5, 8]
+        "factions": [1, 2, 4, 5, 8],
+        "cardText": "The first time each game this unit would discard a Gear, Grenades, or Comms upgrade card, that upgrade card is exhausted instead."
       },
       {
         "id": 22904,
@@ -6060,7 +6082,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": null
+        "unique": null,
+        "cardText": "When this unit or an allied Trooper unit within range 1 attacks, you may exhaust this card. If you do, upgrade 2 of the attacking unit's attack dice.\nAt the end of this unit's Activation, you may ready this card."
       },
       {
         "id": 413,
@@ -6091,7 +6114,8 @@
         "availableIn": [24, 1527, 1529, 1563, 37051, 37052],
         "keywordValues": {
           "79": 1
-        }
+        },
+        "cardText": "At the start of this unit's Activation, you may flip this card.\nFlipped side: this unit reduces its maximum speed by 1 and gains Armor 1."
       },
       {
         "id": 145,
@@ -6156,7 +6180,8 @@
           }
         ],
         "addsFigures": 1,
-        "availableIn": [33773]
+        "availableIn": [33773],
+        "cardText": "At the start of this unit's Activation, you may exhaust this card. If you do, this unit gains Charge until the end of its Activation."
       },
       {
         "id": 175,
@@ -6282,7 +6307,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [32592]
+        "availableIn": [32592],
+        "cardText": "This unit loses the Shadow Collective affiliation and gains the Black Sun affiliation.\nAt the start of the Activation Phase, this unit gains 1 aim token or 1 dodge token if there are 1 or more other allied Black Sun units within range 1 of this unit."
       },
       {
         "id": 2566,
@@ -6313,7 +6339,8 @@
               "value": [121]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Cache: Dodge 1 even if this miniature is defeated."
       },
       {
         "id": 2567,
@@ -6347,7 +6374,8 @@
         ],
         "keywordDetails": {
           "134": "Surge 1"
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 16554,
@@ -6377,7 +6405,8 @@
         ],
         "keywordValues": {
           "23": 1
-        }
+        },
+        "cardText": "When this unit defends against a ranged attack, if it suffered no wounds from that attack, it does not gain suppression tokens during the Assign Suppression Token to Defender step of that attack. Additionally, this unit does not gain suppression tokens from using the Guardian X keyword."
       },
       {
         "id": 22513,
@@ -6410,7 +6439,8 @@
             "property": "affiliation",
             "value": 1081
           }
-        ]
+        ],
+        "cardText": "At the start of this unit's Activation, you may exhaust this card. If you do, this unit removes any number of suppression tokens and gains Charge until the end of its Activation."
       },
       {
         "id": 4441,
@@ -6438,7 +6468,8 @@
         },
         "keywordDetails": {
           "211": "Aim, Attack"
-        }
+        },
+        "cardText": "If this unit chooses a Commander as the target of Bounty, this unit's weapons gain Pierce 1.\nIf this unit chooses an Operative as the target of Bounty, this unit's weapons gain Suppressive."
       },
       {
         "id": 51,
@@ -6525,7 +6556,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
-        "unique": false
+        "unique": false,
+        "cardText": "At the start of this unit's Activation, you may discard this card to treat this unit's maximum speed as 3 until the end of the Round. If you do, during the End Phase, this unit gains 1 immobilize token."
       },
       {
         "id": 160,
@@ -6627,42 +6659,6 @@
         ]
       },
       {
-        "id": 24209,
-        "name": "C-3PO",
-        "points": 15,
-        "type": 15,
-        "keywords": [125, 97],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24209.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24209.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 0,
-              "white": 1
-            },
-            "name": "Clumsy Kick",
-            "melee": true,
-            "keywords": [],
-            "range": null
-          }
-        ],
-        "availableIn": [56],
-        "ttsName": "C-3PO Human Cyborg Relations",
-        "unavailableWith": [
-          "C-3PO",
-          {
-            "id": "131",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 13]
-      },
-      {
         "id": 131,
         "name": "C-3PO",
         "points": 7,
@@ -6699,6 +6695,42 @@
         "factions": [1, 2, 4, 5, 13]
       },
       {
+        "id": 24209,
+        "name": "C-3PO",
+        "points": 15,
+        "type": 15,
+        "keywords": [125, 97],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24209.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24209.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 0,
+              "white": 1
+            },
+            "name": "Clumsy Kick",
+            "melee": true,
+            "keywords": [],
+            "range": null
+          }
+        ],
+        "availableIn": [56],
+        "ttsName": "C-3PO Human Cyborg Relations",
+        "unavailableWith": [
+          "C-3PO",
+          {
+            "id": "131",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 13]
+      },
+      {
         "id": 9399,
         "name": "Call to Arms",
         "points": 5,
@@ -6721,7 +6753,8 @@
               "value": 7
             }
           ]
-        ]
+        ],
+        "cardText": "Exhaust, free card action: This unit gains Charge until the end of the Round. This unit gains 1 suppression token."
       },
       {
         "id": 20800,
@@ -6772,7 +6805,8 @@
         "factions": [1, 2, 4, 5, 24],
         "keywordValues": {
           "11": 1
-        }
+        },
+        "cardText": "This card starts the game with this side face up. This unit increases its courage by 1 and gains 1 heavy weapon upgrade icon. When 1 or more miniatures in this unit are defeated, you may flip this card.\nFlipped side: This unit changes its courage to \"–\". Once per Turn, when this unit forms an attack pool, add 1 white attack die to the attack pool for each miniature from this unit that was previously defeated."
       },
       {
         "id": 23148,
@@ -6790,7 +6824,8 @@
         "unavailableWith": [
           "Caught in a Web"
         ],
-        "factions": [1, 2, 4, 5, 15]
+        "factions": [1, 2, 4, 5, 15],
+        "cardText": "Card action: Choose up to 2 enemy units within range 5 and in LOS. Each chosen unit gains 1 ploy token. Admiral Trench may make this action twice per Activation.\nWhen an enemy Trooper unit within range 5 and in LOS that has 1 or more ploy tokens attacks an allied unit, you may spend 1 of those tokens. If you do, after the attack is resolved, the enemy unit gains 2 suppression tokens."
       },
       {
         "id": 22599,
@@ -6837,7 +6872,8 @@
               "value": [231]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit changes its affiliation to Children of the Watch."
       },
       {
         "id": 21913,
@@ -6882,7 +6918,8 @@
               "value": 8
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit attacks, during the Form Attack Pool step, choose 1 of this unit's attack pools. This unit may upgrade 1 attack die in that attack pool for each miniature adding a weapon to the chosen attack pool.\nWhen this unit defends, for each miniature in this unit, you may upgrade 1 of this unit's defense dice."
       },
       {
         "id": 23419,
@@ -6958,7 +6995,8 @@
         ],
         "keywordValues": {
           "36": 1
-        }
+        },
+        "cardText": "This miniature has Tough."
       },
       {
         "id": 22597,
@@ -6992,7 +7030,8 @@
               "value": 9
             }
           ]
-        ]
+        ],
+        "cardText": "This unit changes its affiliation to Children of the Watch.\nIf this unit is a Mandalorian Warrior unit, it gains This Is the Way: Dodge 1. If this unit is a Mandalorian Warrior (Fire Support) unit, it gains This Is the Way: Aim 1 instead."
       },
       {
         "id": 19833,
@@ -7005,7 +7044,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When this unit attacks, it may discard this card during the Reroll Dice step. If it does, it rerolls all of its attack dice, then converts any surge results as normal. You may not further modify the attack roll.\nWhen this unit defends, it may discard this card during the Reroll Dice step. If it does, it rerolls all of its defense dice, then converts any defense surge results as normal. You may not further modify the defense roll."
       },
       {
         "id": 22595,
@@ -7039,7 +7079,8 @@
               "value": 9
             }
           ]
-        ]
+        ],
+        "cardText": "This unit changes its affiliation to Clan Kryze."
       },
       {
         "id": 22598,
@@ -7081,7 +7122,8 @@
               "value": [228]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit changes its affiliation to Clan Saxon."
       },
       {
         "id": 22596,
@@ -7123,7 +7165,8 @@
               "value": [230]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit changes its affiliation to Clan Wren."
       },
       {
         "id": 16556,
@@ -7182,7 +7225,8 @@
           "Clone Captain Rex"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 16]
+        "factions": [1, 2, 4, 5, 16],
+        "cardText": "This unit increases its courage by 1 and gains 1 command and 1 training upgrade icon.\nWhen this unit defeats an enemy unit, after the effect is resolved, this unit may make 1 free action."
       },
       {
         "id": 16555,
@@ -7289,7 +7333,8 @@
               "value": [127]
             }
           ]
-        ]
+        ],
+        "cardText": "Free card action: Choose an allied Trooper unit within range 2 of this unit. The chosen unit gains 1 surge token and may remove 1 suppression token."
       },
       {
         "id": 194,
@@ -7446,7 +7491,8 @@
             }
           ]
         ],
-        "requiresTier": [5]
+        "requiresTier": [5],
+        "cardText": "When this unit makes an attack action, after the action is resolved, you may choose 1 allied unit within range 1 of this unit. If you do, the chosen unit gains 1 surge token."
       },
       {
         "id": 16567,
@@ -7469,7 +7515,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "This unit gains 1 gear upgrade icon.\nExhaust, free card action: Gain 1 aim, dodge, or surge token."
       },
       {
         "id": 16559,
@@ -7523,7 +7570,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 20718,
@@ -7554,7 +7602,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 98,
@@ -7605,22 +7654,8 @@
         "unavailableWith": [
           "Cold Blooded"
         ],
-        "factions": [1, 2, 4, 5, 9]
-      },
-      {
-        "id": 20282,
-        "name": "Combat Armor",
-        "points": 11,
-        "type": 2,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20282.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20282.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31669, 31670],
-        "ttsName": "Combat Armor (Rebel)"
+        "factions": [1, 2, 4, 5, 9],
+        "cardText": "When this unit ends a move engaged with an enemy unit that it made a ranged attack against this Activation, this unit may make a free attack action, even if it has already made an attack action this Activation.\nAt the end of this unit's Activation, it may remove up to 2 wound tokens."
       },
       {
         "id": 20272,
@@ -7635,7 +7670,24 @@
         "exhausts": null,
         "unique": null,
         "availableIn": [31667, 31668],
-        "ttsName": "Combat Armor (Empire)"
+        "ttsName": "Combat Armor (Empire)",
+        "cardText": "This unit's defense becomes red instead of white, and this unit does not have defense surge: block."
+      },
+      {
+        "id": 20282,
+        "name": "Combat Armor",
+        "points": 11,
+        "type": 2,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20282.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20282.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31669, 31670],
+        "ttsName": "Combat Armor (Rebel)",
+        "cardText": "This unit's defense becomes red instead of white, and this unit does not have defense surge: block."
       },
       {
         "id": 22603,
@@ -7701,7 +7753,8 @@
         "unavailableWith": [
           "Command and Control Uplink"
         ],
-        "factions": [1, 2, 4, 5, 22, 10, 19, 7]
+        "factions": [1, 2, 4, 5, 22, 10, 19, 7],
+        "cardText": "During the Command Phase, after revealing command cards but before determining Priority, you may discard this card. If you do, you may treat your revealed command card as 1 pip lower until the end of the Round."
       },
       {
         "id": 169,
@@ -7726,7 +7779,8 @@
               "value": [2, 3]
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit uses Coordinate, it may issue an order to a unit within range 2 instead of within range 1."
       },
       {
         "id": 1,
@@ -7739,7 +7793,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "Enemy units within range 1 of this unit cannot be issued orders, unless they are issuing an order to themselves."
       },
       {
         "id": 6,
@@ -7855,7 +7910,8 @@
         "keywordValues": {
           "62": 1,
           "178": 1
-        }
+        },
+        "cardText": "While an attack pool contains only this weapon, the attack pool gains Critical 1."
       },
       {
         "id": 21916,
@@ -7978,7 +8034,8 @@
         "availableIn": [23656, 24084],
         "keywordValues": {
           "204": 1
-        }
+        },
+        "cardText": "At the start of this unit's Activation, you may flip this card.\nSniper configuration: while 1 or more of these weapons is in an attack pool, that attack pool gains Lethal 1."
       },
       {
         "id": 22660,
@@ -8009,6 +8066,36 @@
           "8": 1,
           "73": 1
         }
+      },
+      {
+        "id": 24098,
+        "name": "Defend in Depth",
+        "points": 5,
+        "type": 24,
+        "keywords": [161, 141, 61],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24098.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24098.webp?version=11",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31667, 31668],
+        "factions": [22],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [161, 141, 61]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "61": 1
+        },
+        "keywordDetails": {
+          "161": "Emplacement Trooper Unit"
+        },
+        "cardText": "During the End Phase, choose 1 allied Trooper unit within range 1 of this unit. The chosen unit does not remove 1 aim token."
       },
       {
         "id": 20270,
@@ -8044,36 +8131,8 @@
         },
         "keywordDetails": {
           "161": "Emplacement Trooper Unit"
-        }
-      },
-      {
-        "id": 24098,
-        "name": "Defend in Depth",
-        "points": 5,
-        "type": 24,
-        "keywords": [161, 141, 61],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24098.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24098.webp?version=11",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31667, 31668],
-        "factions": [22],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [161, 141, 61]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "61": 1
         },
-        "keywordDetails": {
-          "161": "Emplacement Trooper Unit"
-        }
+        "cardText": "During the End Phase, choose 1 allied Trooper unit within range 1 of this unit. The chosen unit does not remove 1 aim token."
       },
       {
         "id": 961,
@@ -8168,7 +8227,8 @@
         "unique": null,
         "requiredDivisions": [
           "Dark"
-        ]
+        ],
+        "cardText": "Enemy units engaged with this unit downgrade 1 of their defense dice when defending.\nAdditionally, after this unit makes a melee attack, each other enemy unit within range ½ of the defending unit gains 1 suppression token."
       },
       {
         "id": 47,
@@ -8256,7 +8316,8 @@
             "property": "affiliation",
             "value": 965
           }
-        ]
+        ],
+        "cardText": "Once per Round, when this unit is chosen as a target of the This Is the Way keyword, it gains 1 surge token."
       },
       {
         "id": 3650,
@@ -8295,7 +8356,8 @@
         "unavailableWith": [
           "Din's Amban Rifle"
         ],
-        "factions": [1, 2, 4, 5, 8]
+        "factions": [1, 2, 4, 5, 8],
+        "cardText": "Double card action: If this unit is not engaged, it may make a speed-1 move. Then, choose an enemy unit in LOS and roll 1 red attack die. If the result is a hit or critical, the chosen unit suffers 1 wound and gains 1 suppression token."
       },
       {
         "id": 19062,
@@ -8324,7 +8386,8 @@
         ],
         "keywordValues": {
           "1": 2
-        }
+        },
+        "cardText": "Increase this unit's speed by 1."
       },
       {
         "id": 174,
@@ -8363,7 +8426,8 @@
         "availableIn": [63, 64, 25982],
         "keywordValues": {
           "224": 1
-        }
+        },
+        "cardText": "When this weapon is added to an attack pool, other ranged weapons in that attack pool gain Assault 1."
       },
       {
         "id": 84,
@@ -8447,40 +8511,6 @@
         ]
       },
       {
-        "id": 23968,
-        "name": "DLT-19 Stormtrooper",
-        "points": 18,
-        "type": 4,
-        "keywords": [202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23968.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23968.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 0
-            },
-            "name": "DLT-19 Blaster Rifle",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              }
-            ],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [36806],
-        "ttsName": "DLT-19 Stormtrooper (Wet)"
-      },
-      {
         "id": 7,
         "name": "DLT-19 Stormtrooper",
         "points": 20,
@@ -8560,6 +8590,40 @@
             ]
           }
         ]
+      },
+      {
+        "id": 23968,
+        "name": "DLT-19 Stormtrooper",
+        "points": 18,
+        "type": 4,
+        "keywords": [202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23968.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23968.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 0
+            },
+            "name": "DLT-19 Blaster Rifle",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              }
+            ],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [36806],
+        "ttsName": "DLT-19 Stormtrooper (Wet)"
       },
       {
         "id": 52,
@@ -8701,7 +8765,8 @@
               "value": 158
             }
           ]
-        ]
+        ],
+        "cardText": "After this unit makes an attack action during its Activation, if it did not add this weapon to an attack pool during that attack action, it may make a free attack action using only this weapon, even though it has already made an attack action this Turn."
       },
       {
         "id": 20434,
@@ -8752,7 +8817,8 @@
         ],
         "keywordValues": {
           "18": 1
-        }
+        },
+        "cardText": "If this unit has Charge, it gains Tactical 1. If it does not, this unit gains Charge instead."
       },
       {
         "id": 16572,
@@ -8930,28 +8996,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
-      },
-      {
-        "id": 19830,
-        "name": "Dug In",
-        "points": 6,
-        "type": [10, 23],
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19830.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19830.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
         "unique": false,
-        "requiredProperties": [
-          [
-            {
-              "property": "unitType",
-              "value": 4
-            }
-          ]
-        ]
+        "cardText": "When this unit is defending against a ranged attack, at the start of the Apply Dodge and Cover step, it may gain 1 suppression token."
       },
       {
         "id": 24149,
@@ -8965,35 +9011,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31669, 31670]
-      },
-      {
-        "id": 21987,
-        "name": "Dug In",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/21987.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/21987.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31668, 31667]
-      },
-      {
-        "id": 20319,
-        "name": "Dug In",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20319.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20319.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31669, 31670]
+        "availableIn": [31669, 31670],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
         "id": 19897,
@@ -9112,7 +9131,38 @@
           [33777],
           [33791],
           [33794]
-        ]
+        ],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
+      },
+      {
+        "id": 20319,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20319.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20319.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31669, 31670],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
+      },
+      {
+        "id": 21987,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/21987.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/21987.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31668, 31667],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
         "id": 20697,
@@ -9127,6 +9177,28 @@
         "exhausts": null,
         "unique": null,
         "availableIn": [31842, 31843]
+      },
+      {
+        "id": 19830,
+        "name": "Dug In",
+        "points": 6,
+        "type": [10, 23],
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19830.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19830.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "requiredProperties": [
+          [
+            {
+              "property": "unitType",
+              "value": 4
+            }
+          ]
+        ],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
         "id": 24,
@@ -9452,7 +9524,8 @@
             "range": null
           }
         ],
-        "availableIn": [59, 5001]
+        "availableIn": [59, 5001],
+        "cardText": "While this unit is engaged, it can make moves as normal if any unit it is engaged with has 1 or more immobilize tokens."
       },
       {
         "id": 20461,
@@ -9507,7 +9580,8 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
-        "availableIn": [21]
+        "availableIn": [21],
+        "cardText": "While defending against a melee attack, this unit gains Immune: Pierce."
       },
       {
         "id": 21641,
@@ -9632,7 +9706,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When this unit would suffer 1 or more wounds from an enemy attack, you may exhaust this card to prevent suffering up to 2 of those wounds and place an equal number of wound tokens on this card instead. If you do, at the end of this unit's next Activation, this unit removes each wound token from this card and suffers wounds equal to the number of wound tokens removed."
       },
       {
         "id": 2713,
@@ -9645,7 +9720,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
-        "unique": false
+        "unique": false,
+        "cardText": "At the start of this unit's Activation, if it was activated with an order token from the order pool, you may discard this card. If you do, this unit gains 1 aim token, gains 1 dodge token, or removes 1 suppression token."
       },
       {
         "id": 162,
@@ -9689,7 +9765,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "This unit may remove 1 suppression token at the end of the Activation Phase."
       },
       {
         "id": 962,
@@ -9748,7 +9825,8 @@
         "keywordValues": {
           "8": 1,
           "204": 1
-        }
+        },
+        "cardText": "When this unit attacks, the attack pool gains Lethal 1."
       },
       {
         "id": 37,
@@ -9848,7 +9926,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 16575,
@@ -9879,7 +9958,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 9402,
@@ -9902,7 +9982,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "This unit gains 1 training upgrade icon."
       },
       {
         "id": 20458,
@@ -9916,7 +9997,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31844, 31845]
+        "availableIn": [31844, 31845],
+        "cardText": "This unit gains 1 protocol upgrade slot."
       },
       {
         "id": 19832,
@@ -9929,7 +10011,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "At the end of this unit's Activation, you may discard this card. If you do, ready 1 of this unit's non-Force upgrades."
       },
       {
         "id": 24095,
@@ -9943,7 +10026,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [28861]
+        "availableIn": [28861],
+        "cardText": "When this unit attacks an enemy unit within range 3 that is contesting or holding 1 or more objective tokens, after the effect is resolved, the defending unit gains 2 observation tokens."
       },
       {
         "id": 111,
@@ -10038,7 +10122,8 @@
         "unavailableWith": [
           "Fire Control"
         ],
-        "factions": [1, 2, 4, 5, 22, 23]
+        "factions": [1, 2, 4, 5, 22, 23],
+        "cardText": "When another allied unit within range 1 makes a ranged attack against an enemy unit in LOS of this unit, upgrade 2 of the attacking unit's attack dice."
       },
       {
         "id": 87,
@@ -10119,7 +10204,8 @@
               "value": [2, 210]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 22607,
@@ -10163,7 +10249,8 @@
               "value": 9
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit attacks, 1 miniature in this unit may use the weapon below."
       },
       {
         "id": 36,
@@ -10252,7 +10339,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 24078,
@@ -10270,7 +10358,8 @@
         "unavailableWith": [
           "Focused on the Kill"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "When this unit makes an attack against a unit that has 1 or more bounty tokens, the defending unit cannot spend aim tokens, dodge tokens, or surge tokens during that attack.\nThis unit is not defeated when it is assigned wound tokens equal to its wound threshold. At the start of the End Phase, if this unit has a number of wound tokens equal to or greater than its wound threshold, it is defeated."
       },
       {
         "id": 22909,
@@ -10286,7 +10375,8 @@
         "unique": null,
         "requiredDivisions": [
           "Light"
-        ]
+        ],
+        "cardText": "When an allied unit within range 1 of this unit defends against a ranged attack, during the Modify Attack Dice step, you may exhaust this card. If you do, cancel 1 hit result in the attack pool.\nAt the start of this unit's Activation, you may ready this card."
       },
       {
         "id": 22910,
@@ -10299,7 +10389,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
-        "unique": null
+        "unique": null,
+        "cardText": "At the start of this unit's Activation, you may discard this card. If you do, this unit gains Disengage this Round."
       },
       {
         "id": 184,
@@ -10312,7 +10403,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When another allied Trooper unit within range 1 of this unit defends against a ranged attack, during the Modify Attack Dice step, you may exhaust this card to cancel either 1 critical result or up to 2 hit results."
       },
       {
         "id": 8,
@@ -10328,7 +10420,8 @@
         "unique": false,
         "requiredDivisions": [
           "Dark"
-        ]
+        ],
+        "cardText": "Exhaust, free card action: Choose a non-Commander, non-Operative enemy Trooper unit within range 1 of this unit. The chosen unit suffers 1 wound."
       },
       {
         "id": 22911,
@@ -10344,7 +10437,8 @@
         "unique": null,
         "requiredDivisions": [
           "Dark"
-        ]
+        ],
+        "cardText": "Exhaust, free card action: Choose an enemy unit engaged with this unit and roll 3 black attack dice. For each hit rolled, the enemy unit gains 1 suppression token. After the effect is resolved, if the enemy unit is Panicked, it gains 1 poison token and this unit removes 1 wound token. If the enemy unit is Suppressed but not Panicked, it gains 1 immobilize token."
       },
       {
         "id": 22912,
@@ -10368,7 +10462,8 @@
         ],
         "keywordValues": {
           "85": 1
-        }
+        },
+        "cardText": "At the start of this unit's Activation, it may flip up to 1 of its inactive shield tokens."
       },
       {
         "id": 102,
@@ -10381,7 +10476,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "Exhaust, free card action: Choose up to 2 allied units within range 2 of this unit. Each chosen unit gains 1 surge token."
       },
       {
         "id": 11865,
@@ -10416,7 +10512,8 @@
         "availableIn": [19103],
         "keywordValues": {
           "206": 1
-        }
+        },
+        "cardText": "First side: when this unit makes a move action, you may flip this card before placing the movement tool.\nOther side: when this unit makes an attack action, you may flip this card before the Declare Defenders step."
       },
       {
         "id": 9,
@@ -10429,7 +10526,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "Exhaust, free card action: Choose an enemy Trooper unit within range 1 of this unit. The chosen unit makes a speed-1 move, even if it is engaged. You resolve this move."
       },
       {
         "id": 10,
@@ -10442,7 +10540,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "Exhaust, free card action: This unit gains 1 dodge token."
       },
       {
         "id": 9317,
@@ -10478,7 +10577,8 @@
         ],
         "keywordValues": {
           "37": 1
-        }
+        },
+        "cardText": "At the start of the first Activation Phase, this unit gains 1 dodge token."
       },
       {
         "id": 57,
@@ -10504,7 +10604,8 @@
             "keywords": [],
             "range": [1, 1]
           }
-        ]
+        ],
+        "cardText": "While this weapon is in the attack pool, this unit gains surge: critical."
       },
       {
         "id": 2799,
@@ -10530,7 +10631,8 @@
             "property": "affiliation",
             "value": 3
           }
-        ]
+        ],
+        "cardText": "When this unit makes a ranged attack, during the Form Attack Pool step, you may roll 1 red defense die. On a blank result, add 1 white attack die to the attack pool. On a block result, add 1 black die to the attack pool. On a defense surge result, add 1 red die to the attack pool."
       },
       {
         "id": 24030,
@@ -10553,7 +10655,8 @@
               "value": [65, 95]
             }
           ]
-        ]
+        ],
+        "cardText": "Allied Trooper units within range 3 of this unit have Spur."
       },
       {
         "id": 20278,
@@ -10585,7 +10688,8 @@
         },
         "keywordDetails": {
           "161": "Rebel Trooper Unit"
-        }
+        },
+        "cardText": "While within range 1 of this unit, allied Trooper units gain Dauntless."
       },
       {
         "id": 22662,
@@ -10603,7 +10707,8 @@
         "unavailableWith": [
           "Full Beskar Armor"
         ],
-        "factions": [1, 2, 4, 5, 8]
+        "factions": [1, 2, 4, 5, 8],
+        "cardText": "This unit gains defense surge: block."
       },
       {
         "id": 66,
@@ -10726,39 +10831,6 @@
         ]
       },
       {
-        "id": 22419,
-        "name": "GALAAR-90 Sniper Rifle",
-        "points": 35,
-        "type": 4,
-        "keywords": [204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22419.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22419.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 0
-            },
-            "name": "GALAAR-90 Sniper Rifle",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [33772, 33773, 33796, 34890, 4767]
-      },
-      {
         "id": 22654,
         "name": "GALAAR-90 Sniper Rifle",
         "points": 5,
@@ -10806,6 +10878,39 @@
         }
       },
       {
+        "id": 22419,
+        "name": "GALAAR-90 Sniper Rifle",
+        "points": 35,
+        "type": 4,
+        "keywords": [204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22419.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22419.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 1,
+              "white": 0
+            },
+            "name": "GALAAR-90 Sniper Rifle",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              }
+            ],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [33772, 33773, 33796, 34890, 4767]
+      },
+      {
         "id": 21339,
         "name": "Gang Boss",
         "points": 10,
@@ -10838,7 +10943,8 @@
         ],
         "keywordValues": {
           "217": 2
-        }
+        },
+        "cardText": "Only Shadow Collective units may benefit from this unit's Command Vehicle X keyword."
       },
       {
         "id": 22613,
@@ -10977,7 +11083,8 @@
           "General Grievous"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 11]
+        "factions": [1, 2, 4, 5, 11],
+        "cardText": "This unit loses AI and gains 1 heavy weapon upgrade icon.\nWhen this unit attacks, during the Form Attack Pool step, you may upgrade up to 3 of its attack dice. If you do, this unit gains 1 suppression token."
       },
       {
         "id": 20428,
@@ -11010,7 +11117,8 @@
         },
         "keywordDetails": {
           "164": "Clone Trooper"
-        }
+        },
+        "cardText": "This unit gains 1 command upgrade slot."
       },
       {
         "id": 25,
@@ -11109,7 +11217,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 171,
@@ -11150,7 +11259,8 @@
               "value": [210]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 932,
@@ -11237,7 +11347,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": null
+        "unique": null,
+        "cardText": "During the Remove Tokens step, if this unit has 1 or more suppression tokens, it may choose to not remove suppression tokens. If it does not remove any suppression tokens, choose 1 green token on this unit. The chosen token is not removed."
       },
       {
         "id": 199,
@@ -11276,7 +11387,8 @@
               "value": [127]
             }
           ]
-        ]
+        ],
+        "cardText": "Free card action: Choose a friendly Trooper unit at range 2. The chosen unit gains 1 aim token and 1 suppression token."
       },
       {
         "id": 18,
@@ -11342,7 +11454,8 @@
               "value": [68]
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit attacks a unit that has 1 or more bounty tokens, during the Form Attack Pool step, this unit gains 1 aim token.\nWhen this unit defends against an attack made by a unit that has 1 or more bounty tokens, during the Form Attack Pool step, this unit gains 1 dodge token."
       },
       {
         "id": 918,
@@ -11355,7 +11468,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "During the Issue Orders step of the Command Phase, after an enemy unit within range 1 of this unit is issued an order, this unit may issue an order to itself."
       },
       {
         "id": 23420,
@@ -11411,7 +11525,8 @@
         ],
         "keywordDetails": {
           "134": "Aim 1"
-        }
+        },
+        "cardText": "This miniature has Tough.\nOnly this miniature may add weapons to the attack pool when using Gunslinger."
       },
       {
         "id": 22914,
@@ -11427,7 +11542,8 @@
         "unique": null,
         "requiredDivisions": [
           "Dark"
-        ]
+        ],
+        "cardText": "Free card action: This unit may suffer up to 3 wounds.\nWhen this unit makes a melee attack, it may upgrade 1 of its attack dice for each wound token it has."
       },
       {
         "id": 18179,
@@ -11494,50 +11610,6 @@
         "availableIn": [31844, 31845]
       },
       {
-        "id": 20284,
-        "name": "Heavy Blaster Pistol",
-        "points": 12,
-        "type": 12,
-        "keywords": [53, 204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20284.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20284.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 0,
-              "white": 1
-            },
-            "name": "Heavy Blaster Pistol",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 2]
-          }
-        ],
-        "availableIn": [31669, 31670],
-        "ttsName": "Heavy Blaster Pistol (Rebel)",
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [53]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "53": 2
-        }
-      },
-      {
         "id": 20275,
         "name": "Heavy Blaster Pistol",
         "points": 8,
@@ -11583,6 +11655,50 @@
         "keywordValues": {
           "8": 1,
           "73": 1
+        }
+      },
+      {
+        "id": 20284,
+        "name": "Heavy Blaster Pistol",
+        "points": 12,
+        "type": 12,
+        "keywords": [53, 204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20284.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20284.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 0,
+              "white": 1
+            },
+            "name": "Heavy Blaster Pistol",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              }
+            ],
+            "range": [1, 2]
+          }
+        ],
+        "availableIn": [31669, 31670],
+        "ttsName": "Heavy Blaster Pistol (Rebel)",
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [53]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "53": 2
         }
       },
       {
@@ -11666,7 +11782,8 @@
         "unique": null,
         "requiredDivisions": [
           "Light"
-        ]
+        ],
+        "cardText": "When another allied Trooper unit within range 1 of this unit would make a move action, you may exhaust this card. If you do, the allied unit instead makes a Jump 1 action and gains 1 dodge token.\nAt the end of this unit's Activation, ready this card."
       },
       {
         "id": 9625,
@@ -11684,7 +11801,8 @@
         "unavailableWith": [
           "Herbal Medicine"
         ],
-        "factions": [1, 2, 4, 5, 18]
+        "factions": [1, 2, 4, 5, 18],
+        "cardText": "Exhaust, free card action: Choose an allied Ewok Trooper unit within range 1 and in LOS. Remove 1 wound from, or restore 1 defeated miniature to, the chosen unit."
       },
       {
         "id": 19,
@@ -11818,7 +11936,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": null
+        "unique": null,
+        "cardText": "When this unit attacks a Flying Vehicle unit, during the Form Attack Pool step of that attack, that attack pool gains Blast."
       },
       {
         "id": 22917,
@@ -11898,7 +12017,8 @@
               "value": [1, 4, 5, 7, 8, 9]
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit defends against a ranged attack, during the Apply Dodge and Cover step you may discard this card. If you do, this unit rolls red defense dice instead of white defense dice when rolling its cover pool for this attack."
       },
       {
         "id": 107,
@@ -12003,7 +12123,8 @@
         "limit": 2,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "During the Issue Orders step of the Command Phase, you may exhaust this card. If you do, this unit may issue an order to itself."
       },
       {
         "id": 15011,
@@ -12023,7 +12144,8 @@
           "Hunter"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "Free card action: Choose a non-Commander or non-Operative enemy Trooper unit within range 1 and in LOS. Roll 1 black attack die. On a hit or critical result, that unit suffers 1 wound."
       },
       {
         "id": 143,
@@ -12140,7 +12262,8 @@
               "value": [133]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit's melee weapons gain Scatter."
       },
       {
         "id": 24076,
@@ -12158,7 +12281,8 @@
         "unavailableWith": [
           "I Make the Rules Now"
         ],
-        "factions": [1, 2, 4, 5, 9]
+        "factions": [1, 2, 4, 5, 9],
+        "cardText": "At the start of the first Activation Phase, put one of each bane token on this unit. At the start of each Activation Phase, this unit may spend 1 bane token. If it does, resolve the effect that corresponds to the spent bane token:\n• Here I Am: This unit gains Gunslinger until the end of the Round.\n• Smoke and Mirrors: This unit makes a speed-2 move.\n• Kablamo!: This unit immediately makes 1 free attack action.\nWhen this unit defeats an enemy unit that has 1 or more bounty tokens, after the effect is resolved, this unit regains each bane token it has spent this game."
       },
       {
         "id": 30,
@@ -12215,7 +12339,8 @@
         "unavailableIn": [
           [6180],
           [23657]
-        ]
+        ],
+        "cardText": "This unit gains 1 comms upgrade icon. This unit must equip at least 1 comms upgrade."
       },
       {
         "id": 6321,
@@ -12269,22 +12394,8 @@
             "id": 8,
             "propertyName": "factions"
           }
-        ]
-      },
-      {
-        "id": 19896,
-        "name": "Imperial March",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19896.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19896.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [30, 17],
-        "factions": [7]
+        ],
+        "cardText": "This unit gains surge: hit."
       },
       {
         "id": 19828,
@@ -12306,7 +12417,24 @@
             }
           ]
         ],
-        "requiresTier": [2]
+        "requiresTier": [2],
+        "cardText": "When this unit makes a second move action during its Activation, increase its speed by 1 during that move action.\nAdditionally, when this unit makes a move action during its Activation, you may discard this card. If you do, this unit gains Charge until the end of its Activation."
+      },
+      {
+        "id": 19896,
+        "name": "Imperial March",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19896.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19896.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [30, 17],
+        "factions": [7],
+        "cardText": "When this unit makes a second move action during its Activation, increase its speed by 1 during that move action.\nAdditionally, when this unit makes a move action during its Activation, you may discard this card. If you do, this unit gains Charge until the end of its Activation."
       },
       {
         "id": 50,
@@ -12345,7 +12473,8 @@
         ],
         "keywordValues": {
           "6": 1
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 21906,
@@ -12373,7 +12502,8 @@
         ],
         "keywordValues": {
           "110": 1
-        }
+        },
+        "cardText": "If this unit is a Corps unit, it gains 1 heavy weapon upgrade icon.\nWhen this unit declares an attack against an enemy unit that has 1 or more observation tokens, during the Declare Defender step, you may spend 1 of those observation tokens and exhaust this card. If you do, this unit gains 1 aim token.\nExhaust, free card action: Observe 1.\nAt the start of each End Phase, ready this card."
       },
       {
         "id": 204,
@@ -12398,7 +12528,8 @@
               "value": 2
             }
           ]
-        ]
+        ],
+        "cardText": "This unit increases its maximum speed by 1."
       },
       {
         "id": 44,
@@ -12415,7 +12546,8 @@
         "unavailableWith": [
           "Improvised Orders"
         ],
-        "factions": [1, 2, 4, 5, 10, 24, 9, 11, 23, 21, 19, 12, 14, 13, 8, 15, 16, 17, 7, 18, 20]
+        "factions": [1, 2, 4, 5, 10, 24, 9, 11, 23, 21, 19, 12, 14, 13, 8, 15, 16, 17, 7, 18, 20],
+        "cardText": "During the Activation Phase, after you draw an order token from your order pool, you may exhaust this card. If you do, draw a second order token from your order pool and choose 1 of the drawn order tokens to use. Then shuffle the other order token back into your order pool."
       },
       {
         "id": 22918,
@@ -12436,7 +12568,8 @@
               "value": [2, 3]
             }
           ]
-        ]
+        ],
+        "cardText": "When an allied Trooper unit within range 1 of this unit is issued an order, this unit may issue an order to itself."
       },
       {
         "id": 11867,
@@ -12458,7 +12591,8 @@
               "value": [115]
             }
           ]
-        ]
+        ],
+        "cardText": "When an enemy unit within range 1 exhausts a Force upgrade, you may roll a red defense die. On a block or defense surge result, cancel that upgrade's effect. The upgrade remains exhausted."
       },
       {
         "id": 9400,
@@ -12472,7 +12606,8 @@
         "exhaustsPerTurn": null,
         "exhausts": true,
         "unique": null,
-        "availableIn": [16377, 15784]
+        "availableIn": [16377, 15784],
+        "cardText": "Free card action: This unit may discard this card to choose an enemy Trooper unit in base contact with this unit's unit leader. If the chosen unit has 1 or more heavy weapon or gear upgrades equipped, discard 1 of those non-unique or limited upgrades. Then this unit suffers 1 wound."
       },
       {
         "id": 188,
@@ -12485,7 +12620,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "Allied units within range 4 of this unit may use its courage when checking if they are Panicked. This range can be reduced by other effects."
       },
       {
         "id": 628,
@@ -12498,7 +12634,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "During the Activation Phase, when an enemy unit starts its Activation within range 1 of this unit, this unit may gain 1 surge token."
       },
       {
         "id": 20429,
@@ -12545,7 +12682,8 @@
               "value": [72]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit gains 1 Force upgrade slot."
       },
       {
         "id": 18478,
@@ -12618,7 +12756,8 @@
         ],
         "keywordValues": {
           "204": 1
-        }
+        },
+        "cardText": "This unit gains surge: hit. This unit's melee weapons gain Lethal 1."
       },
       {
         "id": 32,
@@ -12634,7 +12773,8 @@
         "unique": false,
         "requiredDivisions": [
           "Light"
-        ]
+        ],
+        "cardText": "Exhaust, free card action: Choose a non-Commander, non-Operative enemy Trooper unit within range 2 of this unit. The chosen unit gains 2 suppression tokens."
       },
       {
         "id": 20430,
@@ -12675,7 +12815,8 @@
         "unavailableWith": [
           "Jedi Negotiator"
         ],
-        "factions": [1, 2, 4, 5, 23, 21, 12]
+        "factions": [1, 2, 4, 5, 23, 21, 12],
+        "cardText": "This unit gains 1 training upgrade slot."
       },
       {
         "id": 20438,
@@ -12701,7 +12842,8 @@
         ],
         "keywordValues": {
           "1": 2
-        }
+        },
+        "cardText": "This unit gains 1 Force upgrade slot. When this unit would discard 1 or more Force upgrades, exhaust those upgrades instead."
       },
       {
         "id": 20435,
@@ -12728,7 +12870,8 @@
         "keywordValues": {
           "1": 1,
           "178": 1
-        }
+        },
+        "cardText": "If this unit has Block, it gains Outmaneuver. If it does not, this unit gains Block instead. This unit's melee weapons gain Critical 1."
       },
       {
         "id": 20436,
@@ -12871,7 +13014,8 @@
         ],
         "keywordValues": {
           "13": 2
-        }
+        },
+        "cardText": "This unit gains 1 heavy weapon upgrade icon."
       },
       {
         "id": 166,
@@ -12931,7 +13075,8 @@
         "exhaustsPerTurn": null,
         "exhausts": true,
         "unique": null,
-        "availableIn": [23656, 24084]
+        "availableIn": [23656, 24084],
+        "cardText": "When this unit would suffer 1 or more wounds from a non-melee attack, you may discard this card. If you do, this unit suffers 1 wound instead."
       },
       {
         "id": 22963,
@@ -12988,7 +13133,8 @@
               "value": [133]
             }
           ]
-        ]
+        ],
+        "cardText": "Exhaust, free card action: Choose another allied unit within range 1. This unit and the chosen unit may each remove up to 1 suppression token. For each suppression token removed in this way, this unit gains 1 surge token."
       },
       {
         "id": 20803,
@@ -13028,7 +13174,8 @@
           [19103]
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 20]
+        "factions": [1, 2, 4, 5, 20],
+        "cardText": "This unit loses AI and gains 1 heavy weapon upgrade icon.\nOnce per Turn, when this unit makes an attack, it may upgrade 1 attack die for each miniature from this unit that was previously defeated."
       },
       {
         "id": 20841,
@@ -13068,7 +13215,8 @@
           [19103]
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 20]
+        "factions": [1, 2, 4, 5, 20],
+        "cardText": "This unit gains 1 heavy weapon upgrade icon. This unit loses AI.\nWhen this unit attacks, it may upgrade 1 attack die for each miniature from this unit that was previously defeated."
       },
       {
         "id": 16579,
@@ -13187,7 +13335,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31844, 31845]
+        "availableIn": [31844, 31845],
+        "cardText": "Exhaust, free card action: Choose another allied unit that has the AI keyword within range 2 of this unit. Choose and resolve 1 of the following effects:\n• Remove up to 3 suppression tokens or up to 1 immobilize token from the chosen unit.\n• The chosen unit gains 1 aim token or 1 dodge token.\n• Ready 1 of the chosen unit's exhausted upgrade cards."
       },
       {
         "id": 99,
@@ -13237,7 +13386,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [33593]
+        "availableIn": [33593],
+        "cardText": "At the start of this unit's Activation, it may remove any number of tokens from this card to gain the matching tokens.\nWhen this unit chooses itself as part of a Calculate Odds action, instead of gaining 1 aim token and 1 dodge token, this card may gain 1 surge token, and 1 aim token or 1 dodge token instead."
       },
       {
         "id": 149,
@@ -13255,7 +13405,8 @@
         "unavailableWith": [
           "Lok Durd"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "This unit loses AI: Attack.\nExhaust, free card action: This unit's weapons gain Suppressive until the end of its Activation."
       },
       {
         "id": 618,
@@ -13383,7 +13534,8 @@
           "Luke Skywalker"
         ],
         "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 13]
+        "factions": [1, 2, 4, 5, 13],
+        "cardText": "This unit increases its courage by 1 and gains 1 heavy weapon upgrade icon.\nWhen this unit attacks, after the effect is resolved, you may choose an allied unit within range 2. The chosen unit removes up to 2 suppression tokens."
       },
       {
         "id": 22919,
@@ -13408,7 +13560,8 @@
               "value": [14, 141]
             }
           ]
-        ]
+        ],
+        "cardText": "While this unit does not have an order token, it has Low Profile."
       },
       {
         "id": 92,
@@ -13547,7 +13700,8 @@
         "availableIn": [4417],
         "keywordValues": {
           "224": 1
-        }
+        },
+        "cardText": "When this weapon is added to an attack pool, other ranged weapons in that attack pool gain Assault 1."
       },
       {
         "id": 19064,
@@ -13603,7 +13757,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 2716,
@@ -13626,7 +13781,8 @@
               "value": [121]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Cache: Surge 2 even if this miniature is defeated."
       },
       {
         "id": 91,
@@ -13686,7 +13842,8 @@
         ],
         "keywordValues": {
           "185": 4
-        }
+        },
+        "cardText": "At the start of the first Command Phase, put 1 advantage token on this card.\nAt the start of this unit's Activation, you may spend 1 advantage token on this card. If you do, this unit may make an additional attack action this Activation. Until the end of the Turn, this unit cannot make an attack against a unit it has already made an attack against this Turn.\nWhen this unit defeats an enemy unit that has one or more bounty tokens, put 1 advantage token on this card."
       },
       {
         "id": 6320,
@@ -13834,7 +13991,8 @@
         "unavailableIn": [
           [32595],
           [32232]
-        ]
+        ],
+        "cardText": "When this unit attacks an enemy unit that is holding or contesting 1 or more objective tokens, during the Reroll Attack Dice step, you may exhaust this card. If you do, this unit rerolls 1 attack die.\nAt the start of this unit's Activation, ready this card."
       },
       {
         "id": 20459,
@@ -14041,7 +14199,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 3648,
@@ -14063,7 +14222,8 @@
               "value": [211]
             }
           ]
-        ]
+        ],
+        "cardText": "While building an army, an allied Grogu gains Counterpart: IG-11."
       },
       {
         "id": 948,
@@ -14232,7 +14392,8 @@
               "value": [4]
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit defends against a ranged attack, during the Reroll Defense Dice step, you may exhaust this card. If you do, this unit rerolls all of its defense dice."
       },
       {
         "id": 179,
@@ -14276,7 +14437,8 @@
           "33793",
           "33794",
           "36283"
-        ]
+        ],
+        "cardText": "At the start of this unit's Activation, it may flip this card.\nDefensive Stance: when this unit makes a dodge action, it gains 2 dodge tokens instead of the normal 1. This unit cannot spend aim tokens.\nOffensive Stance: when this unit makes an aim action, it gains 2 aim tokens instead of the normal 1. This unit cannot spend dodge tokens."
       },
       {
         "id": 129,
@@ -14300,7 +14462,8 @@
         ],
         "keywordValues": {
           "18": 1
-        }
+        },
+        "cardText": "Exhaust, free card action: During its next move action this Activation, this unit has Tactical 1."
       },
       {
         "id": 15628,
@@ -14378,7 +14541,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When this unit is attacking a Trooper unit that has 1 or more wound tokens, during the Roll Attack Dice step, this unit may gain 1 aim token."
       },
       {
         "id": 9626,
@@ -14396,7 +14560,8 @@
         "unavailableWith": [
           "Onward to Victory"
         ],
-        "factions": [1, 2, 4, 5, 18]
+        "factions": [1, 2, 4, 5, 18],
+        "cardText": "At the start of the Activation Phase, you may exhaust this card. If you do, at the start of the next End Phase, discard this card. While this card is exhausted, each time an enemy unit is defeated, after the effect is resolved, 1 allied Ewok Trooper unit may make a speed-1 move."
       },
       {
         "id": 136,
@@ -14419,7 +14584,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "When this unit uses Coordinate, it can issue an order to a unit within range 2 instead of within range 1."
       },
       {
         "id": 154,
@@ -14512,7 +14678,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
-        "unique": null
+        "unique": null,
+        "cardText": "When this unit attacks, during the Form Attack Pool step, you may discard this card. If you do, that attack pool gains Anti-Personnel 2 and Overwhelm."
       },
       {
         "id": 42,
@@ -14528,7 +14695,8 @@
         "unique": false,
         "keywordValues": {
           "202": 1
-        }
+        },
+        "cardText": "When this unit makes an attack with a ranged weapon that has Fixed, during the Form Attack Pool step you may exhaust this card. If you do, add 1 black attack die to the attack pool and the attack pool gains Impact 1."
       },
       {
         "id": 20452,
@@ -14542,7 +14710,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31844, 31845]
+        "availableIn": [31844, 31845],
+        "cardText": "Exhaust, free card action: Choose another allied unit that has the AI keyword within range 2 of this unit. The chosen unit makes a speed-2 move, then gains 1 immobilize token."
       },
       {
         "id": 72,
@@ -14726,7 +14895,8 @@
         "keywordValues": {
           "85": 1,
           "143": 1
-        }
+        },
+        "cardText": "During the End Phase, if this unit did not flip any active shield tokens this Round, it may flip up to 1 of its inactive shield tokens."
       },
       {
         "id": 88,
@@ -14805,7 +14975,8 @@
             "id": 8,
             "propertyName": "factions"
           }
-        ]
+        ],
+        "cardText": "Free card action: Choose 1 Shadow Collective unit within range 1 of this unit. The chosen unit removes 1 suppression token or gains 1 dodge token."
       },
       {
         "id": 190,
@@ -14856,35 +15027,6 @@
         }
       },
       {
-        "id": 24097,
-        "name": "Platoon Commander",
-        "points": 8,
-        "type": 24,
-        "keywords": [8, 145],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=11",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31667],
-        "factions": [22],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [8]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "8": 1
-        },
-        "keywordDetails": {
-          "145": "Imperial Agent"
-        }
-      },
-      {
         "id": 20271,
         "name": "Platoon Commander",
         "points": 8,
@@ -14918,7 +15060,72 @@
         },
         "keywordDetails": {
           "145": "Imperial Agent"
-        }
+        },
+        "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
+      },
+      {
+        "id": 24097,
+        "name": "Platoon Commander",
+        "points": 8,
+        "type": 24,
+        "keywords": [8, 145],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=11",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31667],
+        "factions": [22],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [8]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "8": 1
+        },
+        "keywordDetails": {
+          "145": "Imperial Agent"
+        },
+        "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
+      },
+      {
+        "id": 150,
+        "name": "Plo Koon",
+        "points": 9,
+        "type": 7,
+        "keywords": [50],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": true,
+        "exhausts": null,
+        "unique": true,
+        "availableIn": [53],
+        "unavailableWith": [
+          "Plo Koon",
+          {
+            "id": "22964",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [50]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "50": 2
+        },
+        "cardText": "Exhaust, free card action: This unit gains Agile 2 until the end of its Activation."
       },
       {
         "id": 22964,
@@ -14980,40 +15187,8 @@
               "value": [133]
             }
           ]
-        ]
-      },
-      {
-        "id": 150,
-        "name": "Plo Koon",
-        "points": 9,
-        "type": 7,
-        "keywords": [50],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": true,
-        "exhausts": null,
-        "unique": true,
-        "availableIn": [53],
-        "unavailableWith": [
-          "Plo Koon",
-          {
-            "id": "22964",
-            "propertyName": "upgrades"
-          }
         ],
-        "factions": [1, 2, 4, 5],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [50]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "50": 2
-        }
+        "cardText": "When this unit defends against an attack, you may exhaust this card during the Modify Dice step. If you do, cancel up to 2 hit results. At the start of this unit's Activation, ready this card."
       },
       {
         "id": 180,
@@ -15072,7 +15247,8 @@
               "value": [145]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit can only be issued orders by a Commander unit. This unit gains Retinue: Commander."
       },
       {
         "id": 627,
@@ -15085,7 +15261,8 @@
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When this unit uses Guardian X, you may exhaust this card to cancel critical results with Guardian X as if they were hit results.\nReady this card during the End Phase."
       },
       {
         "id": 48,
@@ -15124,7 +15301,8 @@
         "availableIn": [13, 14, 25979],
         "keywordValues": {
           "224": 1
-        }
+        },
+        "cardText": "When this weapon is added to an attack pool, other ranged weapons in that attack pool gain Assault 1."
       },
       {
         "id": 20280,
@@ -15150,7 +15328,8 @@
               "value": [12, 95]
             }
           ]
-        ]
+        ],
+        "cardText": "Increase this unit's courage by 1.\nWhile within range 1 of this unit, allied Corps units gain Reinforcements."
       },
       {
         "id": 2428,
@@ -15184,7 +15363,8 @@
         ],
         "keywordDetails": {
           "134": "Surge 1"
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 21338,
@@ -15198,7 +15378,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [32592]
+        "availableIn": [32592],
+        "cardText": "This unit loses the Shadow Collective affiliation and gains the Pyke Syndicate affiliation.\nAt the start of the Activation Phase, this unit gains 1 aim token or 1 dodge token if there are 1 or more other allied Pyke Syndicate units within range 1 of this unit."
       },
       {
         "id": 2427,
@@ -15229,7 +15410,8 @@
               "value": [121]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Cache: Aim 1 even if this miniature is defeated."
       },
       {
         "id": 21905,
@@ -15260,7 +15442,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit gains 1 heavy weapon upgrade icon.\nThis unit is in cohesion if all miniatures in the unit are within range 1 of the unit leader instead of within range ½.\nThis unit has these rules even if these miniatures are defeated."
       },
       {
         "id": 68,
@@ -15369,7 +15552,8 @@
               "value": [118, 127, 115]
             }
           ]
-        ]
+        ],
+        "cardText": "Allied Shadow Collective vehicle units gain Demoralize 1."
       },
       {
         "id": 15014,
@@ -15415,7 +15599,8 @@
             }
           ]
         ],
-        "requiresTier": [2]
+        "requiresTier": [2],
+        "cardText": "This unit gains 1 comms upgrade icon. This unit must equip at least 1 comms upgrade."
       },
       {
         "id": 16576,
@@ -15429,7 +15614,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [25968]
+        "availableIn": [25968],
+        "cardText": "Card action: If this unit is not engaged, choose an unengaged enemy Trooper unit in LOS and roll 1 red attack die. If the result is a critical or surge, the chosen unit suffers 1 wound and gains 1 suppression token."
       },
       {
         "id": 49,
@@ -15464,7 +15650,8 @@
         ],
         "keywordValues": {
           "6": 1
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 12,
@@ -15510,7 +15697,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "This unit gains 1 training upgrade icon.\nAt the start of this unit's Activation, you may exhaust this card. If you do, this unit cannot remove suppression tokens or be Suppressed during this Activation."
       },
       {
         "id": 133,
@@ -15533,7 +15721,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "This unit gains 1 gear upgrade icon.\nExhaust, free card action: This unit gains 1 dodge token or 1 surge token."
       },
       {
         "id": 16562,
@@ -15564,7 +15753,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 76,
@@ -15618,7 +15808,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 58,
@@ -15668,7 +15859,8 @@
               "value": [14, 51]
             }
           ]
-        ]
+        ],
+        "cardText": "When this unit makes an attack action, during the Form Attack Pool step, 1 of its attack pools gains Critical 1 for each suppression token it has."
       },
       {
         "id": 20283,
@@ -15718,7 +15910,52 @@
         ],
         "keywordValues": {
           "62": 2
-        }
+        },
+        "cardText": "Reduce this unit's maximum speed by 1."
+      },
+      {
+        "id": 2718,
+        "name": "Rook Kast",
+        "points": 35,
+        "type": 4,
+        "keywords": [145, 192],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2718.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2718.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 2
+            },
+            "name": "Rook's Blaster Pistols",
+            "melee": true,
+            "keywords": [],
+            "range": [1, 2]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [4767],
+        "unavailableWith": [
+          "Rook Kast",
+          {
+            "id": "22593",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [145]
+            }
+          ]
+        ]
       },
       {
         "id": 22593,
@@ -15756,50 +15993,6 @@
             "value": 1083
           }
         ],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [145]
-            }
-          ]
-        ]
-      },
-      {
-        "id": 2718,
-        "name": "Rook Kast",
-        "points": 35,
-        "type": 4,
-        "keywords": [145, 192],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2718.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2718.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 2
-            },
-            "name": "Rook's Blaster Pistols",
-            "melee": true,
-            "keywords": [],
-            "range": [1, 2]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [4767],
-        "unavailableWith": [
-          "Rook Kast",
-          {
-            "id": "22593",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8],
         "addProperties": [
           [
             {
@@ -15978,6 +16171,35 @@
         "availableIn": [40]
       },
       {
+        "id": 23967,
+        "name": "RT-97C Stormtrooper",
+        "points": 20,
+        "type": 4,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23967.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23967.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 0,
+              "white": 3
+            },
+            "name": "RT-97C Blaster Rifle",
+            "melee": false,
+            "keywords": [],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [36806],
+        "ttsName": "RT-97C Stormtrooper (Wet)"
+      },
+      {
         "id": 121,
         "name": "RT-97C Stormtrooper",
         "points": 22,
@@ -16054,35 +16276,6 @@
         ]
       },
       {
-        "id": 23967,
-        "name": "RT-97C Stormtrooper",
-        "points": 20,
-        "type": 4,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23967.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23967.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 0,
-              "white": 3
-            },
-            "name": "RT-97C Blaster Rifle",
-            "melee": false,
-            "keywords": [],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [36806],
-        "ttsName": "RT-97C Stormtrooper (Wet)"
-      },
-      {
         "id": 90,
         "name": "Ryder Azadi",
         "points": 5,
@@ -16109,7 +16302,8 @@
         "unavailableWith": [
           "Ryder Azadi"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "When this unit makes a move, you may exhaust this card to increase or decrease its maximum speed by 1."
       },
       {
         "id": 13,
@@ -16135,7 +16329,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "cardText": "When this unit makes an attack with this weapon, during the Form Attack Pool step, choose 1 of this unit's melee weapons. The weapon dice for this weapon are equal to half of the chosen weapon's total dice, rounding up, and the attack pool gains the chosen weapon's weapon keywords."
       },
       {
         "id": 22609,
@@ -16168,7 +16363,8 @@
             "property": "affiliation",
             "value": 1082
           }
-        ]
+        ],
+        "cardText": "Free card action: If there are no allied graffiti tokens on the battlefield, place 1 allied graffiti token within range 1 and in LOS of this unit, touching a piece of non-area terrain."
       },
       {
         "id": 2773,
@@ -16333,7 +16529,8 @@
         "unavailableWith": [
           "Secret Ingredients"
         ],
-        "factions": [1, 2, 4, 5, 18]
+        "factions": [1, 2, 4, 5, 18],
+        "cardText": "At the start of each Round, put 1 aim token or 1 dodge token on this card. At the start of this unit's Activation, it may remove any number of tokens from this card to gain an equal number of matching tokens.\nAdditionally, after this unit uses Aid, it may remove 1 suppression token."
       },
       {
         "id": 21595,
@@ -16388,7 +16585,8 @@
         "keywordValues": {
           "73": 1,
           "115": 1
-        }
+        },
+        "cardText": "This unit gains 1 training upgrade slot."
       },
       {
         "id": 20273,
@@ -16429,7 +16627,8 @@
         "exhaustsPerTurn": null,
         "exhausts": true,
         "unique": false,
-        "requiresTier": [1, 6]
+        "requiresTier": [1, 6],
+        "cardText": "During the Issue Orders step of the Command Phase, you may discard this card. If you do, this unit issues an order to itself."
       },
       {
         "id": 21915,
@@ -16536,7 +16735,8 @@
               "value": [121, 133]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit loses Self-Preservation. Allied Republic units can issue this unit orders, even if they do not have the same affiliation."
       },
       {
         "id": 95,
@@ -16590,7 +16790,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 198,
@@ -16629,7 +16830,8 @@
               "value": [127]
             }
           ]
-        ]
+        ],
+        "cardText": "Free card action: Choose a friendly Trooper unit at range 2. The chosen unit gains 1 dodge token and may gain 1 suppression token."
       },
       {
         "id": 22420,
@@ -16703,7 +16905,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31844, 31845]
+        "availableIn": [31844, 31845],
+        "cardText": "Exhaust, free card action: Choose an enemy unit within range 2 and in LOS of this unit. The chosen unit gains 2 suppression tokens. If the chosen unit has a faceup order token, shuffle that order token back into your opponent's order pool."
       },
       {
         "id": 6319,
@@ -16755,7 +16958,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
-        "unique": false
+        "unique": false,
+        "cardText": "During this unit's Activation, you may discard this card. If you do, this unit makes a free Smoke 1 action."
       },
       {
         "id": 34,
@@ -16809,7 +17013,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 11866,
@@ -16935,7 +17140,8 @@
         ],
         "keywordValues": {
           "224": 1
-        }
+        },
+        "cardText": "When this weapon is added to an attack pool, other ranged weapons in that attack pool gain Assault 1."
       },
       {
         "id": 2610,
@@ -16978,7 +17184,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When another allied unit declares a ranged attack against an enemy unit within range 1 and in LOS of this unit, if this unit is not in melee, the attacking unit gains Sharpshooter 1."
       },
       {
         "id": 22921,
@@ -17003,7 +17210,8 @@
               "value": [2, 3]
             }
           ]
-        ]
+        ],
+        "cardText": "During Setup, each allied unit with the same name as this unit gains a squadron token. When an allied unit with a squadron token within range 1 of this unit attacks, during the Reroll Attack Dice step, it may reroll 1 of its attack dice for each other allied unit within range 1 that has a squadron token."
       },
       {
         "id": 23948,
@@ -17147,7 +17355,8 @@
             "in": "33788"
           }
         ],
-        "chooseOneKey": "leader"
+        "chooseOneKey": "leader",
+        "cardText": "This unit gains 1 training upgrade icon.\nAt the start of this unit's Activation, you may exhaust this card. If you do, this unit cannot remove suppression tokens or be Suppressed during this Activation."
       },
       {
         "id": 16577,
@@ -17162,7 +17371,8 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
-        "availableIn": [25967, 37054]
+        "availableIn": [25967, 37054],
+        "cardText": "Card action: If this unit is not engaged, choose an unengaged enemy Trooper unit in LOS and roll 1 red attack die. If the result is a critical or surge, the chosen unit suffers 1 wound and gains 1 suppression token."
       },
       {
         "id": 135,
@@ -17185,7 +17395,8 @@
             "modifier": -5,
             "in": "33788"
           }
-        ]
+        ],
+        "cardText": "This unit gains 1 gear upgrade icon.\nExhaust, free card action: This unit gains 1 aim token or 1 surge token."
       },
       {
         "id": 16566,
@@ -17216,7 +17427,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword."
       },
       {
         "id": 20456,
@@ -17254,7 +17466,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "During the Activation Phase, when an allied unit that has a faceup order token starts its Rally step, it may choose to remove 1 suppression token instead of rolling dice."
       },
       {
         "id": 19824,
@@ -17275,7 +17488,8 @@
               "value": 58
             }
           ]
-        ]
+        ],
+        "cardText": "After this unit makes an attack action, you may exhaust this card. If you do, this unit makes a move action."
       },
       {
         "id": 19825,
@@ -17293,7 +17507,8 @@
         "unavailableWith": [
           "Strike Team Leader"
         ],
-        "factions": [1, 2, 4, 5, 22, 24, 23, 21, 12, 7, 20]
+        "factions": [1, 2, 4, 5, 22, 24, 23, 21, 12, 7, 20],
+        "cardText": "During Setup, this unit may choose an allied Special Forces unit that has the same affiliation or faction as this unit.\nAt the start of each Activation Phase, the chosen unit gains 1 aim token or 1 dodge token if it is within range 2 of this unit. Additionally, the chosen unit may provide Backup to this unit."
       },
       {
         "id": 22922,
@@ -17347,7 +17562,8 @@
         ],
         "keywordDetails": {
           "134": "Aim or Dodge"
-        }
+        },
+        "cardText": "This card may only be equipped by a unit that has 1 or more Force upgrade icons."
       },
       {
         "id": 22924,
@@ -17360,7 +17576,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": null
+        "unique": null,
+        "cardText": "At the end of this unit's Activation, if it is contesting 1 or more POIs, this unit gains 1 dodge token."
       },
       {
         "id": 20276,
@@ -17546,7 +17763,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "requiresTier": [2, 3, 4, 5]
+        "requiresTier": [2, 3, 4, 5],
+        "cardText": "When this unit defends against an enemy ranged attack, upgrade 2 of its defense dice."
       },
       {
         "id": 23983,
@@ -17929,7 +18147,8 @@
         "keywordValues": {
           "202": 2,
           "233": 2
-        }
+        },
+        "cardText": "When this unit attacks, during the Form Attack Pool step, you may discard this card. If you do, that attack pool gains Anti-Materiel 2 and Impact 2."
       },
       {
         "id": 20453,
@@ -17943,7 +18162,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31844, 31845]
+        "availableIn": [31844, 31845],
+        "cardText": "Exhaust, free card action: Each enemy unit within range 4 and in LOS of this unit gains 1 observation token."
       },
       {
         "id": 15,
@@ -18019,7 +18239,8 @@
             "id": 37051,
             "modifier": -6
           }
-        ]
+        ],
+        "cardText": "When this unit makes a melee attack, during the Form Attack Pool step, if it has 1 or more wound tokens or if it has had 1 or more of its miniatures be defeated, it may add 1 red attack die to its attack pools."
       },
       {
         "id": 19829,
@@ -18035,7 +18256,8 @@
         "unique": false,
         "requiredDivisions": [
           "Dark"
-        ]
+        ],
+        "cardText": "While this unit is not engaged, when an enemy unit within range 2 and in LOS of this unit makes a ranged attack targeting another allied unit, the attacking unit gains 1 suppression token after that attack is resolved."
       },
       {
         "id": 21729,
@@ -18097,7 +18319,143 @@
         ],
         "keywordValues": {
           "75": 2
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
+      },
+      {
+        "id": 22612,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [118, 4, 232],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22612.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22612.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [33771],
+        "factions": [8],
+        "ttsName": "The Darksaber (Bo-Katan)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          }
+        ],
+        "poolBonuses": [
+          "extraMercenary"
+        ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [118, 4, 232]
+            }
+          ]
+        ],
+        "cardText": "Allied Mandalorian Trooper units gain Mandalorians Are Stronger Together."
+      },
+      {
+        "id": 22610,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [2, 4, 115, 202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [34888],
+        "ttsName": "The Darksaber (Gar)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [2, 4, 115]
+            }
+          ]
+        ],
+        "cardText": "This upgrade may not be included in an army that contains 1 or more Maul Loyalists units."
       },
       {
         "id": 22611,
@@ -18142,7 +18500,7 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "6132",
+            "id": "22610",
             "propertyName": "upgrades"
           },
           {
@@ -18150,20 +18508,20 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22610",
+            "id": "6132",
             "propertyName": "upgrades"
           }
         ],
         "factions": [1, 2, 4, 5, 9, 8]
       },
       {
-        "id": 22612,
+        "id": 71,
         "name": "The Darksaber",
-        "points": 10,
+        "points": 5,
         "type": 12,
-        "keywords": [118, 4, 232],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22612.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22612.webp?version=11",
+        "keywords": [42, 4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/71.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/71.webp?version=11",
         "limit": 1,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -18190,11 +18548,17 @@
             "range": null
           }
         ],
-        "availableIn": [33771],
-        "factions": [8],
-        "ttsName": "The Darksaber (Bo-Katan)",
+        "availableIn": [33, 34887],
         "unavailableWith": [
           "The Darksaber",
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
           {
             "id": "22611",
             "propertyName": "upgrades"
@@ -18202,24 +18566,14 @@
           {
             "id": "6132",
             "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
           }
         ],
-        "poolBonuses": [
-          "extraMercenary"
-        ],
+        "factions": [1, 2, 4, 5, 8],
         "addProperties": [
           [
             {
               "property": "keywords",
-              "value": [118, 4, 232]
+              "value": [42, 4]
             }
           ]
         ]
@@ -18263,19 +18617,19 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
             "id": "22612",
             "propertyName": "upgrades"
           },
           {
-            "id": "71",
+            "id": "22610",
             "propertyName": "upgrades"
           },
           {
-            "id": "22610",
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
             "propertyName": "upgrades"
           }
         ],
@@ -18285,135 +18639,6 @@
             {
               "property": "keywords",
               "value": [115, 4]
-            }
-          ]
-        ]
-      },
-      {
-        "id": 71,
-        "name": "The Darksaber",
-        "points": 5,
-        "type": 12,
-        "keywords": [42, 4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/71.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/71.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [33, 34887],
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [42, 4]
-            }
-          ]
-        ]
-      },
-      {
-        "id": 22610,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [2, 4, 115, 202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [34888],
-        "ttsName": "The Darksaber (Gar)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [2, 4, 115]
             }
           ]
         ]
@@ -18457,7 +18682,8 @@
           "The Darksaber (Maul)"
         ],
         "replaceTier": 1,
-        "factions": [1, 2, 4, 5, 9]
+        "factions": [1, 2, 4, 5, 9],
+        "cardText": "Treat this unit's rank as Commander.\nThis unit gains surge: critical."
       },
       {
         "id": 20314,
@@ -18538,7 +18764,8 @@
         "keywordDetails": {
           "161": "Empire Trooper Unit",
           "164": "Corps Trooper Unit"
-        }
+        },
+        "cardText": "When this unit is issued an order, an allied unit within range 1 may remove up to 1 suppression token."
       },
       {
         "id": 20269,
@@ -18575,7 +18802,8 @@
         "keywordDetails": {
           "161": "Empire Trooper Unit",
           "164": "Corps Trooper Unit"
-        }
+        },
+        "cardText": "When this unit is issued an order, an allied unit within range 1 may remove up to 1 suppression token."
       },
       {
         "id": 19831,
@@ -18591,7 +18819,8 @@
         "unique": false,
         "requiredDivisions": [
           "Light"
-        ]
+        ],
+        "cardText": "After another allied unit within range 2 of this unit Rallies, but before its Make Actions step, you may exhaust this card. If you do, roll a number of white defense dice equal to this unit's courage. For each block and defense surge result rolled, this unit and the allied unit remove 1 suppression token.\nWhen you would exhaust this card, you may instead discard it. If you do, roll red defense dice instead of white defense dice when resolving this card's effect."
       },
       {
         "id": 177,
@@ -18687,7 +18916,8 @@
         ],
         "keywordValues": {
           "62": 2
-        }
+        },
+        "cardText": "Allied Commander units may issue orders to this unit regardless of affiliation."
       },
       {
         "id": 19827,
@@ -18704,7 +18934,8 @@
         "unavailableWith": [
           "Trusted Agent"
         ],
-        "factions": [1, 2, 4, 5, 22, 10, 9, 13, 7]
+        "factions": [1, 2, 4, 5, 22, 10, 9, 13, 7],
+        "cardText": "During the Issue Orders step of the Command Phase, you may discard this card. If you do, choose an allied Operative unit. This unit may issue an order to the chosen unit, regardless of affiliation."
       },
       {
         "id": 181,
@@ -18755,7 +18986,8 @@
         ],
         "keywordValues": {
           "75": 1
-        }
+        },
+        "cardText": "This unit loses AI: Attack."
       },
       {
         "id": 120,
@@ -18782,7 +19014,8 @@
               "value": [127]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit loses AI: Attack."
       },
       {
         "id": 20709,
@@ -18796,7 +19029,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [32232, 32595]
+        "availableIn": [32232, 32595],
+        "cardText": "When this unit makes a move action, it may discard this card. If it does, this unit increases its speed to 3 during this move action."
       },
       {
         "id": 963,
@@ -18898,7 +19132,8 @@
           }
         ],
         "availableIn": [2108],
-        "ttsName": "Twin Blaster Cannons (ISP)"
+        "ttsName": "Twin Blaster Cannons (ISP)",
+        "cardText": "At the start of this unit's Activation, you may halve this weapon's dice and keyword values until the end of its Activation. If you do, this unit gains Gunslinger until the end of its Activation."
       },
       {
         "id": 151,
@@ -19004,7 +19239,8 @@
             "range": [2, 4]
           }
         ],
-        "availableIn": [2108]
+        "availableIn": [2108],
+        "cardText": "At the start of this unit's Activation, you may halve this weapon's dice and keyword values until the end of its Activation. If you do, this unit gains Gunslinger until the end of its Activation."
       },
       {
         "id": 20449,
@@ -19018,7 +19254,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31844, 31845]
+        "availableIn": [31844, 31845],
+        "cardText": "This unit gains 1 protocol upgrade slot.\nAt the end of this unit's Activation, ready up to 1 of its exhausted protocol upgrade cards."
       },
       {
         "id": 2429,
@@ -19056,7 +19293,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
-        "availableIn": [772, 4919]
+        "availableIn": [772, 4919],
+        "cardText": "When this unit activates, roll 3 red defense dice. For each block or defense surge result, choose a different friendly unit at range 3. Each chosen unit gains 1 aim token."
       },
       {
         "id": 20279,
@@ -19086,7 +19324,8 @@
               "value": [141, 9]
             }
           ]
-        ]
+        ],
+        "cardText": "During Setup, choose another allied non-Commander, non-Operative Trooper unit. The chosen unit gains Prepared Position."
       },
       {
         "id": 24096,
@@ -19109,7 +19348,8 @@
               "value": [141, 9]
             }
           ]
-        ]
+        ],
+        "cardText": "During Setup, choose another allied non-Commander, non-Operative Trooper unit. The chosen unit gains Prepared Position."
       },
       {
         "id": 209,
@@ -19123,7 +19363,8 @@
         "exhaustsPerTurn": null,
         "exhausts": true,
         "unique": null,
-        "availableIn": [772, 32, 4919]
+        "availableIn": [772, 32, 4919],
+        "cardText": "At the end of this unit's Activation, you may discard this card. If you do, this unit may make an attack or move. Then, after the effect is resolved, roll 3 black attack dice. This unit suffers 1 wound for each hit and critical result rolled."
       },
       {
         "id": 2631,
@@ -19136,7 +19377,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "When this unit makes a ranged attack against an enemy unit within range 2, after that attack is resolved, this unit gains 1 dodge token."
       },
       {
         "id": 22650,
@@ -19184,7 +19426,8 @@
         ],
         "keywordValues": {
           "36": 1
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 178,
@@ -19246,7 +19489,8 @@
             }
           ]
         ],
-        "requiresTier": [5]
+        "requiresTier": [5],
+        "cardText": "When this unit or an allied Clone Trooper unit within range 1 and in LOS of this unit declares an attack or is declared as the defender of an attack, you may exhaust this card. If you do, until the attack is resolved, this unit and that allied Clone Trooper unit may spend each other's aim tokens, dodge tokens, and surge tokens.\nDuring the End Phase, ready this card."
       },
       {
         "id": 24081,
@@ -19260,7 +19504,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [78]
+        "availableIn": [78],
+        "cardText": "This upgrade cannot be equipped by a unit with the Equip keyword.\nAt the start of the first Activation Phase, put 2 aim tokens on this card.\nWhen an enemy unit leader within range 2 of this unit is defeated, before removing that miniature from the battlefield, add 1 aim token to this card.\nWhen this unit uses Marksman, it may spend tokens from this card as if it had those tokens."
       },
       {
         "id": 20285,
@@ -19344,7 +19589,8 @@
               "value": [2, 39]
             }
           ]
-        ]
+        ],
+        "cardText": "While defending against a melee attack, during the Modify Dice step, this unit may flip any number of its active shield tokens to their inactive side to cancel 1 hit or critical result for each shield token flipped in this way."
       },
       {
         "id": 191,
@@ -19357,7 +19603,8 @@
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false
+        "unique": false,
+        "cardText": "At the start of the Remove Tokens step, choose either 1 allied Trooper unit within range 2 of this unit or up to 2 allied Corps Trooper units within range 2 of this unit. Each chosen unit does not remove up to 1 dodge token."
       },
       {
         "id": 192,
@@ -19647,7 +19894,8 @@
         },
         "keywordDetails": {
           "164": "Mercenary Trooper"
-        }
+        },
+        "cardText": "This unit increases its courage by 1."
       },
       {
         "id": 16553,
@@ -19678,7 +19926,8 @@
         ],
         "keywordValues": {
           "74": 2
-        }
+        },
+        "cardText": "Once per Turn, when a miniature in this unit is defeated, after the effect is resolved, this unit gains 1 surge token."
       },
       {
         "id": 29,
@@ -19720,7 +19969,8 @@
               "value": [127]
             }
           ]
-        ]
+        ],
+        "cardText": "Exhaust, free card action: This unit makes a pivot."
       },
       {
         "id": 21643,
@@ -19757,7 +20007,8 @@
             "in": "33788"
           }
         ],
-        "chooseOneKey": "leader"
+        "chooseOneKey": "leader",
+        "cardText": "At the start of this unit's Activation, you may exhaust this card. If you do, this unit cannot remove suppression tokens or be Suppressed during this Activation."
       },
       {
         "id": 21340,
@@ -19771,7 +20022,8 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [32592]
+        "availableIn": [32592],
+        "cardText": "At the start of the Activation Phase, this unit gains 1 aim token or 1 dodge token if there are 1 or more other allied Shadow Collective units within range 1 of this unit."
       },
       {
         "id": 21642,
@@ -19802,7 +20054,8 @@
               "value": [40]
             }
           ]
-        ]
+        ],
+        "cardText": "This unit has Indomitable even if these miniatures are defeated.\nThis unit is in cohesion if all miniatures are within range 1 of the unit leader instead of within range ½. This unit has this rule even if these miniatures are defeated.\nThis unit cannot be deployed or issued orders using the Transport keyword unless the unit with Transport has the same affiliation as this unit."
       },
       {
         "id": 22606,
@@ -19832,7 +20085,8 @@
               "value": 9
             }
           ]
-        ]
+        ],
+        "cardText": "Card action: Choose an enemy Trooper unit within range 1 and in LOS and discard this card. The chosen unit gains 2 immobilize tokens and 2 suppression tokens."
       },
       {
         "id": 24094,
@@ -19851,7 +20105,8 @@
         "keywordValues": {
           "6": 2,
           "115": 2
-        }
+        },
+        "cardText": "At the start of this unit's Activation, choose and resolve one of the following effects:\n• Rallying Cry: This unit gains Inspire 2 until the end of the Round.\n• Terrible Howl: This unit gains Demoralize 2 until the end of the Round.\n• Call to Battle: Choose another allied Wookiee Trooper unit within range 1. The chosen unit may make a speed-1 move."
       },
       {
         "id": 24091,
@@ -19880,7 +20135,8 @@
         ],
         "addsFigures": 1,
         "factions": [21],
-        "chooseOneKey": "leader"
+        "chooseOneKey": "leader",
+        "cardText": "At the start of the Command Phase, if this unit is Suppressed, it gains 1 aim token and 1 dodge token."
       },
       {
         "id": 15986,
@@ -19912,7 +20168,8 @@
         "unavailableWith": [
           "Wrecker"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "While this miniature is on the battlefield, Omega counterparts in this unit cannot be assigned wounds."
       },
       {
         "id": 6318,
@@ -19964,7 +20221,8 @@
         "unavailableWith": [
           "Yoda"
         ],
-        "factions": [1, 2, 4, 5, 21]
+        "factions": [1, 2, 4, 5, 21],
+        "cardText": "When this unit defends against a ranged attack, during the Modify Attack Dice step, you may exhaust this card. If you do, cancel either 1 critical result or up to 2 hit results.\nWhen this unit attacks, during the Form Attack Pool step, you may choose 1 of this unit's attack pools and exhaust this card. If you do, upgrade 4 attack dice in the chosen attack pool.\nWhen a miniature in this unit is defeated, after the effect is resolved, you may ready this card."
       },
       {
         "id": 21726,
@@ -19982,7 +20240,8 @@
         "unavailableWith": [
           "You're Not All the Same to Me"
         ],
-        "factions": [1, 2, 4, 5]
+        "factions": [1, 2, 4, 5],
+        "cardText": "During Setup, choose 1 allied Clone Trooper Infantry unit. The chosen unit gains Retinue: Plo Koon."
       },
       {
         "id": 16557,
