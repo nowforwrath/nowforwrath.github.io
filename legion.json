@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.11.02"
+    "contentVersion": "2026.12.17.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -22343,7 +22343,7 @@
         "unitType": 2,
         "health": 3,
         "courage": null,
-        "speed": 3,
+        "speed": 2,
         "defenseDie": "white",
         "defenseSurge": true,
         "resilience": 0,
@@ -22416,7 +22416,7 @@
         "unitType": 1,
         "health": 8,
         "courage": 0,
-        "speed": 1,
+        "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
         "keywordValues": {
@@ -44949,6 +44949,7 @@
         "sameFactionRequired": true,
         "requiresFactionAtStart": true,
         "factionDataSource": "factions",
+        "includeChildFactions": true,
         "excludeUniqueUnits": true,
         "excludeUniqueUpgradeTypes": [
           "Squad Leader",
