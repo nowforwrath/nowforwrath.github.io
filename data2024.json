@@ -5,7 +5,7 @@
 	"appVersion": 2,
 	"update": {
 		"manifestUrl": "https://nowforwrath.github.io/data2024.update.json",
-		"contentVersion": "2026.12.18.00"
+		"contentVersion": "2026.12.23.00"
 	},
 	"disallowMultipleFactions": true,
 	"colors": {
@@ -539,6 +539,12 @@
 		}
 	],
 	"game": "Middle-Earth Strategy Battle Game - 2024",
+	"milestones": [
+		{
+			"date": "2026-07-02",
+			"label": "Rules update"
+		}
+	],
 	"toggles": [
 		{
 			"property": "legacy",
