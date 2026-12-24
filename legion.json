@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.19.01"
+    "contentVersion": "2026.12.23.01"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -3821,7 +3821,15 @@
     "sortPriority": ["tp", "sosTp", "Points Defeated", "vp"],
     "listReveal": "eventStart",
     "pointsLevel": 1000,
-    "rounds": 4
+    "rounds": 4,
+    "topCuts": [
+      { "maxPlayers": 16, "rounds": 4 },
+      { "maxPlayers": 32, "rounds": 4, "topCut": 8 },
+      { "maxPlayers": 64, "rounds": 5, "topCut": 8 },
+      { "maxPlayers": 128, "rounds": 6, "topCut": 8 },
+      { "maxPlayers": 256, "rounds": 7, "topCut": 16 },
+      { "rounds": 8, "topCut": 16 }
+    ]
   },
   "scenarioPools": [
     {
@@ -4228,6 +4236,7 @@
         {
           "propertyName": "units",
           "dataSource": "units",
+          "prettyViewHeading": "Units",
           "allowIncrement": true,
           "excludeWhenUnlockedByUnmet": true,
           "label": "Unit",
@@ -43702,30 +43711,33 @@
             "lossRewardDescription": "1 red attack per equipment removed: hit/crit → +1 SP; surge → non-Paragon +2 XP + Setback. Paragon +2 XP + Greedy.",
             "lossDieFace": "surge",
             "lossAppliesStatus": "greedy",
+            "victoryAddEntriesLeaderProperties": ["faction", "affiliation"],
             "victoryAddEntries": [
               {
-                "unitId": "aa5-speeder-truck",
+                "unitId": "772",
+                "unitIds": ["772", "4919"],
                 "unitName": "A-A5 Speeder Truck",
                 "rankId": 5,
-                "points": 75
+                "legacyUnitIds": ["aa5-speeder-truck"]
               },
               {
-                "unitId": "laat-le-patrol-transport",
+                "unitId": "773",
+                "unitIds": ["773", "771"],
                 "unitName": "LAAT/le Patrol Transport",
                 "rankId": 5,
-                "points": 105
+                "legacyUnitIds": ["laat-le-patrol-transport"]
               },
               {
-                "unitId": "tx-225-gavw-occupier-tank",
+                "unitId": "31",
                 "unitName": "TX-225 GAVw Occupier Tank",
                 "rankId": 5,
-                "points": 90
+                "legacyUnitIds": ["tx-225-gavw-occupier-tank"]
               },
               {
-                "unitId": "wlo-5-speeder-tank",
+                "unitId": "32592",
                 "unitName": "WLO-5 Speeder Tank",
                 "rankId": 5,
-                "points": 70
+                "legacyUnitIds": ["wlo-5-speeder-tank"]
               }
             ],
             "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/tours-of-duty/a-pirates-life-tp-1.jpeg?version=8",
