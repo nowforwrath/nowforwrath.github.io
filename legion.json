@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.23.01"
+    "contentVersion": "2026.12.25.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -3831,6 +3831,20 @@
       { "rounds": 8, "topCut": 16 }
     ]
   },
+  "sideQuestions": [
+    {
+      "key": "rolledBlue",
+      "label": "Who won the roll-off for blue?",
+      "statsLabel": "Won the roll-off for blue"
+    },
+    {
+      "key": "blue",
+      "label": "Who was blue when the game started?",
+      "statsLabel": "Was blue when the game started",
+      "changedFrom": "rolledBlue",
+      "changedLabel": "Lost the roll-off, then took blue"
+    }
+  ],
   "scenarioPools": [
     {
       "key": "objective",
