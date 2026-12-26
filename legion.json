@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.25.00"
+    "contentVersion": "2026.12.25.01"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -45,32 +45,60 @@
     ],
     "printSizes": {
       "default": {
-        "height": "3.5in"
+        "height": "3.46in"
       },
       "byDataSource": {
         "units": {
           "sizeBy": "height",
-          "height": "2.6in"
+          "height": "2.42in",
+          "orientation": "landscape"
         },
         "upgrades": {
           "sizeBy": "height",
-          "height": "2.6in"
+          "height": "3.46in",
+          "orientation": "portrait"
         },
         "commands": {
           "sizeBy": "height",
-          "height": "3.3in"
+          "height": "3.46in",
+          "orientation": "portrait"
         },
         "deployments": {
           "sizeBy": "height",
-          "height": "3.3in"
+          "height": "3.46in",
+          "orientation": "portrait"
         },
         "objectives": {
           "sizeBy": "height",
-          "height": "3.3in"
+          "height": "3.46in",
+          "orientation": "portrait"
         },
         "conditions": {
           "sizeBy": "height",
-          "height": "3.3in"
+          "height": "3.46in",
+          "orientation": "portrait"
+        }
+      }
+    },
+    "cutSheet": {
+      "card": {
+        "width": "61.5mm",
+        "height": "88mm"
+      },
+      "alternateSizes": [
+        {
+          "id": "small-upgrades",
+          "label": "Print upgrades at the old small size (41 × 63 mm)",
+          "dataSources": ["upgrades"],
+          "width": "41mm",
+          "height": "63mm"
+        }
+      ],
+      "sharedBacks": {
+        "label": "Print upgrade and command backs (uses a lot of ink)",
+        "byDataSource": {
+          "upgrades": "https://d26oqf9i6fvic.cloudfront.net/card-backs/upgrade.webp",
+          "commands": "https://d26oqf9i6fvic.cloudfront.net/card-backs/command.webp"
         }
       }
     },
@@ -22427,7 +22455,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1.webp?version=1798251948"
       },
       {
         "name": "74-Z Speeder Bikes",
@@ -22508,7 +22537,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2.webp?version=1798251928"
       },
       {
         "name": "Darth Vader",
@@ -22582,7 +22612,8 @@
             "whenArmyIncludes": "32589",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/3.webp?version=1798251928"
       },
       {
         "name": "Luke Skywalker",
@@ -22672,7 +22703,8 @@
             "id": "32593",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4.webp?version=1798251948"
       },
       {
         "name": "Stormtroopers",
@@ -22767,7 +22799,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5.webp?version=1798251948"
       },
       {
         "name": "Rebel Troopers",
@@ -22853,7 +22886,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6.webp?version=1798251948"
       },
       {
         "name": "Snowtroopers",
@@ -22929,7 +22963,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/7.webp?version=1798251948"
       },
       {
         "name": "General Veers",
@@ -22994,7 +23029,8 @@
         "ttsName": "General Veers Master Tactician",
         "unavailableWith": [
           "General Veers"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/8.webp?version=1798251948"
       },
       {
         "name": "AT-ST",
@@ -23075,7 +23111,8 @@
             ],
             "range": [1, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/9.webp?version=1798251948"
       },
       {
         "name": "T-47 Airspeeder",
@@ -23135,7 +23172,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/10.webp?version=1798251948"
       },
       {
         "name": "Leia Organa",
@@ -23204,7 +23242,8 @@
         "ttsName": "Leia Organa Fearless and Inventive",
         "unavailableWith": [
           "Leia Organa"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/11.webp?version=1798251949"
       },
       {
         "name": "Fleet Troopers",
@@ -23265,7 +23304,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/12.webp?version=1798251949"
       },
       {
         "name": "Rebel Commandos",
@@ -23333,7 +23373,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/13.webp?version=1798251928"
       },
       {
         "name": "Han Solo",
@@ -23410,7 +23451,8 @@
             "id": "32594",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15.webp?version=1798251928"
       },
       {
         "name": "Scout Troopers",
@@ -23485,7 +23527,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/17.webp?version=1798251928"
       },
       {
         "name": "1.4 FD Laser Cannon Team",
@@ -23560,7 +23603,8 @@
             ],
             "range": [1, 5]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/18.webp?version=1798251949"
       },
       {
         "name": "E-Web Heavy Blaster Team",
@@ -23650,7 +23694,8 @@
             ],
             "range": [1, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19.webp?version=1798251949"
       },
       {
         "name": "Wookiee Warriors",
@@ -23703,7 +23748,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Wookiee Warriors Freedom Fighters"
+        "ttsName": "Wookiee Warriors Freedom Fighters",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24.webp?version=1798251928"
       },
       {
         "name": "Chewbacca",
@@ -23793,7 +23839,8 @@
             "id": "15969",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25.webp?version=1798251928"
       },
       {
         "name": "Director Orson Krennic",
@@ -23852,7 +23899,8 @@
         "ttsName": "Director Orson Krennic Architect of Terror",
         "unavailableWith": [
           "Director Orson Krennic"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29.webp?version=1798251949"
       },
       {
         "name": "Imperial Death Troopers",
@@ -23938,7 +23986,8 @@
             "whenArmyIncludes": "29",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/30.webp?version=1798251928"
       },
       {
         "name": "TX-225 GAVw Occupier Tank",
@@ -24035,7 +24084,8 @@
             ],
             "range": [1, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/31.webp?version=1798251949"
       },
       {
         "name": "X-34 Landspeeder",
@@ -24087,7 +24137,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/32.webp?version=1798251949"
       },
       {
         "name": "Sabine Wren",
@@ -24147,7 +24198,8 @@
           "childrenOfTheWatch",
           "clanSaxon",
           "clanKryze"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33.webp?version=1798251928"
       },
       {
         "name": "Tauntaun Riders",
@@ -24212,7 +24264,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/35.webp?version=1798251929"
       },
       {
         "name": "Rebel Veterans",
@@ -24292,7 +24345,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/36.webp?version=1798251949"
       },
       {
         "name": "B1 Battle Droids",
@@ -24363,7 +24417,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/38.webp?version=1798251950"
       },
       {
         "name": "Shoretroopers",
@@ -24442,7 +24497,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/39.webp?version=1798251950"
       },
       {
         "name": "Dewback Rider",
@@ -24494,7 +24550,8 @@
             ],
             "range": null
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/40.webp?version=1798251929"
       },
       {
         "name": "Obi-Wan Kenobi",
@@ -24564,7 +24621,8 @@
             "id": "36283",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/41.webp?version=1798251950"
       },
       {
         "name": "Mark II Medium Blaster Trooper",
@@ -24639,7 +24697,8 @@
         ],
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/42.webp?version=1798251929"
       },
       {
         "name": "Droidekas",
@@ -24702,7 +24761,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/43.webp?version=1798251929"
       },
       {
         "name": "BARC Speeder",
@@ -24810,7 +24870,8 @@
             "whenArmyIncludes": "36283",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/44.webp?version=1798251929"
       },
       {
         "name": "General Grievous",
@@ -24898,7 +24959,8 @@
             "id": "32232",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/45.webp?version=1798251950"
       },
       {
         "name": "Luke Skywalker",
@@ -24968,7 +25030,8 @@
             "id": "32593",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/46.webp?version=1798251929"
       },
       {
         "name": "Darth Vader",
@@ -25052,7 +25115,8 @@
             "whenArmyIncludes": "32589",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/47.webp?version=1798251929"
       },
       {
         "name": "DF-90 Mortar Trooper",
@@ -25125,7 +25189,8 @@
         ],
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/48.webp?version=1798251929"
       },
       {
         "name": "Count Dooku",
@@ -25208,7 +25273,8 @@
         "ttsName": "Count Dooku Darth Tyranus",
         "unavailableWith": [
           "Count Dooku"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/49.webp?version=1798251950"
       },
       {
         "name": "Clone Captain Rex",
@@ -25274,7 +25340,8 @@
         "ttsName": "Clone Captain Rex Honorable Soldier",
         "unavailableWith": [
           "Clone Captain Rex"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/50.webp?version=1798251929"
       },
       {
         "name": "B2 Super Battle Droids",
@@ -25344,7 +25411,8 @@
             "whenArmyIncludes": "19106",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/52.webp?version=1798251950"
       },
       {
         "name": "Saber-class Tank",
@@ -25422,7 +25490,8 @@
             ],
             "range": [1, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/53.webp?version=1798251950"
       },
       {
         "name": "AAT Battle Tank",
@@ -25504,7 +25573,8 @@
             ],
             "range": [2, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/54.webp?version=1798251951"
       },
       {
         "name": "R2-D2",
@@ -25547,7 +25617,8 @@
             "id": "56",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/55.webp?version=1798251951"
       },
       {
         "name": "R2-D2",
@@ -25603,7 +25674,8 @@
             "id": "55",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/56.webp?version=1798251944"
       },
       {
         "name": "Iden Versio",
@@ -25694,7 +25766,8 @@
         "ttsName": "Iden Versio Inferno Squad Leader",
         "unavailableWith": [
           "Iden Versio"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/58.webp?version=1798251930"
       },
       {
         "name": "Padmé Amidala",
@@ -25756,7 +25829,8 @@
         "ttsName": "Padmé Amidala Spirited Senator",
         "unavailableWith": [
           "Padmé Amidala"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/60.webp?version=1798251945"
       },
       {
         "name": "ARC Troopers",
@@ -25829,7 +25903,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/62.webp?version=1798251945"
       },
       {
         "name": "BX-Series Droid Commandos",
@@ -25898,7 +25973,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/64.webp?version=1798251945"
       },
       {
         "name": "STAP Riders",
@@ -25960,7 +26036,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/69.webp?version=1798251930"
       },
       {
         "name": "AT-RT",
@@ -26043,7 +26120,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/70.webp?version=1798251945"
       },
       {
         "name": "Anakin Skywalker",
@@ -26109,7 +26187,8 @@
             "id": "33769",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/73.webp?version=1798251945"
       },
       {
         "name": "Maul",
@@ -26173,7 +26252,8 @@
             "id": "4551",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/74.webp?version=1798251930"
       },
       {
         "name": "Clone Commander",
@@ -26237,7 +26317,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Clone Commander Trained for Leadership"
+        "ttsName": "Clone Commander Trained for Leadership",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/75.webp?version=1798251930"
       },
       {
         "name": "T-series Tactical Droid",
@@ -26300,7 +26381,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "T-series Tactical Droid Programmed For Strategy"
+        "ttsName": "T-series Tactical Droid Programmed For Strategy",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/76.webp?version=1798251945"
       },
       {
         "name": "DRK-1 Sith Probe Droids",
@@ -26357,7 +26439,8 @@
         ],
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/77.webp?version=1798251930"
       },
       {
         "name": "Imperial Special Forces",
@@ -26416,7 +26499,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/78.webp?version=1798251930"
       },
       {
         "name": "Imperial Special Forces",
@@ -26484,7 +26568,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 1
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/79.webp?version=1798251930"
       },
       {
         "name": "Lando Calrissian",
@@ -26552,7 +26637,8 @@
         ],
         "poolBonuses": [
           "extraMercenary"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/80.webp?version=1798251925"
       },
       {
         "name": "Yoda",
@@ -26631,7 +26717,8 @@
         "ttsName": "Yoda Grand Master of the Jedi Order",
         "unavailableWith": [
           "Yoda"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/764.webp?version=1798251945"
       },
       {
         "name": "LAAT/le Patrol Transport",
@@ -26710,7 +26797,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/771.webp?version=1798251945"
       },
       {
         "name": "A-A5 Speeder Truck",
@@ -26746,7 +26834,8 @@
         "keywordValues": {
           "79": 5,
           "155": 2
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/772.webp?version=1798251945"
       },
       {
         "name": "LAAT/le Patrol Transport",
@@ -26817,7 +26906,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/773.webp?version=1798251946"
       },
       {
         "name": "Wookiee Warriors",
@@ -26877,7 +26967,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Wookiee Warriors Kashyyyk Defenders"
+        "ttsName": "Wookiee Warriors Kashyyyk Defenders",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1527.webp?version=1798251925"
       },
       {
         "name": "Wookiee Warriors",
@@ -26933,7 +27024,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Wookiee Warriors Kashyyyk Resistance"
+        "ttsName": "Wookiee Warriors Kashyyyk Resistance",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1529.webp?version=1798251925"
       },
       {
         "name": "Wookiee Warriors",
@@ -26990,7 +27082,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Wookiee Warriors Noble Fighters"
+        "ttsName": "Wookiee Warriors Noble Fighters",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1563.webp?version=1798251925"
       },
       {
         "name": "Chewbacca",
@@ -27081,7 +27174,8 @@
             "id": "15969",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1565.webp?version=1798251925"
       },
       {
         "name": "IG-100 MagnaGuard",
@@ -27150,7 +27244,8 @@
             "whenArmyIncludes": "45",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1809.webp?version=1798251925"
       },
       {
         "name": "Kraken",
@@ -27230,7 +27325,8 @@
             "whenArmyIncludes": "35770",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1852.webp?version=1798251946"
       },
       {
         "name": "Kalani",
@@ -27299,7 +27395,8 @@
         "ttsName": "Kalani Super Tactical Droid",
         "unavailableWith": [
           "Kalani"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1854.webp?version=1798251946"
       },
       {
         "name": "Raddaugh Gnasp Fluttercraft",
@@ -27345,7 +27442,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1984.webp?version=1798251926"
       },
       {
         "name": "DSD1 Dwarf Spider Droid",
@@ -27400,7 +27498,8 @@
             "keywords": [],
             "range": null
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2019.webp?version=1798251926"
       },
       {
         "name": "Infantry Support Platform",
@@ -27459,7 +27558,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2108.webp?version=1798251926"
       },
       {
         "name": "Persuader-class Tank Droid",
@@ -27546,7 +27646,8 @@
             ],
             "range": [1, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2109.webp?version=1798251946"
       },
       {
         "name": "Pyke Syndicate Foot Soldiers",
@@ -27648,7 +27749,8 @@
             "range": [1, 3]
           }
         ],
-        "affiliation": "1"
+        "affiliation": "1",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4215.webp?version=1798251926"
       },
       {
         "name": "Pyke Syndicate Capo",
@@ -27746,7 +27848,8 @@
             "range": [1, 3]
           }
         ],
-        "affiliation": "1"
+        "affiliation": "1",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4216.webp?version=1798251926"
       },
       {
         "name": "Black Sun Enforcers",
@@ -27824,7 +27927,8 @@
             "range": [1, 2]
           }
         ],
-        "affiliation": "2"
+        "affiliation": "2",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4417.webp?version=1798251926"
       },
       {
         "name": "Maul",
@@ -27886,7 +27990,8 @@
             "propertyName": "units"
           }
         ],
-        "affiliation": "5"
+        "affiliation": "5",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4551.webp?version=1798251926"
       },
       {
         "name": "Black Sun Vigo",
@@ -27950,7 +28055,8 @@
             "range": [1, 2]
           }
         ],
-        "affiliation": "2"
+        "affiliation": "2",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4717.webp?version=1798251926"
       },
       {
         "name": "Mandalorian Super Commandos",
@@ -28009,7 +28115,8 @@
             "range": [1, 3]
           }
         ],
-        "affiliation": "5"
+        "affiliation": "5",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4767.webp?version=1798251926"
       },
       {
         "name": "Gar Saxon",
@@ -28082,7 +28189,8 @@
           "clanWren",
           "clanKryze"
         ],
-        "affiliation": "5"
+        "affiliation": "5",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4891.webp?version=1798251927"
       },
       {
         "name": "A-A5 Speeder Truck",
@@ -28119,7 +28227,8 @@
           "79": 5,
           "155": 2
         },
-        "affiliation": "3"
+        "affiliation": "3",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4919.webp?version=1798251946"
       },
       {
         "name": "Bossk",
@@ -28220,7 +28329,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 0
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4999.webp?version=1798251927"
       },
       {
         "name": "Boba Fett",
@@ -28322,7 +28432,8 @@
             "id": "6176",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5000.webp?version=1798251927"
       },
       {
         "name": "Cad Bane",
@@ -28448,7 +28559,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 2
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5001.webp?version=1798251927"
       },
       {
         "name": "Swoop Bike Riders",
@@ -28537,7 +28649,8 @@
             "keywords": [],
             "range": [1, 2]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5406.webp?version=1798251927"
       },
       {
         "name": "Stormtroopers",
@@ -28598,7 +28711,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Stormtroopers Heavy Response Unit"
+        "ttsName": "Stormtroopers Heavy Response Unit",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5880.webp?version=1798251946"
       },
       {
         "name": "Boba Fett",
@@ -28682,7 +28796,8 @@
             "id": "5000",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6176.webp?version=1798251927"
       },
       {
         "name": "IG-88",
@@ -28767,7 +28882,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 1
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6177.webp?version=1798251927"
       },
       {
         "name": "IG-11",
@@ -28861,7 +28977,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 1
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6178.webp?version=1798251927"
       },
       {
         "name": "Imperial Dark Troopers",
@@ -28929,7 +29046,8 @@
             "whenArmyIncludes": "11258",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6180.webp?version=1798251946"
       },
       {
         "name": "Clone Commander Cody",
@@ -29004,7 +29122,8 @@
         "ttsName": "Clone Commander Cody Leader of the 212th",
         "unavailableWith": [
           "Clone Commander Cody"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6376.webp?version=1798251927"
       },
       {
         "name": "Moff Gideon",
@@ -29074,7 +29193,8 @@
         "ttsName": "Moff Gideon Long Live the Empire",
         "unavailableWith": [
           "Moff Gideon"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/11258.webp?version=1798251928"
       },
       {
         "name": "Asajj Ventress",
@@ -29133,7 +29253,8 @@
         "ttsName": "Asajj Ventress Separatist Assassin",
         "unavailableWith": [
           "Asajj Ventress"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/13582.webp?version=1798251922"
       },
       {
         "name": "Ahsoka Tano",
@@ -29195,7 +29316,8 @@
             "id": "29671",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15014.webp?version=1798251922"
       },
       {
         "name": "Wicket",
@@ -29287,7 +29409,8 @@
         "unavailableWith": [
           "Wicket"
         ],
-        "affiliation": "7"
+        "affiliation": "7",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15015.webp?version=1798251922"
       },
       {
         "name": "C-3PO",
@@ -29323,7 +29446,8 @@
         "unavailableWith": [
           "C-3PO"
         ],
-        "affiliation": "6"
+        "affiliation": "6",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15016.webp?version=1798251922"
       },
       {
         "name": "Ewok Skirmishers",
@@ -29382,7 +29506,8 @@
             "range": null
           }
         ],
-        "affiliation": "7"
+        "affiliation": "7",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15784.webp?version=1798251946"
       },
       {
         "name": "Chewbacca",
@@ -29492,7 +29617,8 @@
             "propertyName": "units"
           }
         ],
-        "affiliation": "6"
+        "affiliation": "6",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15969.webp?version=1798251947"
       },
       {
         "name": "Ewok Slingers",
@@ -29572,7 +29698,8 @@
             "range": [1, 2]
           }
         ],
-        "affiliation": "7"
+        "affiliation": "7",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/16377.webp?version=1798251947"
       },
       {
         "name": "Logray",
@@ -29631,7 +29758,8 @@
         "unavailableWith": [
           "Logray"
         ],
-        "affiliation": "7"
+        "affiliation": "7",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/16687.webp?version=1798251923"
       },
       {
         "name": "Major Marquand",
@@ -29732,7 +29860,8 @@
         "ttsName": "Major Marquand Tempest Scout 2",
         "unavailableWith": [
           "Major Marquand"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/17348.webp?version=1798251947"
       },
       {
         "name": "Persuader-class Tank Droid",
@@ -29815,7 +29944,8 @@
             "range": [1, 4]
           }
         ],
-        "ttsName": "Persuader-class Tank Droid Prototype Tank Droid"
+        "ttsName": "Persuader-class Tank Droid Prototype Tank Droid",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19076.webp?version=1798251947"
       },
       {
         "name": "IG-100 MagnaGuard",
@@ -29867,7 +29997,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "IG-100 MagnaGuard Prototype Assassin Droids"
+        "ttsName": "IG-100 MagnaGuard Prototype Assassin Droids",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19077.webp?version=1798251947"
       },
       {
         "name": "Raddaugh Gnasp Fluttercraft",
@@ -29909,7 +30040,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Raddaugh Gnasp Fluttercraft Attack Craft"
+        "ttsName": "Raddaugh Gnasp Fluttercraft Attack Craft",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19078.webp?version=1721486783"
       },
       {
         "name": "Geonosian Warriors",
@@ -29968,7 +30100,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Geonosian Warriors Soldiers of the Hive"
+        "ttsName": "Geonosian Warriors Soldiers of the Hive",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19103.webp?version=1798251923"
       },
       {
         "name": "Sun Fac",
@@ -30037,7 +30170,8 @@
         "ttsName": "Sun Fac Ruthless Lieutenant",
         "unavailableWith": [
           "Sun Fac"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19105.webp?version=1798251923"
       },
       {
         "name": "Poggle the Lesser",
@@ -30096,7 +30230,8 @@
         "ttsName": "Poggle the Lesser Public Leader of the Geonosians",
         "unavailableWith": [
           "Poggle the Lesser"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19106.webp?version=1798251947"
       },
       {
         "name": "Fifth Brother",
@@ -30177,7 +30312,8 @@
         "ttsName": "Fifth Brother The Kill Is Mine",
         "unavailableWith": [
           "Fifth Brother"
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19108.webp?version=1798251923"
       },
       {
         "name": "Seventh Sister",
@@ -30261,7 +30397,8 @@
             "whenArmyIncludes": [19108],
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19109.webp?version=1798251923"
       },
       {
         "name": "The Bad Batch",
@@ -30350,7 +30487,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 4
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23655.webp?version=1798251923"
       },
       {
         "name": "Clone Commandos",
@@ -30432,7 +30570,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 2
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23656.webp?version=1798251923"
       },
       {
         "name": "Range Troopers",
@@ -30487,7 +30626,8 @@
             "keywords": [],
             "range": [1, 4]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23657.webp?version=1798251923"
       },
       {
         "name": "Clone Commandos (DS)",
@@ -30576,7 +30716,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 3
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24084.webp?version=1798251923"
       },
       {
         "name": "The Bad Batch",
@@ -30666,7 +30807,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 3
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25086.webp?version=1798251924"
       },
       {
         "name": "Clone Trooper Infantry",
@@ -30760,7 +30902,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25964.webp?version=1798251947"
       },
       {
         "name": "LM-432 Crab Droid",
@@ -30825,7 +30968,8 @@
             ],
             "range": null
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25966.webp?version=1721407056"
       },
       {
         "name": "Stormtrooper Riot Squad",
@@ -30892,7 +31036,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25967.webp?version=1798251924"
       },
       {
         "name": "Rebel Sleeper Cell",
@@ -30977,7 +31122,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Rebel Sleeper Cell Ready to Strike"
+        "ttsName": "Rebel Sleeper Cell Ready to Strike",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25968.webp?version=1798251924"
       },
       {
         "name": "Rebel Commandos",
@@ -31047,7 +31193,8 @@
         "ttsName": "Rebel Commandos Strike Team",
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25979.webp?version=1798251944"
       },
       {
         "name": "ARC Troopers",
@@ -31128,7 +31275,8 @@
         "ttsName": "ARC Troopers Strike Team",
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25980.webp?version=1798251944"
       },
       {
         "name": "Scout Troopers",
@@ -31206,7 +31354,8 @@
         "ttsName": "Scout Troopers Strike Team",
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25981.webp?version=1798251944"
       },
       {
         "name": "BX-Series Droid Commandos",
@@ -31277,7 +31426,8 @@
         "ttsName": "BX-series Droid Commandos Strike Team",
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25982.webp?version=1798251944"
       },
       {
         "name": "Aqua Droids",
@@ -31337,7 +31487,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/28382.webp?version=1733337185"
       },
       {
         "name": "ARF Troopers",
@@ -31680,7 +31831,8 @@
             "id": "27",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29928.webp?version=1798251944"
       },
       {
         "name": "Cassian Andor",
@@ -31754,7 +31906,8 @@
             "id": "57",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29930.webp?version=1798251924"
       },
       {
         "name": "Agent Kallus",
@@ -31817,7 +31970,8 @@
             "id": "81",
             "propertyName": "units"
           }
-        ]
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29931.webp?version=1798251924"
       },
       {
         "name": "K-2SO",
@@ -31881,7 +32035,8 @@
         ],
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29932.webp?version=1798251924"
       },
       {
         "name": "Imperial Agent",
@@ -33775,7 +33930,8 @@
           }
         ],
         "ttsName": "Clan Kryze Veterans",
-        "affiliation": "1081"
+        "affiliation": "1081",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33772.webp?version=1798251924"
       },
       {
         "name": "Clan Wren Veterans",
@@ -33847,7 +34003,8 @@
             "whenArmyIncludes": "34889",
             "perSourceUnit": 1
           }
-        }
+        },
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33773.webp?version=1798251924"
       },
       {
         "name": "Guerilla Troopers",
@@ -35082,7 +35239,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Geonosian Warriors Geonosian Engineers"
+        "ttsName": "Geonosian Warriors Geonosian Engineers",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34054.webp?version=1798251924"
       },
       {
         "name": "Din Djarin",
@@ -35189,7 +35347,8 @@
           "clanKryze",
           "clanSaxon"
         ],
-        "affiliation": "965"
+        "affiliation": "965",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34881.webp?version=1798251925"
       },
       {
         "name": "Rook Kast",
@@ -35246,7 +35405,8 @@
           "clanWren",
           "clanKryze"
         ],
-        "affiliation": "1083"
+        "affiliation": "1083",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34886.webp?version=1798251925"
       },
       {
         "name": "Sabine Wren",
@@ -35309,7 +35469,8 @@
           "clanSaxon",
           "clanKryze"
         ],
-        "affiliation": "1082"
+        "affiliation": "1082",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34887.webp?version=1798251925"
       },
       {
         "name": "Gar Saxon",
@@ -35385,7 +35546,8 @@
           "clanWren",
           "clanKryze"
         ],
-        "affiliation": "1083"
+        "affiliation": "1083",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34888.webp?version=1798251921"
       },
       {
         "name": "Ursa Wren",
@@ -35449,7 +35611,8 @@
           "clanSaxon",
           "clanKryze"
         ],
-        "affiliation": "1082"
+        "affiliation": "1082",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34889.webp?version=1798251921"
       },
       {
         "name": "Super Commandos",
@@ -35509,7 +35672,8 @@
             "range": [1, 3]
           }
         ],
-        "affiliation": "1083"
+        "affiliation": "1083",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34890.webp?version=1798251921"
       },
       {
         "name": "B2 Super Rocket Battle Droids",
@@ -35924,7 +36088,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Wookiee Chieftain Clan Leader"
+        "ttsName": "Wookiee Chieftain Clan Leader",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37050.webp?version=1798251922"
       },
       {
         "name": "Wookiee Warriors",
@@ -35981,7 +36146,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Wookiee Warriors Treetop Defenders"
+        "ttsName": "Wookiee Warriors Treetop Defenders",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37051.webp?version=1798251922"
       },
       {
         "name": "Wookiee Warriors",
@@ -36038,7 +36204,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Wookiee Warriors Fearsome Guardians"
+        "ttsName": "Wookiee Warriors Fearsome Guardians",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37052.webp?version=1798251922"
       },
       {
         "name": "Raddaugh Gnasp Fluttercraft",
@@ -36085,7 +36252,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Raddaugh Gnasp Fluttercraft Attack Craft"
+        "ttsName": "Raddaugh Gnasp Fluttercraft Attack Craft",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37053.webp?version=1798251922"
       },
       {
         "name": "Stormtrooper Riot Squad",
@@ -36144,7 +36312,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Stormtrooper Riot Squad Trench Busters"
+        "ttsName": "Stormtrooper Riot Squad Trench Busters",
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37054.webp?version=1798251922"
       },
       {
         "name": "T-65 X-wing Fighter",
@@ -36656,6 +36825,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16488.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16488.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16488.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36672,6 +36842,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2378.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2378.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2378.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36692,6 +36863,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19764.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19764.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19764.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36736,6 +36908,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19886.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19886.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19886.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36756,6 +36929,7 @@
         "faction": 4,
         "factions": [4, 23, 21, 12, 16],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/93.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/93.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/93.webp?version=4",
         "keywords": null
       },
@@ -36766,6 +36940,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17862.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17862.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17862.webp?version=4",
         "keywords": [115, 6],
         "unlockedBy": [
@@ -36782,6 +36957,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17863.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17863.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17863.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36798,6 +36974,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17929.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17929.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17929.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36826,6 +37003,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17928.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17928.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17928.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36854,6 +37032,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9454.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9454.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9454.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -36870,6 +37049,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9453.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9453.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9453.webp?version=4",
         "keywords": [164, 210],
         "unlockedBy": [
@@ -36886,6 +37066,7 @@
         "faction": null,
         "factions": [22],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20425.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20425.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20425.webp?version=4",
         "keywords": null
       },
@@ -36896,6 +37077,7 @@
         "faction": null,
         "factions": [22],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20427.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20427.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20427.webp?version=4",
         "keywords": null
       },
@@ -36906,6 +37088,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/13729.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/13729.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/13729.webp?version=4",
         "keywords": [18, 75, 62, 6, 187],
         "unlockedBy": [
@@ -36926,6 +37109,7 @@
         "faction": null,
         "factions": [21],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20488.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20488.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20488.webp?version=4",
         "keywords": null
       },
@@ -36936,6 +37120,7 @@
         "faction": null,
         "factions": [21],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20489.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20489.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20489.webp?version=4",
         "keywords": null
       },
@@ -36946,6 +37131,7 @@
         "faction": null,
         "factions": [21],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20490.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20490.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20490.webp?version=4",
         "keywords": null
       },
@@ -36956,6 +37142,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9457.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9457.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9457.webp?version=4",
         "keywords": [194],
         "unlockedBy": [
@@ -36972,6 +37159,7 @@
         "faction": 1,
         "factions": [1, 24, 13, 18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18903.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18903.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18903.webp?version=4",
         "keywords": null
       },
@@ -36982,6 +37170,7 @@
         "faction": 1,
         "factions": [1, 24, 13, 18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/35.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/35.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/35.webp?version=4",
         "keywords": null
       },
@@ -36992,6 +37181,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/57.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/57.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/57.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37008,6 +37198,7 @@
         "faction": 2,
         "factions": [2, 22, 10, 19, 17, 7],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/37.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/37.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/37.webp?version=4",
         "keywords": null
       },
@@ -37018,6 +37209,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16487.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16487.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16487.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37066,6 +37258,7 @@
         "faction": 5,
         "factions": [5, 11, 15, 20],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19076.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19076.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19076.webp?version=4",
         "keywords": null
       },
@@ -37076,6 +37269,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37100,6 +37294,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1903.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1903.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1903.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37117,6 +37312,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1902.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1902.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1902.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37134,6 +37330,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1962.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1962.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1962.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37154,6 +37351,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1827.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1827.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1827.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37170,6 +37368,7 @@
         "faction": 5,
         "factions": [11],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2270.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2270.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2270.webp?version=4",
         "keywords": null
       },
@@ -37180,6 +37379,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/787.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/787.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/787.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37204,6 +37404,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/31.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/31.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/31.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37220,6 +37421,7 @@
         "faction": 3,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8.webp?version=4",
         "keywords": null
       },
@@ -37230,6 +37432,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1825.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1825.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1825.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37246,6 +37449,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/60.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/60.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/60.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37278,6 +37482,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/10.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/10.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/10.webp?version=4",
         "keywords": [201, 202],
         "unlockedBy": [
@@ -37294,6 +37499,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/3051.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/3051.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/3051.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37314,6 +37520,7 @@
         "faction": null,
         "factions": [18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6350.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6350.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6350.webp?version=4",
         "keywords": [33]
       },
@@ -37324,6 +37531,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/540.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/540.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/540.webp?version=4",
         "keywords": [3],
         "unlockedBy": [
@@ -37348,6 +37556,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/34.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/34.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/34.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37372,6 +37581,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19316.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19316.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19316.webp?version=4",
         "keywords": null,
         "campaigns": [
@@ -37385,6 +37595,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19317.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19317.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19317.webp?version=4",
         "keywords": null,
         "campaigns": [
@@ -37398,6 +37609,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2377.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2377.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2377.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37418,6 +37630,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/4122.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/4122.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/4122.webp?version=4",
         "keywords": [51],
         "unlockedBy": [
@@ -37434,6 +37647,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/100.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/100.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/100.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37450,6 +37664,7 @@
         "faction": null,
         "factions": [19],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8113.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8113.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8113.webp?version=4",
         "keywords": [27]
       },
@@ -37460,6 +37675,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/257.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/257.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/257.webp?version=4",
         "keywords": [92, 51],
         "unlockedBy": [
@@ -37476,6 +37692,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/90.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/90.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/90.webp?version=4",
         "keywords": [70],
         "unlockedBy": [
@@ -37496,6 +37713,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9458.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9458.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9458.webp?version=4",
         "keywords": [42],
         "unlockedBy": [
@@ -37522,6 +37740,7 @@
         "faction": 3,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/3.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/3.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/3.webp?version=4",
         "keywords": null
       },
@@ -37532,6 +37751,7 @@
         "faction": null,
         "factions": [19],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8112.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8112.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8112.webp?version=4",
         "keywords": [115]
       },
@@ -37542,6 +37762,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2376.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2376.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2376.webp?version=4",
         "keywords": [177, 202, 189],
         "unlockedBy": [
@@ -37562,6 +37783,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/99.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/99.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/99.webp?version=4",
         "keywords": [163],
         "unlockedBy": [
@@ -37582,6 +37804,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19485.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19485.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19485.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37598,6 +37821,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19486.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19486.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19486.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37614,6 +37838,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19518.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19518.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19518.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37631,6 +37856,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19516.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19516.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19516.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37647,6 +37873,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19530.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19530.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19530.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37663,6 +37890,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16618.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16618.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16618.webp?version=4",
         "keywords": [14, 98],
         "unlockedBy": [
@@ -37695,6 +37923,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18904.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18904.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18904.webp?version=4",
         "keywords": [110],
         "unlockedBy": [
@@ -37711,6 +37940,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/55.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/55.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/55.webp?version=4",
         "keywords": [194, 75, 191, 14],
         "unlockedBy": [
@@ -37731,6 +37961,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/82.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/82.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/82.webp?version=4",
         "keywords": [177, 184, 187],
         "unlockedBy": [
@@ -37747,6 +37978,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/92.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/92.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/92.webp?version=4",
         "keywords": [27],
         "unlockedBy": [
@@ -37767,6 +37999,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/256.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/256.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/256.webp?version=4",
         "keywords": [1, 2, 27],
         "unlockedBy": [
@@ -37783,6 +38016,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/22.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/22.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/22.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37803,6 +38037,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9459.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9459.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9459.webp?version=4",
         "keywords": [40],
         "unlockedBy": [
@@ -37819,6 +38054,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/73.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/73.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/73.webp?version=4",
         "keywords": [10],
         "unlockedBy": [
@@ -37839,6 +38075,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16620.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16620.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16620.webp?version=4",
         "keywords": [13, 40],
         "unlockedBy": [
@@ -37855,6 +38092,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16619.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16619.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16619.webp?version=4",
         "keywords": [2],
         "unlockedBy": [
@@ -37871,6 +38109,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16624.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16624.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16624.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37887,6 +38126,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/43.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/43.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/43.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37903,6 +38143,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/14378.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/14378.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/14378.webp?version=4",
         "keywords": [6],
         "unlockedBy": [
@@ -37923,6 +38164,7 @@
         "faction": 4,
         "factions": [16],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/14377.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/14377.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/14377.webp?version=4",
         "keywords": null
       },
@@ -37933,6 +38175,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20008.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20008.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20008.webp?version=4",
         "keywords": [194, 44, 23],
         "unlockedBy": [
@@ -37949,6 +38192,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20009.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20009.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20009.webp?version=4",
         "keywords": [17],
         "unlockedBy": [
@@ -37965,6 +38209,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20010.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20010.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20010.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -37981,6 +38226,7 @@
         "faction": null,
         "factions": [19],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8114.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8114.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8114.webp?version=4",
         "keywords": null
       },
@@ -37991,6 +38237,7 @@
         "faction": 2,
         "factions": [2, 22, 10, 19, 17, 7],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/38.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/38.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/38.webp?version=4",
         "keywords": null
       },
@@ -38001,6 +38248,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/74.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/74.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/74.webp?version=4",
         "keywords": [8],
         "unlockedBy": [
@@ -38017,6 +38265,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20052.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20052.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20052.webp?version=4",
         "keywords": [178, 202, 207],
         "unlockedBy": [
@@ -38033,6 +38282,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20054.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20054.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20054.webp?version=4",
         "keywords": [10],
         "unlockedBy": [
@@ -38049,6 +38299,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20053.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20053.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20053.webp?version=4",
         "keywords": [92, 7],
         "unlockedBy": [
@@ -38073,6 +38324,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/104.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/104.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/104.webp?version=4",
         "keywords": [187],
         "unlockedBy": [
@@ -38093,6 +38345,7 @@
         "faction": 4,
         "factions": [16],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2136.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2136.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2136.webp?version=4",
         "keywords": null
       },
@@ -38103,6 +38356,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/65.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/65.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/65.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38119,6 +38373,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/54.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/54.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/54.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38139,6 +38394,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1963.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1963.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1963.webp?version=4",
         "keywords": [40],
         "unlockedBy": [
@@ -38159,6 +38415,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/58.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/58.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/58.webp?version=4",
         "keywords": [6],
         "unlockedBy": [
@@ -38175,6 +38432,7 @@
         "faction": null,
         "factions": [18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6351.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6351.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6351.webp?version=4",
         "keywords": [42, 51]
       },
@@ -38185,6 +38443,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/49.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/49.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/49.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38205,6 +38464,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/53.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/53.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/53.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38225,6 +38485,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/78.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/78.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/78.webp?version=4",
         "keywords": [194, 31, 6, 191, 14],
         "unlockedBy": [
@@ -38241,6 +38502,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/61.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/61.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/61.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38261,6 +38523,7 @@
         "faction": 1,
         "factions": [1, 24, 13, 18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/36.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/36.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/36.webp?version=4",
         "keywords": [6]
       },
@@ -38271,6 +38534,7 @@
         "faction": 4,
         "factions": [4, 23, 21, 12, 16],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/98.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/98.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/98.webp?version=4",
         "keywords": [176, 201]
       },
@@ -38281,6 +38545,7 @@
         "faction": 2,
         "factions": [2, 22, 10, 19, 17, 7],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/27.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/27.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/27.webp?version=4",
         "keywords": null
       },
@@ -38291,6 +38556,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1826.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1826.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1826.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38307,6 +38573,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/4.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/4.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/4.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38327,6 +38594,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/44.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/44.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/44.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38343,6 +38611,7 @@
         "faction": null,
         "factions": [18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6348.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6348.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6348.webp?version=4",
         "keywords": [187, 200]
       },
@@ -38353,6 +38622,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/33.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/33.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/33.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38393,6 +38663,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6508.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6508.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6508.webp?version=4",
         "keywords": [50],
         "unlockedBy": [
@@ -38409,6 +38680,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/7330.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/7330.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/7330.webp?version=4",
         "keywords": [194, 152],
         "unlockedBy": [
@@ -38425,6 +38697,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/83.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/83.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/83.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38441,6 +38714,7 @@
         "faction": 4,
         "factions": [16],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2135.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2135.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2135.webp?version=4",
         "keywords": [194, 40]
       },
@@ -38451,6 +38725,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/52.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/52.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/52.webp?version=4",
         "keywords": [27, 187, 189],
         "unlockedBy": [
@@ -38467,6 +38742,7 @@
         "faction": 2,
         "factions": [17],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2276.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2276.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2276.webp?version=4",
         "keywords": [176, 177, 178, 201, 187]
       },
@@ -38477,6 +38753,7 @@
         "faction": 1,
         "factions": [1, 24, 13, 18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/26.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/26.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/26.webp?version=4",
         "keywords": null
       },
@@ -38487,6 +38764,7 @@
         "faction": 2,
         "factions": [17],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2275.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2275.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2275.webp?version=4",
         "keywords": null
       },
@@ -38497,6 +38775,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/103.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/103.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/103.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38517,6 +38796,7 @@
         "faction": 1,
         "factions": [13],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2273.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2273.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2273.webp?version=4",
         "keywords": null
       },
@@ -38527,6 +38807,7 @@
         "faction": 5,
         "factions": [11],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2271.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2271.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2271.webp?version=4",
         "keywords": null
       },
@@ -38537,6 +38818,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/4121.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/4121.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/4121.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38553,6 +38835,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/5183.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/5183.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/5183.webp?version=4",
         "keywords": [178, 186, 187],
         "unlockedBy": [
@@ -38569,6 +38852,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/5184.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/5184.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/5184.webp?version=4",
         "keywords": [70],
         "unlockedBy": [
@@ -38585,6 +38869,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/5185.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/5185.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/5185.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38601,6 +38886,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/7327.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/7327.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/7327.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38617,6 +38903,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/7328.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/7328.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/7328.webp?version=4",
         "keywords": [92],
         "unlockedBy": [
@@ -38633,6 +38920,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/7326.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/7326.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/7326.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38649,6 +38937,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17861.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17861.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17861.webp?version=4",
         "keywords": [187],
         "unlockedBy": [
@@ -38665,6 +38954,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17864.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17864.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17864.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38681,6 +38971,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17930.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17930.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17930.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38701,6 +38992,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/17931.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/17931.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/17931.webp?version=4",
         "keywords": [115],
         "unlockedBy": [
@@ -38721,6 +39013,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18067.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18067.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18067.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38741,6 +39034,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18068.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18068.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18068.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38761,6 +39055,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18069.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18069.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18069.webp?version=4",
         "keywords": [18],
         "unlockedBy": [
@@ -38781,6 +39076,7 @@
         "faction": null,
         "factions": [12],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18222.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18222.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18222.webp?version=4",
         "keywords": null
       },
@@ -38791,6 +39087,7 @@
         "faction": null,
         "factions": [12],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18221.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18221.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18221.webp?version=4",
         "keywords": [110]
       },
@@ -38801,6 +39098,7 @@
         "faction": null,
         "factions": [12],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18220.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18220.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18220.webp?version=4",
         "keywords": [191, 14, 37]
       },
@@ -38811,6 +39109,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18309.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18309.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18309.webp?version=4",
         "keywords": [191, 144],
         "unlockedBy": [
@@ -38827,6 +39126,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18310.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18310.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18310.webp?version=4",
         "keywords": [191, 115],
         "unlockedBy": [
@@ -38843,6 +39143,7 @@
         "faction": null,
         "factions": [22],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20426.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20426.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20426.webp?version=4",
         "keywords": [72]
       },
@@ -38853,6 +39154,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18898.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18898.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18898.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38869,6 +39171,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18899.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18899.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18899.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38885,6 +39188,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18902.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18902.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18902.webp?version=4",
         "keywords": [191, 23, 74],
         "unlockedBy": [
@@ -38901,6 +39205,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18900.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18900.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18900.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38917,6 +39222,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18901.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18901.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18901.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38933,6 +39239,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18906.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18906.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18906.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -38957,6 +39264,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18905.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18905.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18905.webp?version=4",
         "keywords": [194, 153, 154, 27],
         "unlockedBy": [
@@ -38973,6 +39281,7 @@
         "faction": 4,
         "factions": [4, 23, 21, 12, 16],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/97.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/97.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/97.webp?version=4",
         "keywords": null
       },
@@ -39075,6 +39384,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19318.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19318.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19318.webp?version=4",
         "keywords": null,
         "campaigns": [
@@ -39088,6 +39398,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19319.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19319.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19319.webp?version=4",
         "keywords": [51],
         "campaigns": [
@@ -39121,6 +39432,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19487.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19487.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19487.webp?version=4",
         "keywords": [93, 51, 207],
         "unlockedBy": [
@@ -39137,6 +39449,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19483.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19483.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19483.webp?version=4",
         "keywords": [49, 189],
         "unlockedBy": [
@@ -39153,6 +39466,7 @@
         "faction": null,
         "factions": [8],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19517.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19517.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19517.webp?version=4",
         "keywords": [6]
       },
@@ -39163,6 +39477,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19514.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19514.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19514.webp?version=4",
         "keywords": [23],
         "unlockedBy": [
@@ -39179,6 +39494,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19513.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19513.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19513.webp?version=4",
         "keywords": [72],
         "unlockedBy": [
@@ -39195,6 +39511,7 @@
         "faction": null,
         "factions": [8],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19510.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19510.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19510.webp?version=4",
         "keywords": [123]
       },
@@ -39205,6 +39522,7 @@
         "faction": null,
         "factions": [8],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19519.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19519.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19519.webp?version=4",
         "keywords": [2, 189]
       },
@@ -39215,6 +39533,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19515.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19515.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19515.webp?version=4",
         "keywords": [191, 14],
         "unlockedBy": [
@@ -39232,6 +39551,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19511.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19511.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19511.webp?version=4",
         "keywords": [62, 92],
         "unlockedBy": [
@@ -39249,6 +39569,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19512.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19512.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19512.webp?version=4",
         "keywords": [183],
         "unlockedBy": [
@@ -39266,6 +39587,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/70.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/70.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/70.webp?version=4",
         "keywords": [177, 186, 187],
         "unlockedBy": [
@@ -39286,6 +39608,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/50.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/50.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/50.webp?version=4",
         "keywords": [146],
         "unlockedBy": [
@@ -39306,6 +39629,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/67.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/67.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/67.webp?version=4",
         "keywords": [53, 51, 189],
         "unlockedBy": [
@@ -39322,6 +39646,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/51.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/51.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/51.webp?version=4",
         "keywords": [7],
         "unlockedBy": [
@@ -39342,6 +39667,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19484.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19484.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19484.webp?version=4",
         "keywords": [121],
         "unlockedBy": [
@@ -39358,6 +39684,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19531.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19531.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19531.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39374,6 +39701,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/18.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/18.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/18.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39390,6 +39718,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6131.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6131.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6131.webp?version=4",
         "keywords": [187, 202],
         "unlockedBy": [
@@ -39406,6 +39735,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6509.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6509.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6509.webp?version=4",
         "keywords": [152],
         "unlockedBy": [
@@ -39422,6 +39752,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/16.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/16.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/16.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39438,6 +39769,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/41.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/41.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/41.webp?version=4",
         "keywords": [6],
         "unlockedBy": [
@@ -39458,6 +39790,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/4120.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/4120.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/4120.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39474,6 +39807,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/80.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/80.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/80.webp?version=4",
         "keywords": [23],
         "unlockedBy": [
@@ -39494,6 +39828,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6510.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6510.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6510.webp?version=4",
         "keywords": [23],
         "unlockedBy": [
@@ -39510,6 +39845,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/47.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/47.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/47.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39530,6 +39866,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/3050.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/3050.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/3050.webp?version=4",
         "keywords": [3],
         "unlockedBy": [
@@ -39554,6 +39891,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/3052.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/3052.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/3052.webp?version=4",
         "keywords": [51],
         "unlockedBy": [
@@ -39574,6 +39912,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/81.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/81.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/81.webp?version=4",
         "keywords": [13],
         "unlockedBy": [
@@ -39594,6 +39933,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/15.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/15.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/15.webp?version=4",
         "keywords": [7],
         "unlockedBy": [
@@ -39610,6 +39950,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/66.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/66.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/66.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39626,6 +39967,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/48.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/48.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/48.webp?version=4",
         "keywords": [194, 175, 180, 174, 177, 178],
         "unlockedBy": [
@@ -39646,6 +39988,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/62.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/62.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/62.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39670,6 +40013,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39690,6 +40034,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/68.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/68.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/68.webp?version=4",
         "keywords": [148],
         "unlockedBy": [
@@ -39710,6 +40055,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/91.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/91.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/91.webp?version=4",
         "keywords": [191, 14],
         "unlockedBy": [
@@ -39730,6 +40076,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/29.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/29.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/29.webp?version=4",
         "keywords": [177, 202],
         "unlockedBy": [
@@ -39770,6 +40117,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/786.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/786.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/786.webp?version=4",
         "keywords": [191, 144],
         "unlockedBy": [
@@ -39794,6 +40142,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/63.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/63.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/63.webp?version=4",
         "keywords": [27, 1],
         "unlockedBy": [
@@ -39814,6 +40163,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/64.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/64.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/64.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39830,6 +40180,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/19.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/19.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/19.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39846,6 +40197,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1961.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1961.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1961.webp?version=4",
         "keywords": [92],
         "unlockedBy": [
@@ -39866,6 +40218,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/12.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/12.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/12.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39886,6 +40239,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/79.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/79.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/79.webp?version=4",
         "keywords": [40],
         "unlockedBy": [
@@ -39906,6 +40260,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/258.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/258.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/258.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39922,6 +40277,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/785.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/785.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/785.webp?version=4",
         "keywords": [27, 26],
         "unlockedBy": [
@@ -39946,6 +40302,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/59.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/59.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/59.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39966,6 +40323,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/20.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/20.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/20.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -39990,6 +40348,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/28.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/28.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/28.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40014,6 +40373,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/76.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/76.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/76.webp?version=4",
         "keywords": [13],
         "unlockedBy": [
@@ -40030,6 +40390,7 @@
         "faction": 3,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9.webp?version=4",
         "keywords": null
       },
@@ -40040,6 +40401,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/56.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/56.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/56.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40056,6 +40418,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/89.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/89.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/89.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40092,6 +40455,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/14.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/14.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/14.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40108,6 +40472,7 @@
         "faction": null,
         "factions": [18],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6349.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6349.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6349.webp?version=4",
         "keywords": [202, 207]
       },
@@ -40118,6 +40483,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/1901.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/1901.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/1901.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40135,6 +40501,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/40.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/40.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/40.webp?version=4",
         "keywords": [6, 152],
         "unlockedBy": [
@@ -40155,6 +40522,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/88.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/88.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/88.webp?version=4",
         "keywords": [1, 191, 141],
         "unlockedBy": [
@@ -40175,6 +40543,7 @@
         "faction": 5,
         "factions": [5, 11, 15, 20],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/96.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/96.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/96.webp?version=4",
         "keywords": null
       },
@@ -40185,6 +40554,7 @@
         "faction": 1,
         "factions": [13],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2274.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2274.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2274.webp?version=4",
         "keywords": null
       },
@@ -40195,6 +40565,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/84.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/84.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/84.webp?version=4",
         "keywords": [72, 18],
         "unlockedBy": [
@@ -40211,6 +40582,7 @@
         "faction": 5,
         "factions": [5, 11, 15, 20],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/95.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/95.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/95.webp?version=4",
         "keywords": [201, 187]
       },
@@ -40221,6 +40593,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6129.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6129.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6129.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40237,6 +40610,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6130.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6130.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6130.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40253,6 +40627,7 @@
         "faction": 1,
         "factions": [13],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2272.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2272.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2272.webp?version=4",
         "keywords": null
       },
@@ -40263,6 +40638,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/86.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/86.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/86.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40279,6 +40655,7 @@
         "faction": 3,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/7.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/7.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/7.webp?version=4",
         "keywords": null
       },
@@ -40289,6 +40666,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/11.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/11.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/11.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40313,6 +40691,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40337,6 +40716,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8115.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8115.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8115.webp?version=4",
         "keywords": [18, 187],
         "unlockedBy": [
@@ -40369,6 +40749,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/23.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/23.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/23.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40385,6 +40766,7 @@
         "faction": 5,
         "factions": [5, 11, 15, 20],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/94.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/94.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/94.webp?version=4",
         "keywords": null
       },
@@ -40395,6 +40777,7 @@
         "faction": 5,
         "factions": [11],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2269.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2269.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2269.webp?version=4",
         "keywords": null
       },
@@ -40405,6 +40788,7 @@
         "faction": 2,
         "factions": [17],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2277.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2277.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2277.webp?version=4",
         "keywords": [71, 187]
       },
@@ -40415,6 +40799,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/5182.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/5182.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/5182.webp?version=4",
         "keywords": [191, 194, 68, 144, 115, 89, 92],
         "unlockedBy": [
@@ -40431,6 +40816,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9451.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9451.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9451.webp?version=4",
         "keywords": [1, 50, 115],
         "unlockedBy": [
@@ -40447,6 +40833,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9452.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9452.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9452.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40463,6 +40850,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9460.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9460.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9460.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40479,6 +40867,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/9461.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/9461.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/9461.webp?version=4",
         "keywords": [115],
         "unlockedBy": [
@@ -40495,6 +40884,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/6511.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/6511.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/6511.webp?version=4",
         "keywords": [6],
         "unlockedBy": [
@@ -40511,6 +40901,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8117.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8117.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8117.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40527,6 +40918,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/8116.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/8116.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/8116.webp?version=4",
         "keywords": null,
         "unlockedBy": [
@@ -40543,6 +40935,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/2375.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/2375.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/2375.webp?version=4",
         "keywords": [17],
         "unlockedBy": [
@@ -40563,6 +40956,7 @@
         "faction": null,
         "factions": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/resized/13.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/13.webp?version=4",
         "portraitUrl": "https://d26oqf9i6fvic.cloudfront.net/commands-new/portraits/13.webp?version=4",
         "keywords": [201],
         "unlockedBy": [
