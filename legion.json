@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.25.01"
+    "contentVersion": "2026.12.26.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -79,6 +79,9 @@
           "orientation": "portrait"
         }
       }
+    },
+    "twoFaceImages": {
+      "upgrades": [142, 413, 20800, 15114, 85, 11865, 23145, 179]
     },
     "cutSheet": {
       "card": {
@@ -45529,13 +45532,109 @@
   },
   "packs": [
     {
-      "id": "7",
-      "name": "AT-ST",
+      "id": "4",
+      "name": "Rebel Troopers",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "6",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "11",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "12",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "16",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "18",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "30",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Stormtroopers",
       "factions": [2],
       "contents": [
         {
           "dataSource": "units",
-          "id": "9",
+          "id": "5",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "18",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "30",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "7",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "19",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "14",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "74-Z Speeder Bikes",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "2",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "1",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "T-47 Airspeeder",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "10",
           "qty": 1
         },
         {
@@ -45550,22 +45649,17 @@
         },
         {
           "dataSource": "upgrades",
-          "id": "22",
+          "id": "27",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "23",
+          "id": "28",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "24",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "25",
+          "id": "29",
           "qty": 1
         }
       ]
@@ -45748,109 +45842,13 @@
       ]
     },
     {
-      "id": "4",
-      "name": "Rebel Troopers",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "6",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "11",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "12",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "16",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "18",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "30",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "9",
-      "name": "Stormtroopers",
+      "id": "7",
+      "name": "AT-ST",
       "factions": [2],
       "contents": [
         {
           "dataSource": "units",
-          "id": "5",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "18",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "30",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "7",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "19",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "14",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "2",
-      "name": "74-Z Speeder Bikes",
-      "factions": [2],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "2",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "1",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "6",
-      "name": "T-47 Airspeeder",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "10",
+          "id": "9",
           "qty": 1
         },
         {
@@ -45865,17 +45863,22 @@
         },
         {
           "dataSource": "upgrades",
-          "id": "27",
+          "id": "22",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "28",
+          "id": "23",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "29",
+          "id": "24",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "25",
           "qty": 1
         }
       ]
@@ -46039,6 +46042,48 @@
       ]
     },
     {
+      "id": "13",
+      "name": "Han Solo",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "15",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "33",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "44",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "43",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "14",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "22",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "23",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "12",
       "name": "Rebel Commandos",
       "factions": [1],
@@ -46086,90 +46131,6 @@
       ]
     },
     {
-      "id": "13",
-      "name": "Han Solo",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "15",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "33",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "44",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "43",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "14",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "22",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "23",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "14",
-      "name": "Boba Fett",
-      "factions": [2],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "16",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "33",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "38",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "43",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "20",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "21",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "29",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "15",
       "name": "Scout Troopers",
       "factions": [2],
@@ -46212,6 +46173,48 @@
         {
           "dataSource": "upgrades",
           "id": "43",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Boba Fett",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "16",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "33",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "38",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "43",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "20",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "21",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "29",
           "qty": 1
         }
       ]
@@ -46271,43 +46274,6 @@
       ]
     },
     {
-      "id": "19",
-      "name": "Imperial Royal Guards",
-      "factions": [2],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "21",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "38",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "46",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "54",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "57",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "58",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "18",
       "name": "Emperor Palpatine",
       "factions": [2],
@@ -46350,13 +46316,13 @@
       ]
     },
     {
-      "id": "23",
-      "name": "Chewbacca",
-      "factions": [1],
+      "id": "19",
+      "name": "Imperial Royal Guards",
+      "factions": [2],
       "contents": [
         {
           "dataSource": "units",
-          "id": "25",
+          "id": "21",
           "qty": 1
         },
         {
@@ -46366,27 +46332,22 @@
         },
         {
           "dataSource": "upgrades",
+          "id": "46",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
           "id": "54",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "43",
+          "id": "57",
           "qty": 1
         },
         {
-          "dataSource": "commands",
-          "id": "28",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "33",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "34",
+          "dataSource": "upgrades",
+          "id": "58",
           "qty": 1
         }
       ]
@@ -46429,6 +46390,48 @@
         {
           "dataSource": "upgrades",
           "id": "58",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Chewbacca",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "25",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "38",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "54",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "43",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "28",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "33",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "34",
           "qty": 1
         }
       ]
@@ -46860,43 +46863,6 @@
       ]
     },
     {
-      "id": "31",
-      "name": "Bossk",
-      "factions": [2],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "34",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "38",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "70",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "42",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "45",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "46",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "30",
       "name": "Sabine Wren",
       "factions": [1],
@@ -46939,6 +46905,43 @@
         {
           "dataSource": "commands",
           "id": "48",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "name": "Bossk",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "34",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "38",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "70",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "42",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "45",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "46",
           "qty": 1
         }
       ]
@@ -47045,80 +47048,6 @@
         {
           "dataSource": "upgrades",
           "id": "114",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "36",
-      "name": "B1 Battle Droids",
-      "factions": [5],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "38",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "94",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "101",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "105",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "106",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "35",
-      "name": "Phase I Clone Troopers",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "37",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "25964",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "93",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "101",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "103",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "108",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "109",
           "qty": 1
         }
       ]
@@ -47321,18 +47250,75 @@
       ]
     },
     {
-      "id": "41",
-      "name": "Droidekas",
+      "id": "36",
+      "name": "B1 Battle Droids",
       "factions": [5],
       "contents": [
         {
           "dataSource": "units",
-          "id": "43",
+          "id": "38",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "99",
+          "id": "94",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "101",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "105",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "106",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "name": "Phase I Clone Troopers",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "37",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "25964",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "93",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "101",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "103",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "108",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "109",
           "qty": 1
         }
       ]
@@ -47371,6 +47357,23 @@
           "dataSource": "upgrades",
           "id": "99",
           "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "name": "Droidekas",
+      "factions": [5],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "43",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "99",
+          "qty": 1
         }
       ]
     },
@@ -47700,104 +47703,20 @@
       ]
     },
     {
-      "id": "56",
-      "name": "Crashed Escape Pod",
-      "factions": [3],
+      "id": "55",
+      "name": "Phase I Clone Troopers Upgrade",
+      "factions": [4],
       "contents": [
         {
           "dataSource": "units",
-          "id": "55",
+          "id": "37",
           "qty": 1
         },
         {
           "dataSource": "units",
-          "id": "56",
+          "id": "25964",
           "qty": 1
         },
-        {
-          "dataSource": "upgrades",
-          "id": "130",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "131",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "65",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "63",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "68",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "70",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "54",
-      "name": "B1 Battle Droids Upgrade",
-      "factions": [5],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "38",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "125",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "126",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "130",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "136",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "137",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "65",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "101",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "53",
-      "name": "Rebel Troopers Upgrade",
-      "factions": [1],
-      "contents": [
         {
           "dataSource": "upgrades",
           "id": "103",
@@ -47805,12 +47724,12 @@
         },
         {
           "dataSource": "upgrades",
-          "id": "123",
+          "id": "127",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "124",
+          "id": "128",
           "qty": 1
         },
         {
@@ -47820,64 +47739,17 @@
         },
         {
           "dataSource": "upgrades",
-          "id": "132",
+          "id": "138",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "133",
+          "id": "139",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
           "id": "101",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "43",
-      "name": "Luke Skywalker Operative",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "46",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "107",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "102",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "33",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "54",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "56",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "60",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "62",
           "qty": 1
         }
       ]
@@ -47930,6 +47802,53 @@
       ]
     },
     {
+      "id": "43",
+      "name": "Luke Skywalker Operative",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "46",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "107",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "102",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "33",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "54",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "56",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "60",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "62",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "44",
       "name": "Darth Vader Operative",
       "factions": [2],
@@ -47977,20 +47896,104 @@
       ]
     },
     {
-      "id": "55",
-      "name": "Phase I Clone Troopers Upgrade",
-      "factions": [4],
+      "id": "54",
+      "name": "B1 Battle Droids Upgrade",
+      "factions": [5],
       "contents": [
         {
           "dataSource": "units",
-          "id": "37",
+          "id": "38",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "125",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "126",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "130",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "136",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "137",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "65",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "101",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "name": "Crashed Escape Pod",
+      "factions": [3],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "55",
           "qty": 1
         },
         {
           "dataSource": "units",
-          "id": "25964",
+          "id": "56",
           "qty": 1
         },
+        {
+          "dataSource": "upgrades",
+          "id": "130",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "131",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "65",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "63",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "68",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "70",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "name": "Rebel Troopers Upgrade",
+      "factions": [1],
+      "contents": [
         {
           "dataSource": "upgrades",
           "id": "103",
@@ -47998,12 +48001,12 @@
         },
         {
           "dataSource": "upgrades",
-          "id": "127",
+          "id": "123",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "128",
+          "id": "124",
           "qty": 1
         },
         {
@@ -48013,17 +48016,54 @@
         },
         {
           "dataSource": "upgrades",
-          "id": "138",
+          "id": "132",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "139",
+          "id": "133",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
           "id": "101",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "name": "B2 Super Battle Droids",
+      "factions": [5],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "52",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "118",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "141",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "148",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "41",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "130",
           "qty": 1
         }
       ]
@@ -48138,38 +48178,111 @@
       ]
     },
     {
-      "id": "48",
-      "name": "B2 Super Battle Droids",
+      "id": "57",
+      "name": "Iden Versio and ID10",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "58",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "143",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "167",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "168",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "129",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "74",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "82",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "83",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "84",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "67",
+      "name": "Vital Assets",
+      "factions": [3],
+      "contents": []
+    },
+    {
+      "id": "50",
+      "name": "AAT Trade Federation Battle Tank",
       "factions": [5],
       "contents": [
         {
           "dataSource": "units",
-          "id": "52",
+          "id": "54",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "118",
+          "id": "99",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "141",
+          "id": "120",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "148",
+          "id": "147",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "149",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "152",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "153",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "154",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
           "id": "41",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "130",
           "qty": 1
         }
       ]
@@ -48270,116 +48383,6 @@
           "qty": 1
         }
       ]
-    },
-    {
-      "id": "50",
-      "name": "AAT Trade Federation Battle Tank",
-      "factions": [5],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "54",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "99",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "120",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "147",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "149",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "152",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "153",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "154",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "41",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "57",
-      "name": "Iden Versio and ID10",
-      "factions": [2],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "58",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "143",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "167",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "168",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "129",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "74",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "82",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "83",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "84",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "67",
-      "name": "Vital Assets",
-      "factions": [3],
-      "contents": []
     },
     {
       "id": "60",
@@ -48605,70 +48608,6 @@
       ]
     },
     {
-      "id": "63",
-      "name": "STAP Riders",
-      "factions": [5],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "69",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "169",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "41",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "99",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "66",
-      "name": "Republic AT-RT",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "70",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "3",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "4",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "99",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "1",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "65",
       "name": "Inferno Squad",
       "factions": [2],
@@ -48716,6 +48655,43 @@
         {
           "dataSource": "upgrades",
           "id": "162",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "name": "Republic AT-RT",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "70",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "3",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "4",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "99",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "1",
           "qty": 1
         }
       ]
@@ -48769,6 +48745,95 @@
           "dataSource": "upgrades",
           "id": "176",
           "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "63",
+      "name": "STAP Riders",
+      "factions": [5],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "69",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "169",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "41",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "99",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "name": "Anakin Skywalker",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "73",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "179",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "183",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "184",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "185",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "8",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "111",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "45",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "87",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "88",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "89",
+          "qty": 1
         }
       ]
     },
@@ -48845,68 +48910,6 @@
         {
           "dataSource": "commands",
           "id": "90",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "71",
-      "name": "Anakin Skywalker",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "73",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "179",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "183",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "184",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "185",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "8",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "111",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "45",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "87",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "88",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "89",
           "qty": 1
         }
       ]
@@ -49299,6 +49302,68 @@
       ]
     },
     {
+      "id": "77",
+      "name": "Jedi Master Yoda",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "1565",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "764",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "191",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "626",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "625",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "184",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "628",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "627",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "256",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "257",
+          "qty": 1
+        },
+        {
+          "dataSource": "commands",
+          "id": "258",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "78",
       "name": "Republic Wookiees",
       "factions": [4],
@@ -49371,95 +49436,6 @@
       ]
     },
     {
-      "id": "77",
-      "name": "Jedi Master Yoda",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "1565",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "764",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "191",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "626",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "625",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "184",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "628",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "627",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "256",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "257",
-          "qty": 1
-        },
-        {
-          "dataSource": "commands",
-          "id": "258",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "82",
-      "name": "Raddaugh Gnasp Fluttercraft",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "1984",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "932",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "919",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "918",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "80",
       "name": "Super Tactical Droid",
       "factions": [5],
@@ -49517,6 +49493,65 @@
       ]
     },
     {
+      "id": "82",
+      "name": "Raddaugh Gnasp Fluttercraft",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "1984",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "932",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "919",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "918",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "name": "NR-N99 Persuader-Class Tank Droid",
+      "factions": [5],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "2109",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "947",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "962",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "961",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "201",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "79",
       "name": "IG-100 MagnaGuards",
       "factions": [5],
@@ -49569,6 +49604,38 @@
       ]
     },
     {
+      "id": "81",
+      "name": "Infantry Support Platform",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "2108",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "960",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "965",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "963",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "964",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "83",
       "name": "DSD1 Dwarf Spider Droid",
       "factions": [5],
@@ -49612,274 +49679,6 @@
           "dataSource": "upgrades",
           "id": "918",
           "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "84",
-      "name": "NR-N99 Persuader-Class Tank Droid",
-      "factions": [5],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "2109",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "947",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "962",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "961",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "201",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "81",
-      "name": "Infantry Support Platform",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "2108",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "960",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "965",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "963",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "964",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "86",
-      "name": "Gar Saxon",
-      "factions": [6],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "4891",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "3006",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2773",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2775",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2774",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2609",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2631",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "88",
-      "name": "Upgrade Card Pack II",
-      "factions": [3],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "5001",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "5000",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "4999",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "4919",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2429",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "103",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "130",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "129",
-          "qty": 4
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "173",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "162",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "172",
-          "qty": 4
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "169",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "180",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "179",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "185",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "201",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "191",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "188",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "184",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "626",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "625",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "628",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "627",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "918",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2609",
-          "qty": 4
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2631",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2697",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2713",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2610",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2800",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2799",
-          "qty": 2
         }
       ]
     },
@@ -50061,6 +49860,210 @@
       ]
     },
     {
+      "id": "88",
+      "name": "Upgrade Card Pack II",
+      "factions": [3],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "5001",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "5000",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "4999",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "4919",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2429",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "103",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "130",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "129",
+          "qty": 4
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "173",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "162",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "172",
+          "qty": 4
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "169",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "180",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "179",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "185",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "201",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "191",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "188",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "184",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "626",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "625",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "628",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "627",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "918",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2609",
+          "qty": 4
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2631",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2697",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2713",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2610",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2800",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2799",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "86",
+      "name": "Gar Saxon",
+      "factions": [6],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "4891",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "3006",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2773",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2775",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2774",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2609",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2631",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "87",
       "name": "Mandalorian Super Commandos",
       "factions": [6],
@@ -50222,6 +50225,18 @@
         {
           "dataSource": "upgrades",
           "id": "2610",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "91",
+      "name": "Swoop Bike Riders",
+      "factions": [6],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "5406",
           "qty": 1
         }
       ]
@@ -50486,14 +50501,124 @@
       ]
     },
     {
-      "id": "91",
-      "name": "Swoop Bike Riders",
-      "factions": [6],
+      "id": "95",
+      "name": "501st Legion",
+      "factions": [4],
       "contents": [
         {
           "dataSource": "units",
-          "id": "5406",
+          "id": "73",
           "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "51",
+          "qty": 2
+        },
+        {
+          "dataSource": "units",
+          "id": "70",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "62",
+          "qty": 3
+        },
+        {
+          "dataSource": "units",
+          "id": "61",
+          "qty": 3
+        },
+        {
+          "dataSource": "units",
+          "id": "25980",
+          "qty": 3
+        },
+        {
+          "dataSource": "units",
+          "id": "25964",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "158",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "164",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "162",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "70",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "163",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "10",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "41",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "157",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "129",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "117",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "144",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "103",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "13",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "15",
+          "qty": 3
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "54",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "140",
+          "qty": 2
         }
       ]
     },
@@ -50616,128 +50741,6 @@
           "dataSource": "upgrades",
           "id": "54",
           "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "95",
-      "name": "501st Legion",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "73",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "51",
-          "qty": 2
-        },
-        {
-          "dataSource": "units",
-          "id": "70",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "62",
-          "qty": 3
-        },
-        {
-          "dataSource": "units",
-          "id": "61",
-          "qty": 3
-        },
-        {
-          "dataSource": "units",
-          "id": "25980",
-          "qty": 3
-        },
-        {
-          "dataSource": "units",
-          "id": "25964",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "158",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "164",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "162",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "70",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "163",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "10",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "41",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "157",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "129",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "117",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "144",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "103",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "13",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "15",
-          "qty": 3
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "54",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "140",
-          "qty": 2
         }
       ]
     },
@@ -51012,23 +51015,6 @@
       ]
     },
     {
-      "id": "108",
-      "name": "Sun Fac and Poggle the Lesser",
-      "factions": [5],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "19105",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "19106",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "112",
       "name": "Bad Batch",
       "factions": [4],
@@ -51081,6 +51067,23 @@
       ]
     },
     {
+      "id": "108",
+      "name": "Sun Fac and Poggle the Lesser",
+      "factions": [5],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "19105",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "19106",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "115",
       "name": "Aqua Droids",
       "factions": [5],
@@ -51093,6 +51096,33 @@
         {
           "dataSource": "upgrades",
           "id": "18179",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "110",
+      "name": "Republic Clone Commandos",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "23656",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "24084",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "15114",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "15012",
           "qty": 1
         }
       ]
@@ -51121,33 +51151,6 @@
           "dataSource": "upgrades",
           "id": "15010",
           "qty": 2
-        }
-      ]
-    },
-    {
-      "id": "110",
-      "name": "Republic Clone Commandos",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "23656",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "24084",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "15114",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "15012",
-          "qty": 1
         }
       ]
     },
@@ -51206,6 +51209,28 @@
       ]
     },
     {
+      "id": "114",
+      "name": "Imperial Riot Control Squad",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "25967",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "16577",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "16579",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "113",
       "name": "Rebel Sleeper Cell",
       "factions": [1],
@@ -51228,23 +51253,40 @@
       ]
     },
     {
-      "id": "114",
-      "name": "Imperial Riot Control Squad",
-      "factions": [2],
+      "id": "117",
+      "name": "Arf Troopers",
+      "factions": [4],
       "contents": [
         {
           "dataSource": "units",
-          "id": "25967",
+          "id": "28861",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "16577",
+          "id": "18477",
           "qty": 1
         },
         {
           "dataSource": "upgrades",
-          "id": "16579",
+          "id": "18476",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "18478",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "118",
+      "name": "Commander & Padawan Ahsoka Tano",
+      "factions": [4],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "29671",
           "qty": 1
         }
       ]
@@ -51552,45 +51594,6 @@
       ]
     },
     {
-      "id": "118",
-      "name": "Commander & Padawan Ahsoka Tano",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "29671",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "117",
-      "name": "Arf Troopers",
-      "factions": [4],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "28861",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "18477",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "18476",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "18478",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "116",
       "name": "LM-432 Crab Droid",
       "factions": [5],
@@ -51865,6 +51868,73 @@
       "contents": []
     },
     {
+      "id": "124",
+      "name": "Customizable Imperial Officer & Agent",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "31668",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "31667",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20268",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20269",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20270",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20271",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20272",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20273",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20274",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20275",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20276",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20277",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "122",
       "name": "Galactic Republic Starter Set",
       "factions": [4],
@@ -51952,73 +52022,6 @@
       ]
     },
     {
-      "id": "124",
-      "name": "Customizable Imperial Officer & Agent",
-      "factions": [2],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "31668",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "31667",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20268",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20269",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20270",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20271",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20272",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20273",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20274",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20275",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20276",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "20277",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "127",
       "name": "Darth Vader & General Veers",
       "factions": [2],
@@ -52031,38 +52034,6 @@
         {
           "dataSource": "units",
           "id": "8",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "126",
-      "name": "Heroes of the Rebellion",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "4",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "15",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "11",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "46",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "25",
           "qty": 1
         }
       ]
@@ -52130,6 +52101,38 @@
         {
           "dataSource": "upgrades",
           "id": "20428",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "126",
+      "name": "Heroes of the Rebellion",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "4",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "15",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "11",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "46",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "25",
           "qty": 1
         }
       ]
@@ -52214,34 +52217,14 @@
       ]
     },
     {
-      "id": "143",
-      "name": "Leaders of the Shadow Collective",
-      "factions": [6],
+      "id": "142",
+      "name": "Imperial Probe Droids",
+      "factions": [2],
       "contents": [
         {
           "dataSource": "units",
-          "id": "4551",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "4891",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2773",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2632",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "2718",
-          "qty": 1
+          "id": "32590",
+          "qty": 2
         }
       ]
     },
@@ -52278,14 +52261,34 @@
       ]
     },
     {
-      "id": "142",
-      "name": "Imperial Probe Droids",
-      "factions": [2],
+      "id": "143",
+      "name": "Leaders of the Shadow Collective",
+      "factions": [6],
       "contents": [
         {
           "dataSource": "units",
-          "id": "32590",
-          "qty": 2
+          "id": "4551",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "4891",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2773",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2632",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "2718",
+          "qty": 1
         }
       ]
     },
@@ -52418,90 +52421,6 @@
       ]
     },
     {
-      "id": "138",
-      "name": "Echo Base Defenders Special Edition",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "11",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "36",
-          "qty": 2
-        },
-        {
-          "dataSource": "units",
-          "id": "35",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "42",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "55",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "131",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "54",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "76",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "16574",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "98",
-          "qty": 2
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "180",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "191",
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": "137",
-      "name": "Han Solo and Luke Skywalker on Tauntauns",
-      "factions": [1],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "32594",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "32593",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "139",
       "name": "Blizzard Force Special Edition",
       "factions": [2],
@@ -52589,6 +52508,90 @@
         {
           "dataSource": "upgrades",
           "id": "15",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "138",
+      "name": "Echo Base Defenders Special Edition",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "11",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "36",
+          "qty": 2
+        },
+        {
+          "dataSource": "units",
+          "id": "35",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "42",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "55",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "131",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "54",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "76",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "16574",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "98",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "180",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "191",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "name": "Han Solo and Luke Skywalker on Tauntauns",
+      "factions": [1],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "32594",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "32593",
           "qty": 1
         }
       ]
@@ -52781,6 +52784,53 @@
       ]
     },
     {
+      "id": "141",
+      "name": "Mandalorian Leaders",
+      "factions": [6],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "33771",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "33795",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "33770",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "33790",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "21729",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "22513",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "22512",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "22510",
+          "qty": 1
+        }
+      ]
+    },
+    {
       "id": "140",
       "name": "Mandalorian Special Edition Army Box",
       "factions": [6],
@@ -52873,53 +52923,6 @@
       ]
     },
     {
-      "id": "141",
-      "name": "Mandalorian Leaders",
-      "factions": [6],
-      "contents": [
-        {
-          "dataSource": "units",
-          "id": "33771",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "33795",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "33770",
-          "qty": 1
-        },
-        {
-          "dataSource": "units",
-          "id": "33790",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "21729",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "22513",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "22512",
-          "qty": 1
-        },
-        {
-          "dataSource": "upgrades",
-          "id": "22510",
-          "qty": 1
-        }
-      ]
-    },
-    {
       "id": "134",
       "name": "Clan Wren Mandalorians",
       "factions": [6],
@@ -52971,6 +52974,197 @@
         {
           "dataSource": "upgrades",
           "id": "21342",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "147",
+      "name": "224th Armored Division Army Box",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "31668",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "31667",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "36899",
+          "qty": 2
+        },
+        {
+          "dataSource": "units",
+          "id": "36806",
+          "qty": 1
+        },
+        {
+          "dataSource": "units",
+          "id": "31",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23982",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23983",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23984",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23968",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23967",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "24030",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "24100",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20268",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "24099",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "24099",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "24098",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20270",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "24097",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20271",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20272",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20273",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20274",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20275",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20276",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "20277",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "88",
+          "qty": 2
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23966",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "149",
+      "name": "Wet-Weather Gear Stormtroopers",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "36806",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23968",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23967",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "148",
+      "name": "Imperial Mudtroopers",
+      "factions": [2],
+      "contents": [
+        {
+          "dataSource": "units",
+          "id": "36899",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23983",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23982",
+          "qty": 1
+        },
+        {
+          "dataSource": "upgrades",
+          "id": "23984",
           "qty": 1
         }
       ]
