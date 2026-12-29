@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.28.05"
+    "contentVersion": "2026.12.28.06"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -4044,24 +4044,28 @@
       "Courage": "https://d26oqf9i6fvic.cloudfront.net/rules-images/courage.svg",
       "Resilience": "https://d26oqf9i6fvic.cloudfront.net/rules-images/armor.svg"
     },
+    "statBars": { "Speed": { "max": 3, "color": "#d12782" } },
     "fields": [
       {
         "property": "defenseDie",
         "label": "Defense",
         "values": { "red": "Red", "white": "White" },
-        "icons": { "red": "https://d26oqf9i6fvic.cloudfront.net/rules-images/red-defense.svg", "white": "https://d26oqf9i6fvic.cloudfront.net/rules-images/white-defense.svg" }
+        "icons": { "red": "https://d26oqf9i6fvic.cloudfront.net/rules-images/red-defense.svg", "white": "https://d26oqf9i6fvic.cloudfront.net/rules-images/white-defense.svg" },
+        "iconTone": "color"
       },
       {
         "property": "defenseSurge",
         "label": "Defense surge",
         "values": { "true": "Block", "false": "" },
-        "icons": { "true": "https://d26oqf9i6fvic.cloudfront.net/rules-images/block.svg" }
+        "icons": { "true": "https://d26oqf9i6fvic.cloudfront.net/rules-images/block.svg" },
+        "iconTone": "dark"
       },
       {
         "property": "attackSurge",
         "label": "Attack surge",
         "values": { "hit": "Hit", "crit": "Critical" },
-        "icons": { "hit": "https://d26oqf9i6fvic.cloudfront.net/rules-images/damage.svg", "crit": "https://d26oqf9i6fvic.cloudfront.net/rules-images/crit.svg" }
+        "icons": { "hit": "https://d26oqf9i6fvic.cloudfront.net/rules-images/damage.svg", "crit": "https://d26oqf9i6fvic.cloudfront.net/rules-images/crit.svg" },
+        "iconTone": "dark"
       }
     ],
     "weapons": {
