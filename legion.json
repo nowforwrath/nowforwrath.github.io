@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.28.03"
+    "contentVersion": "2026.12.28.05"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -4027,6 +4027,7 @@
     },
     "dataSources": ["units"],
     "imageProperty": "portraitUrl",
+    "largeImageProperty": "artUrl",
     "subtitleProperty": "title",
     "showTier": true,
     "figuresProperty": "figures",
@@ -4782,8 +4783,8 @@
         "points": 0,
         "type": 12,
         "keywords": [205, 195, 207, 179, 182],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/142.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/142.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/142.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/142.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -6201,8 +6202,8 @@
         "points": 26,
         "type": 4,
         "keywords": [79],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/413.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/413.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/413.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/413.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -6260,34 +6261,6 @@
         "availableIn": [53]
       },
       {
-        "id": 175,
-        "name": "Beskad Duelist",
-        "points": 24,
-        "type": 4,
-        "keywords": [39],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/175.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/175.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 0
-            },
-            "name": "Vibroblade",
-            "melee": true,
-            "keywords": [],
-            "range": null
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [71]
-      },
-      {
         "id": 22602,
         "name": "Beskad Duelist",
         "points": 30,
@@ -6320,6 +6293,34 @@
         "addsFigures": 1,
         "availableIn": [33773],
         "cardText": "At the start of this unit's Activation, you may exhaust this card. If you do, this unit gains Charge until the end of its Activation."
+      },
+      {
+        "id": 175,
+        "name": "Beskad Duelist",
+        "points": 24,
+        "type": 4,
+        "keywords": [39],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/175.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/175.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 0
+            },
+            "name": "Vibroblade",
+            "melee": true,
+            "keywords": [],
+            "range": null
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [71]
       },
       {
         "id": 4413,
@@ -6873,8 +6874,8 @@
         "points": 25,
         "type": 4,
         "keywords": [192, 9, 31, 11, 205],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20800.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20800.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20800.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20800.webp?version=12",
         "limit": 1,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -8100,8 +8101,8 @@
         "points": 0,
         "type": 12,
         "keywords": [204, 182, 195, 202, 184],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/15114.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/15114.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/15114.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/15114.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
@@ -8639,40 +8640,6 @@
         ]
       },
       {
-        "id": 23968,
-        "name": "DLT-19 Stormtrooper",
-        "points": 18,
-        "type": 4,
-        "keywords": [202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23968.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23968.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 0
-            },
-            "name": "DLT-19 Blaster Rifle",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              }
-            ],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [36806],
-        "ttsName": "DLT-19 Stormtrooper (Wet)"
-      },
-      {
         "id": 7,
         "name": "DLT-19 Stormtrooper",
         "points": 20,
@@ -8752,6 +8719,40 @@
             ]
           }
         ]
+      },
+      {
+        "id": 23968,
+        "name": "DLT-19 Stormtrooper",
+        "points": 18,
+        "type": 4,
+        "keywords": [202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23968.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23968.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 0
+            },
+            "name": "DLT-19 Blaster Rifle",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              }
+            ],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [36806],
+        "ttsName": "DLT-19 Stormtrooper (Wet)"
       },
       {
         "id": 52,
@@ -9128,28 +9129,6 @@
         "cardText": "When this unit is defending against a ranged attack, at the start of the Apply Dodge and Cover step, it may gain 1 suppression token."
       },
       {
-        "id": 19830,
-        "name": "Dug In",
-        "points": 6,
-        "type": [10, 23],
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19830.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19830.webp?version=12",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "requiredProperties": [
-          [
-            {
-              "property": "unitType",
-              "value": 4
-            }
-          ]
-        ],
-        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
-      },
-      {
         "id": 20697,
         "name": "Dug In",
         "points": 6,
@@ -9176,6 +9155,21 @@
         "exhausts": null,
         "unique": null,
         "availableIn": [31668, 31667],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
+      },
+      {
+        "id": 20319,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20319.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20319.webp?version=12",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31669, 31670],
         "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
@@ -9314,18 +9308,25 @@
         "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
-        "id": 20319,
+        "id": 19830,
         "name": "Dug In",
         "points": 6,
-        "type": 10,
+        "type": [10, 23],
         "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20319.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20319.webp?version=12",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19830.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19830.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": null,
-        "availableIn": [31669, 31670],
+        "unique": false,
+        "requiredProperties": [
+          [
+            {
+              "property": "unitType",
+              "value": 4
+            }
+          ]
+        ],
         "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
@@ -9368,8 +9369,8 @@
         "points": 0,
         "type": 12,
         "keywords": [195, 187, 177],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/85.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/85.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/85.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/85.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": true,
         "exhausts": null,
@@ -10644,8 +10645,8 @@
         "points": 15,
         "type": 4,
         "keywords": [206, 187],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/11865.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/11865.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/11865.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/11865.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -11769,6 +11770,50 @@
         "availableIn": [31844, 31845]
       },
       {
+        "id": 20284,
+        "name": "Heavy Blaster Pistol",
+        "points": 12,
+        "type": 12,
+        "keywords": [53, 204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20284.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20284.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 0,
+              "white": 1
+            },
+            "name": "Heavy Blaster Pistol",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              }
+            ],
+            "range": [1, 2]
+          }
+        ],
+        "availableIn": [31669, 31670],
+        "ttsName": "Heavy Blaster Pistol (Rebel)",
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [53]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "53": 2
+        }
+      },
+      {
         "id": 20275,
         "name": "Heavy Blaster Pistol",
         "points": 8,
@@ -11814,50 +11859,6 @@
         "keywordValues": {
           "8": 1,
           "73": 1
-        }
-      },
-      {
-        "id": 20284,
-        "name": "Heavy Blaster Pistol",
-        "points": 12,
-        "type": 12,
-        "keywords": [53, 204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20284.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20284.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 0,
-              "white": 1
-            },
-            "name": "Heavy Blaster Pistol",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 2]
-          }
-        ],
-        "availableIn": [31669, 31670],
-        "ttsName": "Heavy Blaster Pistol (Rebel)",
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [53]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "53": 2
         }
       },
       {
@@ -13296,47 +13297,6 @@
         "cardText": "Exhaust, free card action: Choose another allied unit within range 1. This unit and the chosen unit may each remove up to 1 suppression token. For each suppression token removed in this way, this unit gains 1 surge token."
       },
       {
-        "id": 20841,
-        "name": "Kraken",
-        "points": 24,
-        "type": 4,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20841.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20841.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 1,
-              "white": 1
-            },
-            "name": "Kraken's Blaster",
-            "melee": true,
-            "keywords": [],
-            "range": [1, 3]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [19077],
-        "unavailableWith": [
-          "Kraken",
-          {
-            "id": "20803",
-            "propertyName": "upgrades"
-          }
-        ],
-        "unavailableIn": [
-          [19103]
-        ],
-        "chooseOneKey": "leader",
-        "factions": [1, 2, 4, 5, 20],
-        "cardText": "This unit gains 1 heavy weapon upgrade icon. This unit loses AI.\nWhen this unit attacks, it may upgrade 1 attack die for each miniature from this unit that was previously defeated."
-      },
-      {
         "id": 20803,
         "name": "Kraken",
         "points": 24,
@@ -13376,6 +13336,47 @@
         "chooseOneKey": "leader",
         "factions": [1, 2, 4, 5, 20],
         "cardText": "This unit loses AI and gains 1 heavy weapon upgrade icon.\nOnce per Turn, when this unit makes an attack, it may upgrade 1 attack die for each miniature from this unit that was previously defeated."
+      },
+      {
+        "id": 20841,
+        "name": "Kraken",
+        "points": 24,
+        "type": 4,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20841.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20841.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 1,
+              "white": 1
+            },
+            "name": "Kraken's Blaster",
+            "melee": true,
+            "keywords": [],
+            "range": [1, 3]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [19077],
+        "unavailableWith": [
+          "Kraken",
+          {
+            "id": "20803",
+            "propertyName": "upgrades"
+          }
+        ],
+        "unavailableIn": [
+          [19103]
+        ],
+        "chooseOneKey": "leader",
+        "factions": [1, 2, 4, 5, 20],
+        "cardText": "This unit gains 1 heavy weapon upgrade icon. This unit loses AI.\nWhen this unit attacks, it may upgrade 1 attack die for each miniature from this unit that was previously defeated."
       },
       {
         "id": 16579,
@@ -14560,8 +14561,8 @@
         "points": 5,
         "type": 10,
         "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/179.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/179.webp?version=11",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/179.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/179.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -16330,6 +16331,35 @@
         "availableIn": [40]
       },
       {
+        "id": 23967,
+        "name": "RT-97C Stormtrooper",
+        "points": 20,
+        "type": 4,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23967.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23967.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 0,
+              "white": 3
+            },
+            "name": "RT-97C Blaster Rifle",
+            "melee": false,
+            "keywords": [],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [36806],
+        "ttsName": "RT-97C Stormtrooper (Wet)"
+      },
+      {
         "id": 121,
         "name": "RT-97C Stormtrooper",
         "points": 22,
@@ -16404,35 +16434,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": 23967,
-        "name": "RT-97C Stormtrooper",
-        "points": 20,
-        "type": 4,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23967.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23967.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 0,
-              "white": 3
-            },
-            "name": "RT-97C Blaster Rifle",
-            "melee": false,
-            "keywords": [],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [36806],
-        "ttsName": "RT-97C Stormtrooper (Wet)"
       },
       {
         "id": 90,
@@ -17779,6 +17780,38 @@
         ]
       },
       {
+        "id": 2719,
+        "name": "Super Commando Gunslinger",
+        "points": 30,
+        "type": 4,
+        "keywords": [223],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2719.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2719.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 2
+            },
+            "name": "Dual Blaster Pistols",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 223
+              }
+            ],
+            "range": [1, 2]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [4767]
+      },
+      {
         "id": 22600,
         "name": "Super Commando Gunslinger",
         "points": 30,
@@ -17812,32 +17845,33 @@
         "ttsName": "Super Commando Gunslinger (Saxon)"
       },
       {
-        "id": 2719,
-        "name": "Super Commando Gunslinger",
+        "id": 2717,
+        "name": "Super Commando Marksman",
         "points": 30,
         "type": 4,
-        "keywords": [223],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2719.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2719.webp?version=11",
+        "keywords": [204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2717.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2717.webp?version=11",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": false,
+        "unique": null,
         "weapons": [
           {
             "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 2
+              "red": 1,
+              "black": 1,
+              "white": 0
             },
-            "name": "Dual Blaster Pistols",
-            "melee": true,
+            "name": "Designated Marksman",
+            "melee": false,
             "keywords": [
               {
-                "id": 223
+                "id": 204,
+                "value": 1
               }
             ],
-            "range": [1, 2]
+            "range": [1, 3]
           }
         ],
         "addsFigures": 1,
@@ -17876,39 +17910,6 @@
         "addsFigures": 1,
         "availableIn": [34890],
         "ttsName": "Super Commando Marksman (Saxon)"
-      },
-      {
-        "id": 2717,
-        "name": "Super Commando Marksman",
-        "points": 30,
-        "type": 4,
-        "keywords": [204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2717.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2717.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 0
-            },
-            "name": "Designated Marksman",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 3]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [4767]
       },
       {
         "id": 22854,
@@ -18482,6 +18483,70 @@
         "cardText": "This unit increases its courage by 1."
       },
       {
+        "id": 71,
+        "name": "The Darksaber",
+        "points": 5,
+        "type": 12,
+        "keywords": [42, 4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/71.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/71.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [33, 34887],
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 8],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [42, 4]
+            }
+          ]
+        ]
+      },
+      {
         "id": 6132,
         "name": "The Darksaber",
         "points": 5,
@@ -18524,7 +18589,7 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22612",
+            "id": "22610",
             "propertyName": "upgrades"
           },
           {
@@ -18532,7 +18597,7 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22610",
+            "id": "22612",
             "propertyName": "upgrades"
           }
         ],
@@ -18547,13 +18612,13 @@
         ]
       },
       {
-        "id": 71,
+        "id": 22610,
         "name": "The Darksaber",
-        "points": 5,
+        "points": 10,
         "type": 12,
-        "keywords": [42, 4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/71.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/71.webp?version=12",
+        "keywords": [2, 4, 115, 202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=12",
         "limit": 1,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -18580,15 +18645,16 @@
             "range": null
           }
         ],
-        "availableIn": [33, 34887],
+        "availableIn": [34888],
+        "ttsName": "The Darksaber (Gar)",
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "6132",
+            "id": "71",
             "propertyName": "upgrades"
           },
           {
-            "id": "22612",
+            "id": "6132",
             "propertyName": "upgrades"
           },
           {
@@ -18596,19 +18662,77 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22610",
+            "id": "22612",
             "propertyName": "upgrades"
           }
         ],
-        "factions": [1, 2, 4, 5, 8],
+        "factions": [1, 2, 4, 5, 9, 8],
         "addProperties": [
           [
             {
               "property": "keywords",
-              "value": [42, 4]
+              "value": [2, 4, 115]
             }
           ]
-        ]
+        ],
+        "cardText": "This upgrade may not be included in an army that contains 1 or more Maul Loyalists units."
+      },
+      {
+        "id": 22611,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22611.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22611.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [6179, 34881],
+        "ttsName": "The Darksaber (Din)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8]
       },
       {
         "id": 22612,
@@ -18650,19 +18774,19 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
             "id": "71",
             "propertyName": "upgrades"
           },
           {
-            "id": "22611",
+            "id": "6132",
             "propertyName": "upgrades"
           },
           {
             "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
             "propertyName": "upgrades"
           }
         ],
@@ -18678,129 +18802,6 @@
           ]
         ],
         "cardText": "Allied Mandalorian Trooper units gain Mandalorians Are Stronger Together."
-      },
-      {
-        "id": 22611,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22611.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22611.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [6179, 34881],
-        "ttsName": "The Darksaber (Din)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8]
-      },
-      {
-        "id": 22610,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [2, 4, 115, 202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [34888],
-        "ttsName": "The Darksaber (Gar)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [2, 4, 115]
-            }
-          ]
-        ],
-        "cardText": "This upgrade may not be included in an army that contains 1 or more Maul Loyalists units."
       },
       {
         "id": 2632,
@@ -19540,6 +19541,46 @@
         "cardText": "When this unit makes a ranged attack against an enemy unit within range 2, after that attack is resolved, this unit gains 1 dodge token."
       },
       {
+        "id": 178,
+        "name": "Ursa Wren",
+        "points": 34,
+        "type": 4,
+        "keywords": [42, 192, 205],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/178.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/178.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 1,
+              "white": 1
+            },
+            "name": "Ursa's Blaster",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 205
+              }
+            ],
+            "range": [1, 2]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [71, 72],
+        "unavailableWith": [
+          "Ursa Wren",
+          {
+            "id": "22650",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 8]
+      },
+      {
         "id": 22650,
         "name": "Ursa Wren",
         "points": 25,
@@ -19587,46 +19628,6 @@
           "36": 1
         },
         "cardText": "This unit increases its courage by 1."
-      },
-      {
-        "id": 178,
-        "name": "Ursa Wren",
-        "points": 34,
-        "type": 4,
-        "keywords": [42, 192, 205],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/178.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/178.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 1
-            },
-            "name": "Ursa's Blaster",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 205
-              }
-            ],
-            "range": [1, 2]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [71, 72],
-        "unavailableWith": [
-          "Ursa Wren",
-          {
-            "id": "22650",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 8]
       },
       {
         "id": 146,
@@ -22459,7 +22460,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1.webp?version=1798506474"
       },
       {
         "name": "74-Z Speeder Bikes",
@@ -22541,7 +22543,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/2.webp?version=1798506474"
       },
       {
         "name": "Darth Vader",
@@ -22616,7 +22619,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/3.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/3.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/3.webp?version=1798506474"
       },
       {
         "name": "Luke Skywalker",
@@ -22707,7 +22711,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4.webp?version=1798506474"
       },
       {
         "name": "Stormtroopers",
@@ -22803,7 +22808,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/5.webp?version=1798506475"
       },
       {
         "name": "Rebel Troopers",
@@ -22890,7 +22896,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/6.webp?version=1798506475"
       },
       {
         "name": "Snowtroopers",
@@ -22967,7 +22974,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/7.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/7.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/7.webp?version=1798506475"
       },
       {
         "name": "General Veers",
@@ -23033,7 +23041,8 @@
         "unavailableWith": [
           "General Veers"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/8.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/8.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/8.webp?version=1798506475"
       },
       {
         "name": "AT-ST",
@@ -23115,7 +23124,8 @@
             "range": [1, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/9.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/9.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/9.webp?version=1798506476"
       },
       {
         "name": "T-47 Airspeeder",
@@ -23176,7 +23186,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/10.webp?version=1798251948"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/10.webp?version=1798251948",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/10.webp?version=1798506476"
       },
       {
         "name": "Leia Organa",
@@ -23246,7 +23257,8 @@
         "unavailableWith": [
           "Leia Organa"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/11.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/11.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/11.webp?version=1798506476"
       },
       {
         "name": "Fleet Troopers",
@@ -23308,7 +23320,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/12.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/12.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/12.webp?version=1798506476"
       },
       {
         "name": "Rebel Commandos",
@@ -23377,7 +23390,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/13.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/13.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/13.webp?version=1798506477"
       },
       {
         "name": "Han Solo",
@@ -23455,7 +23469,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/15.webp?version=1798506477"
       },
       {
         "name": "Scout Troopers",
@@ -23531,7 +23546,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/17.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/17.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/17.webp?version=1798506477"
       },
       {
         "name": "1.4 FD Laser Cannon Team",
@@ -23607,7 +23623,8 @@
             "range": [1, 5]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/18.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/18.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/18.webp?version=1798506477"
       },
       {
         "name": "E-Web Heavy Blaster Team",
@@ -23698,7 +23715,8 @@
             "range": [1, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19.webp?version=1798506478"
       },
       {
         "name": "Wookiee Warriors",
@@ -23752,7 +23770,8 @@
           }
         ],
         "ttsName": "Wookiee Warriors Freedom Fighters",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/24.webp?version=1798506479"
       },
       {
         "name": "Chewbacca",
@@ -23843,7 +23862,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25.webp?version=1798506479"
       },
       {
         "name": "Director Orson Krennic",
@@ -23903,7 +23923,8 @@
         "unavailableWith": [
           "Director Orson Krennic"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29.webp?version=1798506480"
       },
       {
         "name": "Imperial Death Troopers",
@@ -23990,7 +24011,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/30.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/30.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/30.webp?version=1798506480"
       },
       {
         "name": "TX-225 GAVw Occupier Tank",
@@ -24088,7 +24110,8 @@
             "range": [1, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/31.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/31.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31.webp?version=1798506480"
       },
       {
         "name": "X-34 Landspeeder",
@@ -24141,7 +24164,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/32.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/32.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32.webp?version=1798506481"
       },
       {
         "name": "Sabine Wren",
@@ -24202,7 +24226,8 @@
           "clanSaxon",
           "clanKryze"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33.webp?version=1798506481"
       },
       {
         "name": "Tauntaun Riders",
@@ -24268,7 +24293,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/35.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/35.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/35.webp?version=1798506481"
       },
       {
         "name": "Rebel Veterans",
@@ -24349,7 +24375,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/36.webp?version=1798251949"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/36.webp?version=1798251949",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/36.webp?version=1798506481"
       },
       {
         "name": "B1 Battle Droids",
@@ -24421,7 +24448,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/38.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/38.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/38.webp?version=1798506482"
       },
       {
         "name": "Shoretroopers",
@@ -24501,7 +24529,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/39.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/39.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/39.webp?version=1798506482"
       },
       {
         "name": "Dewback Rider",
@@ -24554,7 +24583,8 @@
             "range": null
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/40.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/40.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/40.webp?version=1798506482"
       },
       {
         "name": "Obi-Wan Kenobi",
@@ -24625,7 +24655,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/41.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/41.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/41.webp?version=1798506482"
       },
       {
         "name": "Mark II Medium Blaster Trooper",
@@ -24701,7 +24732,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/42.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/42.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/42.webp?version=1798506483"
       },
       {
         "name": "Droidekas",
@@ -24765,7 +24797,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/43.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/43.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/43.webp?version=1798506483"
       },
       {
         "name": "BARC Speeder",
@@ -24874,7 +24907,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/44.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/44.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/44.webp?version=1798506483"
       },
       {
         "name": "General Grievous",
@@ -24963,7 +24997,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/45.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/45.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/45.webp?version=1798506484"
       },
       {
         "name": "Luke Skywalker",
@@ -25034,7 +25069,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/46.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/46.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/46.webp?version=1798506484"
       },
       {
         "name": "Darth Vader",
@@ -25119,7 +25155,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/47.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/47.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/47.webp?version=1798506484"
       },
       {
         "name": "DF-90 Mortar Trooper",
@@ -25193,7 +25230,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/48.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/48.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/48.webp?version=1798506484"
       },
       {
         "name": "Count Dooku",
@@ -25277,7 +25315,8 @@
         "unavailableWith": [
           "Count Dooku"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/49.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/49.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/49.webp?version=1798506485"
       },
       {
         "name": "Clone Captain Rex",
@@ -25344,7 +25383,8 @@
         "unavailableWith": [
           "Clone Captain Rex"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/50.webp?version=1798251929"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/50.webp?version=1798251929",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/50.webp?version=1798506485"
       },
       {
         "name": "B2 Super Battle Droids",
@@ -25415,7 +25455,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/52.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/52.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/52.webp?version=1798506485"
       },
       {
         "name": "Saber-class Tank",
@@ -25494,7 +25535,8 @@
             "range": [1, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/53.webp?version=1798251950"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/53.webp?version=1798251950",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/53.webp?version=1798506485"
       },
       {
         "name": "AAT Battle Tank",
@@ -25577,7 +25619,8 @@
             "range": [2, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/54.webp?version=1798251951"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/54.webp?version=1798251951",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/54.webp?version=1798506486"
       },
       {
         "name": "R2-D2",
@@ -25621,7 +25664,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/55.webp?version=1798251951"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/55.webp?version=1798251951",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/55.webp?version=1798506486"
       },
       {
         "name": "R2-D2",
@@ -25678,7 +25722,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/56.webp?version=1798251944"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/56.webp?version=1798251944",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/56.webp?version=1798506486"
       },
       {
         "name": "Iden Versio",
@@ -25770,7 +25815,8 @@
         "unavailableWith": [
           "Iden Versio"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/58.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/58.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/58.webp?version=1798506487"
       },
       {
         "name": "Padmé Amidala",
@@ -25833,7 +25879,8 @@
         "unavailableWith": [
           "Padmé Amidala"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/60.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/60.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/60.webp?version=1798506487"
       },
       {
         "name": "ARC Troopers",
@@ -25907,7 +25954,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/62.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/62.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/62.webp?version=1798506487"
       },
       {
         "name": "BX-Series Droid Commandos",
@@ -25977,7 +26025,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/64.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/64.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/64.webp?version=1798506488"
       },
       {
         "name": "STAP Riders",
@@ -26040,7 +26089,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/69.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/69.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/69.webp?version=1798506488"
       },
       {
         "name": "AT-RT",
@@ -26124,7 +26174,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/70.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/70.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/70.webp?version=1798506488"
       },
       {
         "name": "Anakin Skywalker",
@@ -26191,7 +26242,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/73.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/73.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/73.webp?version=1798506489"
       },
       {
         "name": "Maul",
@@ -26256,7 +26308,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/74.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/74.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/74.webp?version=1798506489"
       },
       {
         "name": "Clone Commander",
@@ -26321,7 +26374,8 @@
           }
         ],
         "ttsName": "Clone Commander Trained for Leadership",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/75.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/75.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/75.webp?version=1798506490"
       },
       {
         "name": "T-series Tactical Droid",
@@ -26385,7 +26439,8 @@
           }
         ],
         "ttsName": "T-series Tactical Droid Programmed For Strategy",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/76.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/76.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/76.webp?version=1798506490"
       },
       {
         "name": "DRK-1 Sith Probe Droids",
@@ -26443,7 +26498,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/77.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/77.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/77.webp?version=1798506490"
       },
       {
         "name": "Imperial Special Forces",
@@ -26503,7 +26559,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/78.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/78.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/78.webp?version=1798506490"
       },
       {
         "name": "Imperial Special Forces",
@@ -26572,7 +26629,8 @@
             "upgradeIndex": 1
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/79.webp?version=1798251930"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/79.webp?version=1798251930",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/79.webp?version=1798506491"
       },
       {
         "name": "Lando Calrissian",
@@ -26641,7 +26699,8 @@
         "poolBonuses": [
           "extraMercenary"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/80.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/80.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/80.webp?version=1798506491"
       },
       {
         "name": "Yoda",
@@ -26721,7 +26780,8 @@
         "unavailableWith": [
           "Yoda"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/764.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/764.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/764.webp?version=1798506491"
       },
       {
         "name": "LAAT/le Patrol Transport",
@@ -26801,7 +26861,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/771.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/771.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/771.webp?version=1798506492"
       },
       {
         "name": "A-A5 Speeder Truck",
@@ -26838,7 +26899,8 @@
           "79": 5,
           "155": 2
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/772.webp?version=1798251945"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/772.webp?version=1798251945",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/772.webp?version=1798506492"
       },
       {
         "name": "LAAT/le Patrol Transport",
@@ -26910,7 +26972,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/773.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/773.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/773.webp?version=1798506492"
       },
       {
         "name": "Wookiee Warriors",
@@ -26971,7 +27034,8 @@
           }
         ],
         "ttsName": "Wookiee Warriors Kashyyyk Defenders",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1527.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1527.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1527.webp?version=1798506492"
       },
       {
         "name": "Wookiee Warriors",
@@ -27028,7 +27092,8 @@
           }
         ],
         "ttsName": "Wookiee Warriors Kashyyyk Resistance",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1529.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1529.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1529.webp?version=1798506493"
       },
       {
         "name": "Wookiee Warriors",
@@ -27086,7 +27151,8 @@
           }
         ],
         "ttsName": "Wookiee Warriors Noble Fighters",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1563.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1563.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1563.webp?version=1798506493"
       },
       {
         "name": "Chewbacca",
@@ -27178,7 +27244,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1565.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1565.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1565.webp?version=1798506493"
       },
       {
         "name": "IG-100 MagnaGuard",
@@ -27248,7 +27315,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1809.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1809.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1809.webp?version=1798506494"
       },
       {
         "name": "Kraken",
@@ -27329,7 +27397,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1852.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1852.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1852.webp?version=1798506494"
       },
       {
         "name": "Kalani",
@@ -27399,7 +27468,8 @@
         "unavailableWith": [
           "Kalani"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1854.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1854.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1854.webp?version=1798506494"
       },
       {
         "name": "Raddaugh Gnasp Fluttercraft",
@@ -27446,7 +27516,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1984.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1984.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1984.webp?version=1798506495"
       },
       {
         "name": "DSD1 Dwarf Spider Droid",
@@ -27502,7 +27573,8 @@
             "range": null
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2019.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2019.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/2019.webp?version=1798506495"
       },
       {
         "name": "Infantry Support Platform",
@@ -27562,7 +27634,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2108.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2108.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/2108.webp?version=1798506495"
       },
       {
         "name": "Persuader-class Tank Droid",
@@ -27650,7 +27723,8 @@
             "range": [1, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2109.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/2109.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/2109.webp?version=1798506495"
       },
       {
         "name": "Pyke Syndicate Foot Soldiers",
@@ -27753,7 +27827,8 @@
           }
         ],
         "affiliation": "1",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4215.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4215.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4215.webp?version=1798506496"
       },
       {
         "name": "Pyke Syndicate Capo",
@@ -27852,7 +27927,8 @@
           }
         ],
         "affiliation": "1",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4216.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4216.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4216.webp?version=1798506496"
       },
       {
         "name": "Black Sun Enforcers",
@@ -27931,7 +28007,8 @@
           }
         ],
         "affiliation": "2",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4417.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4417.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4417.webp?version=1798506496"
       },
       {
         "name": "Maul",
@@ -27994,7 +28071,8 @@
           }
         ],
         "affiliation": "5",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4551.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4551.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4551.webp?version=1798506497"
       },
       {
         "name": "Black Sun Vigo",
@@ -28059,7 +28137,8 @@
           }
         ],
         "affiliation": "2",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4717.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4717.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4717.webp?version=1798506497"
       },
       {
         "name": "Mandalorian Super Commandos",
@@ -28119,7 +28198,8 @@
           }
         ],
         "affiliation": "5",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4767.webp?version=1798251926"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4767.webp?version=1798251926",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4767.webp?version=1798506497"
       },
       {
         "name": "Gar Saxon",
@@ -28193,7 +28273,8 @@
           "clanKryze"
         ],
         "affiliation": "5",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4891.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4891.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4891.webp?version=1798506497"
       },
       {
         "name": "A-A5 Speeder Truck",
@@ -28231,7 +28312,8 @@
           "155": 2
         },
         "affiliation": "3",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4919.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4919.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4919.webp?version=1798506498"
       },
       {
         "name": "Bossk",
@@ -28333,7 +28415,8 @@
             "upgradeIndex": 0
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4999.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/4999.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/4999.webp?version=1798506498"
       },
       {
         "name": "Boba Fett",
@@ -28436,7 +28519,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5000.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5000.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/5000.webp?version=1798506498"
       },
       {
         "name": "Cad Bane",
@@ -28563,7 +28647,8 @@
             "upgradeIndex": 2
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5001.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5001.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/5001.webp?version=1798506498"
       },
       {
         "name": "Swoop Bike Riders",
@@ -28653,7 +28738,8 @@
             "range": [1, 2]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5406.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5406.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/5406.webp?version=1798506499"
       },
       {
         "name": "Stormtroopers",
@@ -28715,7 +28801,8 @@
           }
         ],
         "ttsName": "Stormtroopers Heavy Response Unit",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5880.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/5880.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/5880.webp?version=1798506499"
       },
       {
         "name": "Boba Fett",
@@ -28800,7 +28887,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6176.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6176.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/6176.webp?version=1798506499"
       },
       {
         "name": "IG-88",
@@ -28886,7 +28974,8 @@
             "upgradeIndex": 1
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6177.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6177.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/6177.webp?version=1798506499"
       },
       {
         "name": "IG-11",
@@ -28981,7 +29070,8 @@
             "upgradeIndex": 1
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6178.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6178.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/6178.webp?version=1798506500"
       },
       {
         "name": "Imperial Dark Troopers",
@@ -29050,7 +29140,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6180.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6180.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/6180.webp?version=1798506500"
       },
       {
         "name": "Clone Commander Cody",
@@ -29126,7 +29217,8 @@
         "unavailableWith": [
           "Clone Commander Cody"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6376.webp?version=1798251927"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/6376.webp?version=1798251927",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/6376.webp?version=1798506500"
       },
       {
         "name": "Moff Gideon",
@@ -29197,7 +29289,8 @@
         "unavailableWith": [
           "Moff Gideon"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/11258.webp?version=1798251928"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/11258.webp?version=1798251928",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/11258.webp?version=1798506501"
       },
       {
         "name": "Asajj Ventress",
@@ -29257,7 +29350,8 @@
         "unavailableWith": [
           "Asajj Ventress"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/13582.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/13582.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/13582.webp?version=1798506501"
       },
       {
         "name": "Ahsoka Tano",
@@ -29320,7 +29414,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15014.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15014.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/15014.webp?version=1798506501"
       },
       {
         "name": "Wicket",
@@ -29413,7 +29508,8 @@
           "Wicket"
         ],
         "affiliation": "7",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15015.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15015.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/15015.webp?version=1798506501"
       },
       {
         "name": "C-3PO",
@@ -29450,7 +29546,8 @@
           "C-3PO"
         ],
         "affiliation": "6",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15016.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15016.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/15016.webp?version=1798506502"
       },
       {
         "name": "Ewok Skirmishers",
@@ -29510,7 +29607,8 @@
           }
         ],
         "affiliation": "7",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15784.webp?version=1798251946"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15784.webp?version=1798251946",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/15784.webp?version=1798506502"
       },
       {
         "name": "Chewbacca",
@@ -29621,7 +29719,8 @@
           }
         ],
         "affiliation": "6",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15969.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/15969.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/15969.webp?version=1798506502"
       },
       {
         "name": "Ewok Slingers",
@@ -29702,7 +29801,8 @@
           }
         ],
         "affiliation": "7",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/16377.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/16377.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/16377.webp?version=1798506503"
       },
       {
         "name": "Logray",
@@ -29762,7 +29862,8 @@
           "Logray"
         ],
         "affiliation": "7",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/16687.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/16687.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/16687.webp?version=1798506503"
       },
       {
         "name": "Major Marquand",
@@ -29864,7 +29965,8 @@
         "unavailableWith": [
           "Major Marquand"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/17348.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/17348.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/17348.webp?version=1798506503"
       },
       {
         "name": "Persuader-class Tank Droid",
@@ -29948,7 +30050,8 @@
           }
         ],
         "ttsName": "Persuader-class Tank Droid Prototype Tank Droid",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19076.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19076.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19076.webp?version=1798506504"
       },
       {
         "name": "IG-100 MagnaGuard",
@@ -30001,7 +30104,8 @@
           }
         ],
         "ttsName": "IG-100 MagnaGuard Prototype Assassin Droids",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19077.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19077.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19077.webp?version=1798506504"
       },
       {
         "name": "Raddaugh Gnasp Fluttercraft",
@@ -30044,7 +30148,8 @@
           }
         ],
         "ttsName": "Raddaugh Gnasp Fluttercraft Attack Craft",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19078.webp?version=1721486783"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19078.webp?version=1721486783",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19078.webp?version=1798506504"
       },
       {
         "name": "Geonosian Warriors",
@@ -30104,7 +30209,8 @@
           }
         ],
         "ttsName": "Geonosian Warriors Soldiers of the Hive",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19103.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19103.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19103.webp?version=1798506504"
       },
       {
         "name": "Sun Fac",
@@ -30174,7 +30280,8 @@
         "unavailableWith": [
           "Sun Fac"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19105.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19105.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19105.webp?version=1798506505"
       },
       {
         "name": "Poggle the Lesser",
@@ -30234,7 +30341,8 @@
         "unavailableWith": [
           "Poggle the Lesser"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19106.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19106.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19106.webp?version=1798506505"
       },
       {
         "name": "Fifth Brother",
@@ -30316,7 +30424,8 @@
         "unavailableWith": [
           "Fifth Brother"
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19108.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19108.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19108.webp?version=1798506505"
       },
       {
         "name": "Seventh Sister",
@@ -30401,7 +30510,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19109.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19109.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19109.webp?version=1798506505"
       },
       {
         "name": "The Bad Batch",
@@ -30491,7 +30601,8 @@
             "upgradeIndex": 4
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23655.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23655.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/23655.webp?version=1798506506"
       },
       {
         "name": "Clone Commandos",
@@ -30574,7 +30685,8 @@
             "upgradeIndex": 2
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23656.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23656.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/23656.webp?version=1798506506"
       },
       {
         "name": "Range Troopers",
@@ -30630,7 +30742,8 @@
             "range": [1, 4]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23657.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/23657.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/23657.webp?version=1798506506"
       },
       {
         "name": "Clone Commandos (DS)",
@@ -30720,7 +30833,8 @@
             "upgradeIndex": 3
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24084.webp?version=1798251923"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24084.webp?version=1798251923",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/24084.webp?version=1798506506"
       },
       {
         "name": "The Bad Batch",
@@ -30811,7 +30925,8 @@
             "upgradeIndex": 3
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25086.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25086.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25086.webp?version=1798506507"
       },
       {
         "name": "Clone Trooper Infantry",
@@ -30906,7 +31021,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25964.webp?version=1798251947"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25964.webp?version=1798251947",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25964.webp?version=1798506507"
       },
       {
         "name": "LM-432 Crab Droid",
@@ -30972,7 +31088,8 @@
             "range": null
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25966.webp?version=1721407056"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25966.webp?version=1721407056",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25966.webp?version=1798506507"
       },
       {
         "name": "Stormtrooper Riot Squad",
@@ -31040,7 +31157,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25967.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25967.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25967.webp?version=1798506508"
       },
       {
         "name": "Rebel Sleeper Cell",
@@ -31126,7 +31244,8 @@
           }
         ],
         "ttsName": "Rebel Sleeper Cell Ready to Strike",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25968.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25968.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25968.webp?version=1798506508"
       },
       {
         "name": "Rebel Commandos",
@@ -31197,7 +31316,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25979.webp?version=1798251944"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25979.webp?version=1798251944",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25979.webp?version=1798506508"
       },
       {
         "name": "ARC Troopers",
@@ -31279,7 +31399,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25980.webp?version=1798251944"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25980.webp?version=1798251944",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25980.webp?version=1798506508"
       },
       {
         "name": "Scout Troopers",
@@ -31358,7 +31479,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25981.webp?version=1798251944"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25981.webp?version=1798251944",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25981.webp?version=1798506509"
       },
       {
         "name": "BX-Series Droid Commandos",
@@ -31430,7 +31552,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25982.webp?version=1798251944"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/25982.webp?version=1798251944",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/25982.webp?version=1798506509"
       },
       {
         "name": "Aqua Droids",
@@ -31491,7 +31614,8 @@
             "range": [1, 3]
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/28382.webp?version=1798502036"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/28382.webp?version=1798502036",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/28382.webp?version=1798506509"
       },
       {
         "name": "ARF Troopers",
@@ -31570,7 +31694,8 @@
             "keywords": [],
             "range": [1, 4]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/28861.webp?version=1798506509"
       },
       {
         "name": "Ahsoka Tano",
@@ -31645,7 +31770,8 @@
             "whenArmyIncludes": [73, 33769],
             "perSourceUnit": 1
           }
-        }
+        },
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29671.webp?version=1798506509"
       },
       {
         "name": "Hondo Ohnaka",
@@ -31751,7 +31877,8 @@
         "unavailableWith": [
           "Hondo Ohnaka"
         ],
-        "affiliation": "3"
+        "affiliation": "3",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29681.webp?version=1798506510"
       },
       {
         "name": "Jyn Erso",
@@ -31835,7 +31962,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29928.webp?version=1798251944"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29928.webp?version=1798251944",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29928.webp?version=1798506510"
       },
       {
         "name": "Cassian Andor",
@@ -31910,7 +32038,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29930.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29930.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29930.webp?version=1798506510"
       },
       {
         "name": "Agent Kallus",
@@ -31974,7 +32103,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29931.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29931.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29931.webp?version=1798506510"
       },
       {
         "name": "K-2SO",
@@ -32039,7 +32169,8 @@
         "tierCounting": {
           "ignoreMaximum": true
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29932.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/29932.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/29932.webp?version=1798506511"
       },
       {
         "name": "Imperial Agent",
@@ -32113,7 +32244,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Imperial Agent Bringing Order to the Galaxy"
+        "ttsName": "Imperial Agent Bringing Order to the Galaxy",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31667.webp?version=1798506511"
       },
       {
         "name": "Imperial Officer",
@@ -32194,7 +32326,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Imperial Officer Ruthless Efficiency"
+        "ttsName": "Imperial Officer Ruthless Efficiency",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31668.webp?version=1798506511"
       },
       {
         "name": "Rebel Officer",
@@ -32259,7 +32392,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Rebel Officer Fighting for Freedom"
+        "ttsName": "Rebel Officer Fighting for Freedom",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31669.webp?version=1798506511"
       },
       {
         "name": "Rebel Agent",
@@ -32328,7 +32462,8 @@
             "range": [1, 2]
           }
         ],
-        "ttsName": "Rebel Agent Defender of Democracy"
+        "ttsName": "Rebel Agent Defender of Democracy",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31670.webp?version=1798506511"
       },
       {
         "name": "Jedi Knight General",
@@ -32388,7 +32523,8 @@
         "keywordValues": {
           "28": 1
         },
-        "ttsName": "Jedi Knight General Strong in the Force"
+        "ttsName": "Jedi Knight General Strong in the Force",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31842.webp?version=1798506512"
       },
       {
         "name": "Jedi Knight",
@@ -32449,7 +32585,8 @@
         "speed": 2,
         "defenseDie": "red",
         "defenseSurge": false,
-        "ttsName": "Jedi Knight Keeper of the Peace"
+        "ttsName": "Jedi Knight Keeper of the Peace",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31843.webp?version=1798506512"
       },
       {
         "name": "Super Tactical Command Droid",
@@ -32523,7 +32660,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Super Tactical Command Droid Command and Control Droid"
+        "ttsName": "Super Tactical Command Droid Command and Control Droid",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31844.webp?version=1798506512"
       },
       {
         "name": "Super Tactical Command Droid",
@@ -32597,7 +32735,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Super Tactical Command Droid Auxiliary Command Droid"
+        "ttsName": "Super Tactical Command Droid Auxiliary Command Droid",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/31845.webp?version=1798506512"
       },
       {
         "name": "General Grievous",
@@ -32703,7 +32842,8 @@
             "propertyName": "units"
           }
         ],
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/32232.webp?version=1798502036"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/32232.webp?version=1798502036",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32232.webp?version=1798506512"
       },
       {
         "name": "Clone Trooper Marksmen",
@@ -32782,7 +32922,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32248.webp?version=1798506513"
       },
       {
         "name": "Grand Admiral Thrawn",
@@ -32842,7 +32983,8 @@
         "ttsName": "Grand Admiral Thrawn Imperial High Command",
         "unavailableWith": [
           "Grand Admiral Thrawn"
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32588.webp?version=1798506513"
       },
       {
         "name": "Grand Moff Tarkin",
@@ -32886,7 +33028,8 @@
         "ttsName": "Grand Moff Tarkin Imperial High Command",
         "unavailableWith": [
           "Grand Moff Tarkin"
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32589.webp?version=1798506513"
       },
       {
         "name": "Imperial Probe Droid",
@@ -32970,7 +33113,8 @@
             "keywords": [],
             "range": [1, 1]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32590.webp?version=1798506513"
       },
       {
         "name": "Weequay Pirates",
@@ -33073,7 +33217,8 @@
             "range": [1, 2]
           }
         ],
-        "affiliation": "3"
+        "affiliation": "3",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32591.webp?version=1798506513"
       },
       {
         "name": "WLO-5 Speeder Tank",
@@ -33203,7 +33348,8 @@
             "range": [1, 3]
           }
         ],
-        "affiliation": "3"
+        "affiliation": "3",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32592.webp?version=1798506513"
       },
       {
         "name": "Luke Skywalker",
@@ -33297,7 +33443,8 @@
             "id": "46",
             "propertyName": "units"
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32593.webp?version=1798506514"
       },
       {
         "name": "Han Solo",
@@ -33381,7 +33528,8 @@
             "id": "15",
             "propertyName": "units"
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32594.webp?version=1798506514"
       },
       {
         "name": "TSMEU-6 Wheel Bikes",
@@ -33460,7 +33608,8 @@
             "whenArmyIncludes": "32232",
             "perSourceUnit": 1
           }
-        }
+        },
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/32595.webp?version=1798506514"
       },
       {
         "name": "Mace Windu",
@@ -33540,7 +33689,8 @@
         "ttsName": "Mace Windu Jedi Council",
         "unavailableWith": [
           "Mace Windu"
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33575.webp?version=1798506514"
       },
       {
         "name": "General Tagge",
@@ -33606,7 +33756,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 3
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33593.webp?version=1798506514"
       },
       {
         "name": "Anakin Skywalker",
@@ -33701,7 +33852,8 @@
             "id": "73",
             "propertyName": "units"
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33769.webp?version=1798506515"
       },
       {
         "name": "Axe Woves",
@@ -33780,7 +33932,8 @@
           "clanSaxon"
         ],
         "affiliation": "1081",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33770.webp?version=1798502036"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33770.webp?version=1798502036",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33770.webp?version=1798506515"
       },
       {
         "name": "Bo-Katan Kryze",
@@ -33857,7 +34010,8 @@
           "clanWren",
           "clanSaxon"
         ],
-        "affiliation": "1081"
+        "affiliation": "1081",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33771.webp?version=1798506515"
       },
       {
         "name": "Clan Kryze Veterans",
@@ -33936,7 +34090,8 @@
         ],
         "ttsName": "Clan Kryze Veterans",
         "affiliation": "1081",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33772.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33772.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33772.webp?version=1798506515"
       },
       {
         "name": "Clan Wren Veterans",
@@ -34009,7 +34164,8 @@
             "perSourceUnit": 1
           }
         },
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33773.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/33773.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33773.webp?version=1798506516"
       },
       {
         "name": "Guerilla Troopers",
@@ -34087,7 +34243,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33774.webp?version=1798506516"
       },
       {
         "name": "Han & Chewie",
@@ -34140,7 +34297,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 1
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33775.webp?version=1798506516"
       },
       {
         "name": "Jedi Knight",
@@ -34227,7 +34385,8 @@
             "range": [1, 3]
           }
         ],
-        "ttsName": "Jedi Knight Mounted Jedi General"
+        "ttsName": "Jedi Knight Mounted Jedi General",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33776.webp?version=1798506516"
       },
       {
         "name": "Ki-Adi-Mundi",
@@ -34289,7 +34448,8 @@
         "ttsName": "Ki-Adi-Mundi Jedi Council",
         "unavailableWith": [
           "Ki-Adi-Mundi"
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33777.webp?version=1798506516"
       },
       {
         "name": "Mandalorian Hunter",
@@ -34419,7 +34579,8 @@
             "upgradeIndex": 6
           }
         ],
-        "affiliation": "1084"
+        "affiliation": "1084",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33787.webp?version=1798506516"
       },
       {
         "name": "Mandalorian Initiates",
@@ -34496,7 +34657,8 @@
             "upgradeIndex": 4
           }
         ],
-        "affiliation": "1084"
+        "affiliation": "1084",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33788.webp?version=1798506517"
       },
       {
         "name": "Mandalorian Leader",
@@ -34586,7 +34748,8 @@
             "upgradeIndex": 7
           }
         ],
-        "affiliation": "1084"
+        "affiliation": "1084",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33789.webp?version=1798506517"
       },
       {
         "name": "Paz Vizsla",
@@ -34661,7 +34824,8 @@
         "unavailableWith": [
           "Paz Vizsla"
         ],
-        "affiliation": "965"
+        "affiliation": "965",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33790.webp?version=1798506517"
       },
       {
         "name": "Plo Koon",
@@ -34720,7 +34884,8 @@
         "ttsName": "Plo Koon Jedi Council",
         "unavailableWith": [
           "Plo Koon"
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33791.webp?version=1798506517"
       },
       {
         "name": "Savage Opress",
@@ -34805,7 +34970,8 @@
             "id": "33793",
             "propertyName": "units"
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33792.webp?version=1798506517"
       },
       {
         "name": "Savage Opress",
@@ -34891,7 +35057,8 @@
             "propertyName": "units"
           }
         ],
-        "affiliation": "5"
+        "affiliation": "5",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33793.webp?version=1798506517"
       },
       {
         "name": "Shaak Ti",
@@ -34951,7 +35118,8 @@
         ],
         "poolBonuses": [
           "extraMercenary"
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33794.webp?version=1798506518"
       },
       {
         "name": "The Armorer",
@@ -35016,7 +35184,8 @@
           "clanKryze",
           "clanSaxon"
         ],
-        "affiliation": "965"
+        "affiliation": "965",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33795.webp?version=1798506518"
       },
       {
         "name": "Mandalorian Warriors",
@@ -35107,7 +35276,8 @@
         "affiliation": "1084",
         "tierCounting": {
           "ignoreMaximum": true
-        }
+        },
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33796.webp?version=1798506518"
       },
       {
         "name": "Mandalorian Warriors",
@@ -35187,7 +35357,8 @@
             "upgradeIndex": 6
           }
         ],
-        "affiliation": "1084"
+        "affiliation": "1084",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/33797.webp?version=1798506518"
       },
       {
         "name": "Geonosian Warriors",
@@ -35245,7 +35416,8 @@
           }
         ],
         "ttsName": "Geonosian Warriors Geonosian Engineers",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34054.webp?version=1798251924"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34054.webp?version=1798251924",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34054.webp?version=1798506518"
       },
       {
         "name": "Din Djarin",
@@ -35353,7 +35525,8 @@
           "clanSaxon"
         ],
         "affiliation": "965",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34881.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34881.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34881.webp?version=1798506519"
       },
       {
         "name": "Rook Kast",
@@ -35411,7 +35584,8 @@
           "clanKryze"
         ],
         "affiliation": "1083",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34886.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34886.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34886.webp?version=1798506519"
       },
       {
         "name": "Sabine Wren",
@@ -35475,7 +35649,8 @@
           "clanKryze"
         ],
         "affiliation": "1082",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34887.webp?version=1798251925"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34887.webp?version=1798251925",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34887.webp?version=1798506519"
       },
       {
         "name": "Gar Saxon",
@@ -35552,7 +35727,8 @@
           "clanKryze"
         ],
         "affiliation": "1083",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34888.webp?version=1798251921"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34888.webp?version=1798251921",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34888.webp?version=1798506519"
       },
       {
         "name": "Ursa Wren",
@@ -35617,7 +35793,8 @@
           "clanKryze"
         ],
         "affiliation": "1082",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34889.webp?version=1798251921"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34889.webp?version=1798251921",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34889.webp?version=1798506520"
       },
       {
         "name": "Super Commandos",
@@ -35678,7 +35855,8 @@
           }
         ],
         "affiliation": "1083",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34890.webp?version=1798251921"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/34890.webp?version=1798251921",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/34890.webp?version=1798506520"
       },
       {
         "name": "B2 Super Rocket Battle Droids",
@@ -35726,7 +35904,8 @@
             ],
             "range": [1, 2]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/35769.webp?version=1798506520"
       },
       {
         "name": "Admiral Trench",
@@ -35801,7 +35980,8 @@
             "elementPropertyName": "upgrades",
             "upgradeIndex": 2
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/35770.webp?version=1798506520"
       },
       {
         "name": "Obi-Wan Kenobi",
@@ -35899,7 +36079,8 @@
             "id": "41",
             "propertyName": "units"
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/36283.webp?version=1798506520"
       },
       {
         "name": "Wet-Weather Gear Stormtroopers",
@@ -35960,7 +36141,8 @@
             ],
             "range": [1, 3]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/36806.webp?version=1798506521"
       },
       {
         "name": "Imperial Mudtroopers",
@@ -36028,7 +36210,8 @@
             "keywords": [],
             "range": [1, 3]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/36899.webp?version=1798506521"
       },
       {
         "name": "Wookiee Chieftain",
@@ -36094,7 +36277,8 @@
           }
         ],
         "ttsName": "Wookiee Chieftain Clan Leader",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37050.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37050.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37050.webp?version=1798506521"
       },
       {
         "name": "Wookiee Warriors",
@@ -36152,7 +36336,8 @@
           }
         ],
         "ttsName": "Wookiee Warriors Treetop Defenders",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37051.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37051.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37051.webp?version=1798506521"
       },
       {
         "name": "Wookiee Warriors",
@@ -36210,7 +36395,8 @@
           }
         ],
         "ttsName": "Wookiee Warriors Fearsome Guardians",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37052.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37052.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37052.webp?version=1798506522"
       },
       {
         "name": "Raddaugh Gnasp Fluttercraft",
@@ -36258,7 +36444,8 @@
           }
         ],
         "ttsName": "Raddaugh Gnasp Fluttercraft Attack Craft",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37053.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37053.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37053.webp?version=1798506522"
       },
       {
         "name": "Stormtrooper Riot Squad",
@@ -36318,7 +36505,8 @@
           }
         ],
         "ttsName": "Stormtrooper Riot Squad Trench Busters",
-        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37054.webp?version=1798251922"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37054.webp?version=1798251922",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37054.webp?version=1798506522"
       },
       {
         "name": "T-65 X-wing Fighter",
@@ -36379,7 +36567,8 @@
             ],
             "range": [1, 2]
           }
-        ]
+        ],
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37056.webp?version=1798506522"
       }
     ],
     "objectives": [
