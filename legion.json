@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.28.07"
+    "contentVersion": "2026.12.29.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -22310,15 +22310,15 @@
         "rules": [
           "An Irregulars Battle Force is part of the Rebel Alliance Faction.",
           "This army may include any number of the **Unseen Saboteur** Upgrade cards.",
-          "Allied {{Corps}} units gain **Field Commander**.",
+          "Allied {{Operative}} units gain **Field Commander**.",
           "Allied units cannot use another unit's {{Courage}} value when determining Panic.",
-          "Allied units that are not within {{Range1}} of an allied {{Corps}} unit cannot be issued Orders, unless they are issuing an Order to themselves.",
+          "Allied units that are not within {{Range1}} of an allied {{Operative}} unit cannot be issued Orders, unless they are issuing an Order to themselves.",
           "You may include 0-1 TX-225 GAVw Occupier Tank, 0-1 WLO-5 Speeder Tank, and 0-1 LAAT/le Patrol Transport units in this army. These units change their Faction to {{Rebel}}.",
           "**Undisciplined:** At the start of each **Activation Phase**, choose up to 2 allied units that have different Ranks and that do not have faceup Order tokens. For each chosen unit, resolve the corresponding effect:",
-          "{{Special Forces}} or {{Heavy}}: The chosen unit may make a Speed-1 Move or, if it is undeployed, may instead gain 1 Dodge token.",
+          "{{Special Forces}} or {{Support}}: The chosen unit may make a Speed-1 Move or, if it is undeployed, may instead gain 1 Dodge token.",
           "{{Corps}}: The chosen unit may gain 1 Dodge token and may make a Free Recover action.",
-          "{{Support}} or {{Flyer}}: The chosen unit may gain 1 Surge token and 1 Dodge token.",
-          "{{Commander}}: Choose 1 POI that is within {{HalfRange}} of the chosen unit. Then roll 5 black attack dice. For each {{Hit}} result in the roll each unit within {{HalfRange}} of the chosen POI gains 1 Suppression token. For each {{Critical}} result in the roll each unit within {{HalfRange}} of the chosen objective gains 1 Suppression token and suffers 1 Wound."
+          "{{Heavy}} or {{Flyer}}: The chosen unit may gain 1 Surge token and 1 Dodge token.",
+          "{{Operative}}: Choose 1 POI that is within {{HalfRange}} of the chosen unit. Then roll 5 black attack dice. For each {{Hit}} result in the roll each unit within {{HalfRange}} of the chosen POI gains 1 Suppression token. For each {{Critical}} result in the roll each unit within {{HalfRange}} of the chosen objective gains 1 Suppression token and suffers 1 Wound."
         ],
         "tierRequirements": {
           "standard": {
