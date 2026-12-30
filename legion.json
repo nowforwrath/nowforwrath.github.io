@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.30.07"
+    "contentVersion": "2026.12.30.08"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -8016,10 +8016,10 @@
         "name": "Concussion Missiles",
         "points": 5,
         "type": 29,
-        "keywords": [],
+        "keywords": [181, 177, 200, 187],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24688.webp?version=2",
         "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24688.webp?version=2",
-        "limit": null,
+        "limit": 2,
         "exhaustsPerTurn": null,
         "exhausts": true,
         "unique": null,
@@ -12885,6 +12885,20 @@
         "cardText": "During the Activation Phase, when an enemy unit starts its Activation within range 1 of this unit, this unit may gain 1 surge token."
       },
       {
+        "id": 24691,
+        "name": "Ion Missiles",
+        "points": 5,
+        "type": 29,
+        "keywords": [181, 178, 202, 203],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/trimmed/24691.webp?version=2",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/24691.webp?version=2",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": true,
+        "unique": null,
+        "requiresTier": [7]
+      },
+      {
         "id": 20429,
         "name": "Jedi Consular",
         "points": 3,
@@ -12933,34 +12947,6 @@
         "cardText": "This unit gains 1 Force upgrade slot."
       },
       {
-        "id": 20431,
-        "name": "Jedi Guardian",
-        "points": 8,
-        "type": 24,
-        "keywords": [2, 204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20431.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20431.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "availableIn": [31842, 31843],
-        "ttsName": "Jedi Guardian (Doctrine)",
-        "factions": [1, 2, 4, 5, 23, 21, 12],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [2]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "204": 1
-        },
-        "cardText": "This unit gains surge: hit. This unit's melee weapons gain Lethal 1."
-      },
-      {
         "id": 18478,
         "name": "Jedi Guardian",
         "points": 22,
@@ -13005,6 +12991,34 @@
             }
           ]
         ]
+      },
+      {
+        "id": 20431,
+        "name": "Jedi Guardian",
+        "points": 8,
+        "type": 24,
+        "keywords": [2, 204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20431.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20431.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "availableIn": [31842, 31843],
+        "ttsName": "Jedi Guardian (Doctrine)",
+        "factions": [1, 2, 4, 5, 23, 21, 12],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [2]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "204": 1
+        },
+        "cardText": "This unit gains surge: hit. This unit's melee weapons gain Lethal 1."
       },
       {
         "id": 32,
@@ -15274,36 +15288,6 @@
         }
       },
       {
-        "id": 24097,
-        "name": "Platoon Commander",
-        "points": 8,
-        "type": 24,
-        "keywords": [8, 145],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=12",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31667],
-        "factions": [22],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [8]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "8": 1
-        },
-        "keywordDetails": {
-          "145": "Imperial Agent"
-        },
-        "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
-      },
-      {
         "id": 20271,
         "name": "Platoon Commander",
         "points": 8,
@@ -15341,38 +15325,34 @@
         "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
       },
       {
-        "id": 150,
-        "name": "Plo Koon",
-        "points": 9,
-        "type": 7,
-        "keywords": [50],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": true,
+        "id": 24097,
+        "name": "Platoon Commander",
+        "points": 8,
+        "type": 24,
+        "keywords": [8, 145],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=12",
+        "limit": 2,
+        "exhaustsPerTurn": null,
         "exhausts": null,
-        "unique": true,
-        "availableIn": [53],
-        "unavailableWith": [
-          "Plo Koon",
-          {
-            "id": "22964",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5],
+        "unique": false,
+        "availableIn": [31667],
+        "factions": [22],
         "addProperties": [
           [
             {
               "property": "keywords",
-              "value": [50]
+              "value": [8]
             }
           ]
         ],
         "keywordValues": {
-          "50": 2
+          "8": 1
         },
-        "cardText": "Exhaust, free card action: This unit gains Agile 2 until the end of its Activation."
+        "keywordDetails": {
+          "145": "Imperial Agent"
+        },
+        "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
       },
       {
         "id": 22964,
@@ -15436,6 +15416,40 @@
           ]
         ],
         "cardText": "When this unit defends against an attack, you may exhaust this card during the Modify Dice step. If you do, cancel up to 2 hit results. At the start of this unit's Activation, ready this card."
+      },
+      {
+        "id": 150,
+        "name": "Plo Koon",
+        "points": 9,
+        "type": 7,
+        "keywords": [50],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": true,
+        "exhausts": null,
+        "unique": true,
+        "availableIn": [53],
+        "unavailableWith": [
+          "Plo Koon",
+          {
+            "id": "22964",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [50]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "50": 2
+        },
+        "cardText": "Exhaust, free card action: This unit gains Agile 2 until the end of its Activation."
       },
       {
         "id": 180,
@@ -15556,10 +15570,10 @@
         "name": "Proton Torpedoes",
         "points": 5,
         "type": 29,
-        "keywords": [],
+        "keywords": [181, 233, 202],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24689.webp?version=2",
         "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24689.webp?version=2",
-        "limit": null,
+        "limit": 2,
         "exhaustsPerTurn": null,
         "exhausts": true,
         "unique": null,
@@ -16211,50 +16225,6 @@
         "cardText": "Reduce this unit's maximum speed by 1."
       },
       {
-        "id": 2718,
-        "name": "Rook Kast",
-        "points": 35,
-        "type": 4,
-        "keywords": [145, 192],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2718.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2718.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 2,
-              "black": 0,
-              "white": 2
-            },
-            "name": "Rook's Blaster Pistols",
-            "melee": true,
-            "keywords": [],
-            "range": [1, 2]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [4767],
-        "unavailableWith": [
-          "Rook Kast",
-          {
-            "id": "22593",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [145]
-            }
-          ]
-        ]
-      },
-      {
         "id": 22593,
         "name": "Rook Kast",
         "points": 25,
@@ -16290,6 +16260,50 @@
             "value": 1083
           }
         ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [145]
+            }
+          ]
+        ]
+      },
+      {
+        "id": 2718,
+        "name": "Rook Kast",
+        "points": 35,
+        "type": 4,
+        "keywords": [145, 192],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2718.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2718.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 2,
+              "black": 0,
+              "white": 2
+            },
+            "name": "Rook's Blaster Pistols",
+            "melee": true,
+            "keywords": [],
+            "range": [1, 2]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [4767],
+        "unavailableWith": [
+          "Rook Kast",
+          {
+            "id": "22593",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8],
         "addProperties": [
           [
             {
@@ -18642,193 +18656,6 @@
         "cardText": "This unit increases its courage by 1."
       },
       {
-        "id": 71,
-        "name": "The Darksaber",
-        "points": 5,
-        "type": 12,
-        "keywords": [42, 4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/71.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/71.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [33, 34887],
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [42, 4]
-            }
-          ]
-        ]
-      },
-      {
-        "id": 22611,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22611.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22611.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [6179, 34881],
-        "ttsName": "The Darksaber (Din)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8]
-      },
-      {
-        "id": 22610,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [2, 4, 115, 202],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [34888],
-        "ttsName": "The Darksaber (Gar)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 9, 8],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [2, 4, 115]
-            }
-          ]
-        ],
-        "cardText": "This upgrade may not be included in an army that contains 1 or more Maul Loyalists units."
-      },
-      {
         "id": 22612,
         "name": "The Darksaber",
         "points": 10,
@@ -18868,11 +18695,7 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
+            "id": "6132",
             "propertyName": "upgrades"
           },
           {
@@ -18880,7 +18703,11 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "6132",
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
             "propertyName": "upgrades"
           }
         ],
@@ -18936,11 +18763,7 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "71",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
+            "id": "22612",
             "propertyName": "upgrades"
           },
           {
@@ -18948,7 +18771,11 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22612",
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
             "propertyName": "upgrades"
           }
         ],
@@ -18958,6 +18785,193 @@
             {
               "property": "keywords",
               "value": [115, 4]
+            }
+          ]
+        ]
+      },
+      {
+        "id": 22610,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [2, 4, 115, 202],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22610.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22610.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [34888],
+        "ttsName": "The Darksaber (Gar)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [2, 4, 115]
+            }
+          ]
+        ],
+        "cardText": "This upgrade may not be included in an army that contains 1 or more Maul Loyalists units."
+      },
+      {
+        "id": 22611,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22611.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22611.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [6179, 34881],
+        "ttsName": "The Darksaber (Din)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8]
+      },
+      {
+        "id": 71,
+        "name": "The Darksaber",
+        "points": 5,
+        "type": 12,
+        "keywords": [42, 4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/71.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/71.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [33, 34887],
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 8],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [42, 4]
             }
           ]
         ]
@@ -19056,37 +19070,6 @@
         ]
       },
       {
-        "id": 24099,
-        "name": "Tip of the Spear",
-        "points": 8,
-        "type": 24,
-        "keywords": [161, 164, 18],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24099.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24099.webp?version=12",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31667, 31668],
-        "factions": [22],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [161, 164, 18]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "18": 1
-        },
-        "keywordDetails": {
-          "161": "Empire Trooper Unit",
-          "164": "Corps Trooper Unit"
-        },
-        "cardText": "When this unit is issued an order, an allied unit within range 1 may remove up to 1 suppression token."
-      },
-      {
         "id": 20269,
         "name": "Tip of the Spear",
         "points": 8,
@@ -19107,6 +19090,37 @@
           }
         ],
         "factions": [1, 2, 4, 5, 10, 19, 17, 7],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [161, 164, 18]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "18": 1
+        },
+        "keywordDetails": {
+          "161": "Empire Trooper Unit",
+          "164": "Corps Trooper Unit"
+        },
+        "cardText": "When this unit is issued an order, an allied unit within range 1 may remove up to 1 suppression token."
+      },
+      {
+        "id": 24099,
+        "name": "Tip of the Spear",
+        "points": 8,
+        "type": 24,
+        "keywords": [161, 164, 18],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24099.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24099.webp?version=12",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31667, 31668],
+        "factions": [22],
         "addProperties": [
           [
             {
@@ -19616,6 +19630,30 @@
         "cardText": "When this unit activates, roll 3 red defense dice. For each block or defense surge result, choose a different friendly unit at range 3. Each chosen unit gains 1 aim token."
       },
       {
+        "id": 24096,
+        "name": "Unseen Saboteur",
+        "points": 5,
+        "type": 24,
+        "keywords": [141, 9],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24096.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24096.webp?version=12",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31670, 31669],
+        "factions": [24],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [141, 9]
+            }
+          ]
+        ],
+        "cardText": "During Setup, choose another allied non-Commander, non-Operative Trooper unit. The chosen unit gains Prepared Position."
+      },
+      {
         "id": 20279,
         "name": "Unseen Saboteur",
         "points": 5,
@@ -19636,30 +19674,6 @@
           }
         ],
         "factions": [1, 2, 4, 5, 13],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [141, 9]
-            }
-          ]
-        ],
-        "cardText": "During Setup, choose another allied non-Commander, non-Operative Trooper unit. The chosen unit gains Prepared Position."
-      },
-      {
-        "id": 24096,
-        "name": "Unseen Saboteur",
-        "points": 5,
-        "type": 24,
-        "keywords": [141, 9],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24096.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24096.webp?version=12",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31670, 31669],
-        "factions": [24],
         "addProperties": [
           [
             {
@@ -19698,46 +19712,6 @@
         "exhausts": null,
         "unique": false,
         "cardText": "When this unit makes a ranged attack against an enemy unit within range 2, after that attack is resolved, this unit gains 1 dodge token."
-      },
-      {
-        "id": 178,
-        "name": "Ursa Wren",
-        "points": 34,
-        "type": 4,
-        "keywords": [42, 192, 205],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/178.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/178.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 1
-            },
-            "name": "Ursa's Blaster",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 205
-              }
-            ],
-            "range": [1, 2]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [71, 72],
-        "unavailableWith": [
-          "Ursa Wren",
-          {
-            "id": "22650",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 8]
       },
       {
         "id": 22650,
@@ -19787,6 +19761,46 @@
           "36": 1
         },
         "cardText": "This unit increases its courage by 1."
+      },
+      {
+        "id": 178,
+        "name": "Ursa Wren",
+        "points": 34,
+        "type": 4,
+        "keywords": [42, 192, 205],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/178.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/178.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 1,
+              "white": 1
+            },
+            "name": "Ursa's Blaster",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 205
+              }
+            ],
+            "range": [1, 2]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [71, 72],
+        "unavailableWith": [
+          "Ursa Wren",
+          {
+            "id": "22650",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 8]
       },
       {
         "id": 146,
@@ -36817,9 +36831,9 @@
           }
         ],
         "upgradeTypes": [27, 28, 29],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/420/37056.webp?version=9",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/37056.webp?version=9",
-        "keywords": [44, 54, 143, 85],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/420/37056.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/37056.webp?version=11",
+        "keywords": [44, 54, 143, 85, 181, 202, 223, 242],
         "figures": 1,
         "id": "37056",
         "unlimited": true,
@@ -36828,15 +36842,18 @@
         "faction": 1,
         "unitType": 1,
         "health": 6,
-        "courage": 4,
+        "courage": null,
         "speed": 3,
         "defenseDie": "red",
         "defenseSurge": false,
+        "resilience": 4,
         "keywordValues": {
           "44": 4,
           "54": 1,
           "85": 3,
-          "143": 1
+          "143": 1,
+          "202": 3,
+          "242": 3
         },
         "weapons": [
           {
@@ -36857,12 +36874,17 @@
               },
               {
                 "id": 223
+              },
+              {
+                "id": 242,
+                "value": 3
               }
             ],
             "range": [1, 2]
           }
         ],
-        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37056.webp?version=1798506522"
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37056.webp?version=1798667590",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37056.webp?version=1798667591"
       },
       {
         "name": "Fang Fighter",
@@ -36919,9 +36941,9 @@
           }
         ],
         "upgradeTypes": [27, 29],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/420/37465.webp?version=2",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/37465.webp?version=2",
-        "keywords": [139, 44, 54, 26, 143, 85, 181, 202, 223],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/420/37465.webp?version=4",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/37465.webp?version=4",
+        "keywords": [139, 44, 54, 26, 143, 85, 181, 202, 223, 242],
         "figures": 1,
         "id": "37465",
         "unlimited": true,
@@ -36936,7 +36958,47 @@
         "defenseSurge": false,
         "resilience": 4,
         "attackSurge": "hit",
-        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37465.webp?version=1798654339"
+        "keywordValues": {
+          "44": 3,
+          "54": 1,
+          "85": 2,
+          "143": 1,
+          "202": 3,
+          "242": 3
+        },
+        "keywordDetails": {
+          "181": "Front"
+        },
+        "weapons": [
+          {
+            "dice": {
+              "red": 3,
+              "black": 1,
+              "white": 1
+            },
+            "name": "Laser Cannons",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 181
+              },
+              {
+                "id": 202,
+                "value": 3
+              },
+              {
+                "id": 223
+              },
+              {
+                "id": 242,
+                "value": 3
+              }
+            ],
+            "range": [1, 2]
+          }
+        ],
+        "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37465.webp?version=1798667564",
+        "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37465.webp?version=1798667564"
       }
     ],
     "objectives": [
