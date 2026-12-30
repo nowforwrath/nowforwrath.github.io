@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.30.01"
+    "contentVersion": "2026.12.30.02"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -181,6 +181,9 @@
     "Squad Leader": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/19.webp?version=6",
     "Helmet": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/25.webp?version=6",
     "Doctrine": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/24.webp?version=6",
+    "Starfighter Pilot": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/27.webp?version=6",
+    "Astromech": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/28.webp?version=6",
+    "Missile": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/29.webp?version=6",
     "Empire": "https://d26oqf9i6fvic.cloudfront.net/factionlogos/2.webp?ver=1",
     "Rebel": "https://d26oqf9i6fvic.cloudfront.net/factionlogos/1.webp?ver=1",
     "Separatist": "https://d26oqf9i6fvic.cloudfront.net/factionlogos/5.webp?ver=1",
@@ -4365,10 +4368,7 @@
                 "21": "DG",
                 "22": "IM",
                 "23": "DI",
-                "26": "HtD",
-                "27": "SF",
-                "28": "AM",
-                "29": "Mi"
+                "26": "HtD"
               },
               "icons": {
                 "1": "https://d26oqf9i6fvic.cloudfront.net/upgradetypes/1.webp?version=6",
@@ -20760,6 +20760,11 @@
                 "tier": 6,
                 "minimum": 0,
                 "maximum": 2
+              },
+              {
+                "tier": 7,
+                "minimum": 0,
+                "maximum": 2
               }
             ]
           },
@@ -20794,6 +20799,11 @@
                 "tier": 6,
                 "minimum": 0,
                 "maximum": 2
+              },
+              {
+                "tier": 7,
+                "minimum": 0,
+                "maximum": 1
               }
             ],            
             "combined": [
@@ -20904,6 +20914,27 @@
               }
             ],
             "unlockedBy": "Unaffiliated"
+          },
+          {
+            "name": "Rule the Skies",
+            "id": "ruleTheSkies",
+            "limits": [
+              {
+                "key": "Unaffiliated",
+                "limit": 2
+              }
+            ],
+            "unlockedBy": "Unaffiliated",
+            "addsTierRequirements": {
+              "units": {
+                "tiers": [
+                  {
+                    "tier": 7,
+                    "maximum": 1
+                  }
+                ]
+              }
+            }
           }
         ],
         "ttsRoot": {
@@ -36775,6 +36806,10 @@
             "tierCounting": {
               "ignoreMinimum": true
             }
+          },
+          {
+            "id": 8,
+            "rank": 7
           }
         ],
         "upgradeTypes": [27, 29],
@@ -42583,6 +42618,10 @@
       {
         "name": "Feats of Valor",
         "definition": "When an allied unit in this army defeats an enemy unit, after the effect is resolved, the allied unit gains 1 Valor token. While a unit has 1 or more Valor tokens, it has DAUNTLESS. While a unit has 2 or more Valor tokens, at the start of each of its Activations it gains 1 Aim token, Dodge token, or Surge token. While a unit has 3 or more Valor tokens, it has EXEMPLAR. These bonuses are cumulative."
+      },
+      {
+        "name": "Rule the Skies",
+        "definition": "Reduce the points cost of Flying Vehicle units in this army by 10 points. Your army may include 1 additional {{Flyer}} unit. {{Commander}} units in this army gain DIRECT: {{Flyer}} UNIT."
       }
     ]
   },
