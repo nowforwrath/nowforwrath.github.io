@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.30.09"
+    "contentVersion": "2026.12.30.10"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -21454,6 +21454,11 @@
                 "tier": 6,
                 "minimum": 0,
                 "maximum": 3
+              },
+              {
+                "tier": 7,
+                "minimum": 0,
+                "maximum": 2
               }
             ],
             "combined": [
@@ -21497,6 +21502,11 @@
                 "tier": 6,
                 "minimum": 0,
                 "maximum": 2
+              },
+              {
+                "tier": 7,
+                "minimum": 0,
+                "maximum": 1
               }
             ],
             "combined": [
@@ -36828,9 +36838,13 @@
           {
             "id": 24,
             "rank": 7
+          },
+          {
+            "id": 13,
+            "rank": 7
           }
         ],
-        "upgradeTypes": [27, 28, 29],
+        "upgradeTypes": [27, 29],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/420/37056.webp?version=11",
         "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/front/37056.webp?version=11",
         "keywords": [44, 54, 143, 85, 181, 202, 223, 242],
