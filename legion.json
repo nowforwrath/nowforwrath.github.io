@@ -5,7 +5,7 @@
   "appVersion": 2,
   "update": {
     "manifestUrl": "https://nowforwrath.github.io/legion.update.json",
-    "contentVersion": "2026.12.30.10"
+    "contentVersion": "2027.01.02.00"
   },
   "credit": [],
   "game": "Star Wars: Legion",
@@ -155,6 +155,10 @@
     }
   },
   "modelsLabel": "Activations",
+  "miniatureList": {
+    "countProperty": "figures",
+    "addedProperty": "addsFigures"
+  },
   "iconLibrary": {
     "Commander": "https://d26oqf9i6fvic.cloudfront.net/ranks/1.png?version=8",
     "Operative": "https://d26oqf9i6fvic.cloudfront.net/ranks/6.png?version=8",
@@ -4900,6 +4904,34 @@
         }
       },
       {
+        "id": 24100,
+        "name": "Academy Trained",
+        "points": 10,
+        "type": 24,
+        "keywords": [95, 6, 151],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24100.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24100.webp?version=12",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31668],
+        "factions": [22],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [95, 6, 151]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "6": 1,
+          "151": 1
+        },
+        "cardText": "Increase this unit's courage by 1."
+      },
+      {
         "id": 20268,
         "name": "Academy Trained",
         "points": 10,
@@ -4920,34 +4952,6 @@
           }
         ],
         "factions": [1, 2, 4, 5, 10, 19, 17, 7],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [95, 6, 151]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "6": 1,
-          "151": 1
-        },
-        "cardText": "Increase this unit's courage by 1."
-      },
-      {
-        "id": 24100,
-        "name": "Academy Trained",
-        "points": 10,
-        "type": 24,
-        "keywords": [95, 6, 151],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24100.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24100.webp?version=12",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31668],
-        "factions": [22],
         "addProperties": [
           [
             {
@@ -5258,6 +5262,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 2,
+        "miniature": "ARF Troopers",
         "availableIn": [28861],
         "modifiedPointsWith": [
           {
@@ -5724,6 +5729,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "B1 Battle Droids",
         "availableIn": [38],
         "modifiedPointsWith": [
           {
@@ -5747,6 +5753,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 7,
+        "miniature": "B1 Battle Droids",
         "availableIn": [38],
         "modifiedPointsWith": [
           {
@@ -5906,6 +5913,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "B2 Super Battle Droids",
         "availableIn": [52],
         "modifiedPointsWith": [
           {
@@ -5929,6 +5937,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 4,
+        "miniature": "B2 Super Battle Droids",
         "availableIn": [52],
         "modifiedPointsWith": [
           {
@@ -5961,6 +5970,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 1,
+        "miniature": "B2 Super Rocket Battle Droids",
         "availableIn": [35769],
         "modifiedPointsWith": [
           {
@@ -6441,6 +6451,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Black Sun Enforcers",
         "availableIn": [4417],
         "modifiedPointsWith": [
           {
@@ -6802,6 +6813,12 @@
             "range": null
           }
         ],
+        "miniatureChanges": [
+          {
+            "quantity": 1,
+            "miniature": "C-3PO"
+          }
+        ],
         "availableIn": [55],
         "ttsName": "C-3PO Human Cyborg Relations",
         "unavailableWith": [
@@ -6836,6 +6853,12 @@
             "melee": true,
             "keywords": [],
             "range": null
+          }
+        ],
+        "miniatureChanges": [
+          {
+            "quantity": 1,
+            "miniature": "C-3PO"
           }
         ],
         "availableIn": [56],
@@ -7739,6 +7762,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Clone Trooper Infantry",
         "availableIn": [25964],
         "modifiedPointsWith": [
           {
@@ -7771,6 +7795,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 5,
+        "miniature": "Clone Trooper Marksmen",
         "availableIn": [32248],
         "modifiedPointsWith": [
           {
@@ -8284,6 +8309,36 @@
         }
       },
       {
+        "id": 24098,
+        "name": "Defend in Depth",
+        "points": 5,
+        "type": 24,
+        "keywords": [161, 141, 61],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24098.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24098.webp?version=12",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31667, 31668],
+        "factions": [22],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [161, 141, 61]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "61": 1
+        },
+        "keywordDetails": {
+          "161": "Emplacement Trooper Unit"
+        },
+        "cardText": "During the End Phase, choose 1 allied Trooper unit within range 1 of this unit. The chosen unit does not remove 1 aim token."
+      },
+      {
         "id": 20270,
         "name": "Defend in Depth",
         "points": 5,
@@ -8304,36 +8359,6 @@
           }
         ],
         "factions": [1, 2, 4, 5, 10, 17, 7],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [161, 141, 61]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "61": 1
-        },
-        "keywordDetails": {
-          "161": "Emplacement Trooper Unit"
-        },
-        "cardText": "During the End Phase, choose 1 allied Trooper unit within range 1 of this unit. The chosen unit does not remove 1 aim token."
-      },
-      {
-        "id": 24098,
-        "name": "Defend in Depth",
-        "points": 5,
-        "type": 24,
-        "keywords": [161, 141, 61],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24098.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24098.webp?version=12",
-        "limit": 2,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31667, 31668],
-        "factions": [22],
         "addProperties": [
           [
             {
@@ -8757,6 +8782,7 @@
           }
         ],
         "addsFigures": 1,
+        "miniature": "DLT-19 Stormtrooper (Wet-Weather Gear)",
         "availableIn": [36806],
         "ttsName": "DLT-19 Stormtrooper (Wet)"
       },
@@ -9216,6 +9242,20 @@
         "cardText": "When this unit is defending against a ranged attack, at the start of the Apply Dodge and Cover step, it may gain 1 suppression token."
       },
       {
+        "id": 20697,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20697.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20697.webp?version=12",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31842, 31843]
+      },
+      {
         "id": 20319,
         "name": "Dug In",
         "points": 6,
@@ -9223,21 +9263,6 @@
         "keywords": [],
         "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20319.webp?version=12",
         "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20319.webp?version=12",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31669, 31670],
-        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
-      },
-      {
-        "id": 24149,
-        "name": "Dug In",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24149.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24149.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
@@ -9366,33 +9391,19 @@
         "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
-        "id": 21987,
+        "id": 24149,
         "name": "Dug In",
         "points": 6,
         "type": 10,
         "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/21987.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/21987.webp?version=12",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24149.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24149.webp?version=12",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": null,
-        "availableIn": [31668, 31667],
+        "availableIn": [31669, 31670],
         "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
-      },
-      {
-        "id": 20697,
-        "name": "Dug In",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/20697.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/20697.webp?version=12",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "availableIn": [31842, 31843]
       },
       {
         "id": 19830,
@@ -9414,6 +9425,21 @@
             }
           ]
         ],
+        "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
+      },
+      {
+        "id": 21987,
+        "name": "Dug In",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/21987.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/21987.webp?version=12",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "availableIn": [31668, 31667],
         "cardText": "While this unit is completely within allied territory and while it does not have a facedown order token, this unit rolls red defense dice instead of white defense dice when rolling its cover pool."
       },
       {
@@ -10157,6 +10183,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 4,
+        "miniature": "Ewok Skirmishers",
         "availableIn": [15784],
         "modifiedPointsWith": [
           {
@@ -10189,6 +10216,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 4,
+        "miniature": "Ewok Slingers",
         "availableIn": [16377],
         "modifiedPointsWith": [
           {
@@ -10547,6 +10575,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Fleet Troopers",
         "availableIn": [12],
         "modifiedPointsWith": [
           {
@@ -10570,6 +10599,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Fleet Troopers",
         "availableIn": [12],
         "modifiedPointsWith": [
           {
@@ -11078,6 +11108,39 @@
         ]
       },
       {
+        "id": 22419,
+        "name": "GALAAR-90 Sniper Rifle",
+        "points": 35,
+        "type": 4,
+        "keywords": [204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22419.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22419.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 1,
+              "white": 0
+            },
+            "name": "GALAAR-90 Sniper Rifle",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              }
+            ],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [33772, 33773, 33796, 34890, 4767]
+      },
+      {
         "id": 22654,
         "name": "GALAAR-90 Sniper Rifle",
         "points": 5,
@@ -11123,39 +11186,6 @@
         "keywordValues": {
           "8": 1
         }
-      },
-      {
-        "id": 22419,
-        "name": "GALAAR-90 Sniper Rifle",
-        "points": 35,
-        "type": 4,
-        "keywords": [204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22419.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22419.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 0
-            },
-            "name": "GALAAR-90 Sniper Rifle",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [33772, 33773, 33796, 34890, 4767]
       },
       {
         "id": 21339,
@@ -11425,6 +11455,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 1,
+        "miniature": "Geonosian Warriors",
         "availableIn": [19103],
         "modifiedPointsWith": [
           {
@@ -11448,6 +11479,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Geonosian Warriors",
         "availableIn": [19103],
         "modifiedPointsWith": [
           {
@@ -11670,6 +11702,12 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": true,
+        "miniatureChanges": [
+          {
+            "quantity": 1,
+            "miniature": "Grogu"
+          }
+        ],
         "availableIn": [6178, 6179, 34881],
         "ttsName": "Grogu The Child (CotW)",
         "unavailableWith": [
@@ -12440,6 +12478,12 @@
             "range": [1, 1]
           }
         ],
+        "miniatureChanges": [
+          {
+            "quantity": 1,
+            "miniature": "Iden's ID10 Seeker Droid"
+          }
+        ],
         "availableIn": [58],
         "ttsName": "Iden's ID10 Seeker Droid",
         "unavailableWith": [
@@ -12602,6 +12646,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 1,
+        "miniature": "Imperial Dark Troopers",
         "availableIn": [6180],
         "modifiedPointsWith": [
           {
@@ -12645,22 +12690,6 @@
         "cardText": "This unit gains surge: hit."
       },
       {
-        "id": 19896,
-        "name": "Imperial March",
-        "points": 6,
-        "type": 10,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19896.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19896.webp?version=12",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [30, 17],
-        "factions": [7],
-        "cardText": "When this unit makes a second move action during its Activation, increase its speed by 1 during that move action.\nAdditionally, when this unit makes a move action during its Activation, you may discard this card. If you do, this unit gains Charge until the end of its Activation."
-      },
-      {
         "id": 19828,
         "name": "Imperial March",
         "points": 6,
@@ -12681,6 +12710,22 @@
           ]
         ],
         "requiresTier": [2],
+        "cardText": "When this unit makes a second move action during its Activation, increase its speed by 1 during that move action.\nAdditionally, when this unit makes a move action during its Activation, you may discard this card. If you do, this unit gains Charge until the end of its Activation."
+      },
+      {
+        "id": 19896,
+        "name": "Imperial March",
+        "points": 6,
+        "type": 10,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/19896.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/19896.webp?version=12",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [30, 17],
+        "factions": [7],
         "cardText": "When this unit makes a second move action during its Activation, increase its speed by 1 during that move action.\nAdditionally, when this unit makes a move action during its Activation, you may discard this card. If you do, this unit gains Charge until the end of its Activation."
       },
       {
@@ -12890,8 +12935,8 @@
         "points": 5,
         "type": 29,
         "keywords": [181, 178, 202, 203],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/trimmed/24691.webp?version=2",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades/24691.webp?version=2",
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24691.webp?version=2",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24691.webp?version=2",
         "limit": null,
         "exhaustsPerTurn": null,
         "exhausts": true,
@@ -14002,6 +14047,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 4,
+        "miniature": "Mandalorian Initiates",
         "availableIn": [33788],
         "modifiedPointsWith": [
           {
@@ -14034,6 +14080,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 1,
+        "miniature": "Mandalorian Super Commandos",
         "availableIn": [4767],
         "addProperties": [
           [
@@ -14444,6 +14491,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 4,
+        "miniature": "Imperial Mudtroopers",
         "availableIn": [36899],
         "modifiedPointsWith": [
           {
@@ -14749,6 +14797,12 @@
             "melee": true,
             "keywords": [],
             "range": [1, 2]
+          }
+        ],
+        "miniatureChanges": [
+          {
+            "quantity": 1,
+            "miniature": "Omega"
           }
         ],
         "availableIn": [25086],
@@ -15288,6 +15342,36 @@
         }
       },
       {
+        "id": 24097,
+        "name": "Platoon Commander",
+        "points": 8,
+        "type": 24,
+        "keywords": [8, 145],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=12",
+        "limit": 2,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31667],
+        "factions": [22],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [8]
+            }
+          ]
+        ],
+        "keywordValues": {
+          "8": 1
+        },
+        "keywordDetails": {
+          "145": "Imperial Agent"
+        },
+        "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
+      },
+      {
         "id": 20271,
         "name": "Platoon Commander",
         "points": 8,
@@ -15325,34 +15409,38 @@
         "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
       },
       {
-        "id": 24097,
-        "name": "Platoon Commander",
-        "points": 8,
-        "type": 24,
-        "keywords": [8, 145],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24097.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24097.webp?version=12",
-        "limit": 2,
-        "exhaustsPerTurn": null,
+        "id": 150,
+        "name": "Plo Koon",
+        "points": 9,
+        "type": 7,
+        "keywords": [50],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": true,
         "exhausts": null,
-        "unique": false,
-        "availableIn": [31667],
-        "factions": [22],
+        "unique": true,
+        "availableIn": [53],
+        "unavailableWith": [
+          "Plo Koon",
+          {
+            "id": "22964",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5],
         "addProperties": [
           [
             {
               "property": "keywords",
-              "value": [8]
+              "value": [50]
             }
           ]
         ],
         "keywordValues": {
-          "8": 1
+          "50": 2
         },
-        "keywordDetails": {
-          "145": "Imperial Agent"
-        },
-        "cardText": "During Setup, choose 1 allied Corps Trooper unit. The chosen unit gains Retinue: Imperial Agent.\nWhile this unit is engaged, it gains surge: critical and defense surge: block if it does not have them."
+        "cardText": "Exhaust, free card action: This unit gains Agile 2 until the end of its Activation."
       },
       {
         "id": 22964,
@@ -15416,40 +15504,6 @@
           ]
         ],
         "cardText": "When this unit defends against an attack, you may exhaust this card during the Modify Dice step. If you do, cancel up to 2 hit results. At the start of this unit's Activation, ready this card."
-      },
-      {
-        "id": 150,
-        "name": "Plo Koon",
-        "points": 9,
-        "type": 7,
-        "keywords": [50],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/150.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/150.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": true,
-        "exhausts": null,
-        "unique": true,
-        "availableIn": [53],
-        "unavailableWith": [
-          "Plo Koon",
-          {
-            "id": "22964",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [50]
-            }
-          ]
-        ],
-        "keywordValues": {
-          "50": 2
-        },
-        "cardText": "Exhaust, free card action: This unit gains Agile 2 until the end of its Activation."
       },
       {
         "id": 180,
@@ -15669,6 +15723,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 1,
+        "miniature": "Pyke Syndicate Foot Soldiers",
         "availableIn": [4215],
         "modifiedPointsWith": [
           {
@@ -15701,6 +15756,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 5,
+        "miniature": "Pyke Syndicate Foot Soldiers",
         "availableIn": [4215],
         "modifiedPointsWith": [
           {
@@ -15857,6 +15913,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 1,
+        "miniature": "Range Troopers",
         "availableIn": [23657],
         "modifiedPointsWith": [
           {
@@ -15903,6 +15960,7 @@
         "exhaustsPerTurn": null,
         "exhausts": null,
         "unique": false,
+        "addsFigures": 1,
         "availableIn": [25968],
         "cardText": "Card action: If this unit is not engaged, choose an unengaged enemy Trooper unit in LOS and roll 1 red attack die. If the result is a critical or surge, the chosen unit suffers 1 wound and gains 1 suppression token."
       },
@@ -15955,6 +16013,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Rebel Troopers",
         "availableIn": [6],
         "modifiedPointsWith": [
           {
@@ -16026,6 +16085,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Rebel Troopers",
         "availableIn": [6],
         "modifiedPointsWith": [
           {
@@ -16058,6 +16118,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Rebel Veterans",
         "availableIn": [36],
         "modifiedPointsWith": [
           {
@@ -16081,6 +16142,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Rebel Veterans",
         "availableIn": [36],
         "modifiedPointsWith": [
           {
@@ -16482,6 +16544,36 @@
         "availableIn": [40]
       },
       {
+        "id": 23967,
+        "name": "RT-97C Stormtrooper",
+        "points": 20,
+        "type": 4,
+        "keywords": [],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23967.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23967.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 0,
+              "white": 3
+            },
+            "name": "RT-97C Blaster Rifle",
+            "melee": false,
+            "keywords": [],
+            "range": [1, 4]
+          }
+        ],
+        "addsFigures": 1,
+        "miniature": "RT-97C Stormtrooper (Wet-Weather Gear)",
+        "availableIn": [36806],
+        "ttsName": "RT-97C Stormtrooper (Wet)"
+      },
+      {
         "id": 121,
         "name": "RT-97C Stormtrooper",
         "points": 22,
@@ -16556,35 +16648,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": 23967,
-        "name": "RT-97C Stormtrooper",
-        "points": 20,
-        "type": 4,
-        "keywords": [],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/23967.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/23967.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 0,
-              "white": 3
-            },
-            "name": "RT-97C Blaster Rifle",
-            "melee": false,
-            "keywords": [],
-            "range": [1, 4]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [36806],
-        "ttsName": "RT-97C Stormtrooper (Wet)"
       },
       {
         "id": 90,
@@ -17062,6 +17125,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Shoretroopers",
         "availableIn": [39],
         "modifiedPointsWith": [
           {
@@ -17085,6 +17149,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Shoretroopers",
         "availableIn": [39],
         "modifiedPointsWith": [
           {
@@ -17285,6 +17350,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Snowtroopers",
         "availableIn": [7],
         "modifiedPointsWith": [
           {
@@ -17308,6 +17374,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Snowtroopers",
         "availableIn": [7],
         "modifiedPointsWith": [
           {
@@ -17634,6 +17701,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 1,
+        "miniature": "Stormtroopers",
         "availableIn": [5, 5880],
         "modifiedPointsWith": [
           {
@@ -17722,6 +17790,7 @@
         "exhausts": null,
         "unique": false,
         "addsFigures": 5,
+        "miniature": "Stormtroopers",
         "availableIn": [5, 5880],
         "modifiedPointsWith": [
           {
@@ -17996,6 +18065,39 @@
         "ttsName": "Super Commando Gunslinger (Saxon)"
       },
       {
+        "id": 2717,
+        "name": "Super Commando Marksman",
+        "points": 30,
+        "type": 4,
+        "keywords": [204],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2717.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2717.webp?version=11",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": null,
+        "weapons": [
+          {
+            "dice": {
+              "red": 1,
+              "black": 1,
+              "white": 0
+            },
+            "name": "Designated Marksman",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              }
+            ],
+            "range": [1, 3]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [4767]
+      },
+      {
         "id": 22601,
         "name": "Super Commando Marksman",
         "points": 30,
@@ -18028,39 +18130,6 @@
         "addsFigures": 1,
         "availableIn": [34890],
         "ttsName": "Super Commando Marksman (Saxon)"
-      },
-      {
-        "id": 2717,
-        "name": "Super Commando Marksman",
-        "points": 30,
-        "type": 4,
-        "keywords": [204],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/2717.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/2717.webp?version=11",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": null,
-        "weapons": [
-          {
-            "dice": {
-              "red": 1,
-              "black": 1,
-              "white": 0
-            },
-            "name": "Designated Marksman",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              }
-            ],
-            "range": [1, 3]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [4767]
       },
       {
         "id": 24696,
@@ -18656,140 +18725,6 @@
         "cardText": "This unit increases its courage by 1."
       },
       {
-        "id": 22612,
-        "name": "The Darksaber",
-        "points": 10,
-        "type": 12,
-        "keywords": [118, 4, 232],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22612.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22612.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [33771],
-        "factions": [8],
-        "ttsName": "The Darksaber (Bo-Katan)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "6132",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          }
-        ],
-        "poolBonuses": [
-          "extraMercenary"
-        ],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [118, 4, 232]
-            }
-          ]
-        ],
-        "cardText": "Allied Mandalorian Trooper units gain Mandalorians Are Stronger Together."
-      },
-      {
-        "id": 6132,
-        "name": "The Darksaber",
-        "points": 5,
-        "type": 12,
-        "keywords": [115, 4, 202, 207],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/6132.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/6132.webp?version=12",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 5,
-              "white": 0
-            },
-            "name": "The Darksaber",
-            "melee": true,
-            "keywords": [
-              {
-                "id": 202,
-                "value": 1
-              },
-              {
-                "id": 207,
-                "value": 1
-              }
-            ],
-            "range": null
-          }
-        ],
-        "availableIn": [11258],
-        "ttsName": "The Darksaber (Gideon)",
-        "unavailableWith": [
-          "The Darksaber",
-          {
-            "id": "22612",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "71",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 8, 7],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [115, 4]
-            }
-          ]
-        ]
-      },
-      {
         "id": 22610,
         "name": "The Darksaber",
         "points": 10,
@@ -18828,7 +18763,7 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "22612",
+            "id": "22611",
             "propertyName": "upgrades"
           },
           {
@@ -18836,11 +18771,11 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22611",
+            "id": "71",
             "propertyName": "upgrades"
           },
           {
-            "id": "71",
+            "id": "22612",
             "propertyName": "upgrades"
           }
         ],
@@ -18894,7 +18829,7 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "22612",
+            "id": "22610",
             "propertyName": "upgrades"
           },
           {
@@ -18902,15 +18837,80 @@
             "propertyName": "upgrades"
           },
           {
+            "id": "71",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 9, 8]
+      },
+      {
+        "id": 6132,
+        "name": "The Darksaber",
+        "points": 5,
+        "type": 12,
+        "keywords": [115, 4, 202, 207],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/6132.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/6132.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [11258],
+        "ttsName": "The Darksaber (Gideon)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
             "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
             "propertyName": "upgrades"
           },
           {
             "id": "71",
             "propertyName": "upgrades"
+          },
+          {
+            "id": "22612",
+            "propertyName": "upgrades"
           }
         ],
-        "factions": [1, 2, 4, 5, 9, 8]
+        "factions": [1, 2, 4, 5, 8, 7],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [115, 4]
+            }
+          ]
+        ]
       },
       {
         "id": 71,
@@ -18950,7 +18950,11 @@
         "unavailableWith": [
           "The Darksaber",
           {
-            "id": "22612",
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
             "propertyName": "upgrades"
           },
           {
@@ -18958,11 +18962,7 @@
             "propertyName": "upgrades"
           },
           {
-            "id": "22610",
-            "propertyName": "upgrades"
-          },
-          {
-            "id": "22611",
+            "id": "22612",
             "propertyName": "upgrades"
           }
         ],
@@ -18975,6 +18975,75 @@
             }
           ]
         ]
+      },
+      {
+        "id": 22612,
+        "name": "The Darksaber",
+        "points": 10,
+        "type": 12,
+        "keywords": [118, 4, 232],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/22612.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/22612.webp?version=12",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 5,
+              "white": 0
+            },
+            "name": "The Darksaber",
+            "melee": true,
+            "keywords": [
+              {
+                "id": 202,
+                "value": 1
+              },
+              {
+                "id": 207,
+                "value": 1
+              }
+            ],
+            "range": null
+          }
+        ],
+        "availableIn": [33771],
+        "factions": [8],
+        "ttsName": "The Darksaber (Bo-Katan)",
+        "unavailableWith": [
+          "The Darksaber",
+          {
+            "id": "22610",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "22611",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "6132",
+            "propertyName": "upgrades"
+          },
+          {
+            "id": "71",
+            "propertyName": "upgrades"
+          }
+        ],
+        "poolBonuses": [
+          "extraMercenary"
+        ],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [118, 4, 232]
+            }
+          ]
+        ],
+        "cardText": "Allied Mandalorian Trooper units gain Mandalorians Are Stronger Together."
       },
       {
         "id": 2632,
@@ -19156,50 +19225,6 @@
         "cardText": "After another allied unit within range 2 of this unit Rallies, but before its Make Actions step, you may exhaust this card. If you do, roll a number of white defense dice equal to this unit's courage. For each block and defense surge result rolled, this unit and the allied unit remove 1 suppression token.\nWhen you would exhaust this card, you may instead discard it. If you do, roll red defense dice instead of white defense dice when resolving this card's effect."
       },
       {
-        "id": 177,
-        "name": "Tristan Wren",
-        "points": 34,
-        "type": 4,
-        "keywords": [204, 187],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/177.webp?version=11",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/177.webp?version=11",
-        "limit": 1,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": true,
-        "weapons": [
-          {
-            "dice": {
-              "red": 0,
-              "black": 2,
-              "white": 0
-            },
-            "name": "Tristan's Blaster",
-            "melee": false,
-            "keywords": [
-              {
-                "id": 204,
-                "value": 1
-              },
-              {
-                "id": 187
-              }
-            ],
-            "range": [1, 3]
-          }
-        ],
-        "addsFigures": 1,
-        "availableIn": [71, 72],
-        "unavailableWith": [
-          "Tristan Wren",
-          {
-            "id": "22608",
-            "propertyName": "upgrades"
-          }
-        ],
-        "factions": [1, 2, 4, 5, 8]
-      },
-      {
         "id": 22608,
         "name": "Tristan Wren",
         "points": 25,
@@ -19251,6 +19276,50 @@
           "62": 2
         },
         "cardText": "Allied Commander units may issue orders to this unit regardless of affiliation."
+      },
+      {
+        "id": 177,
+        "name": "Tristan Wren",
+        "points": 34,
+        "type": 4,
+        "keywords": [204, 187],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/177.webp?version=11",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/177.webp?version=11",
+        "limit": 1,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": true,
+        "weapons": [
+          {
+            "dice": {
+              "red": 0,
+              "black": 2,
+              "white": 0
+            },
+            "name": "Tristan's Blaster",
+            "melee": false,
+            "keywords": [
+              {
+                "id": 204,
+                "value": 1
+              },
+              {
+                "id": 187
+              }
+            ],
+            "range": [1, 3]
+          }
+        ],
+        "addsFigures": 1,
+        "availableIn": [71, 72],
+        "unavailableWith": [
+          "Tristan Wren",
+          {
+            "id": "22608",
+            "propertyName": "upgrades"
+          }
+        ],
+        "factions": [1, 2, 4, 5, 8]
       },
       {
         "id": 19827,
@@ -19630,30 +19699,6 @@
         "cardText": "When this unit activates, roll 3 red defense dice. For each block or defense surge result, choose a different friendly unit at range 3. Each chosen unit gains 1 aim token."
       },
       {
-        "id": 24096,
-        "name": "Unseen Saboteur",
-        "points": 5,
-        "type": 24,
-        "keywords": [141, 9],
-        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24096.webp?version=12",
-        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24096.webp?version=12",
-        "limit": null,
-        "exhaustsPerTurn": null,
-        "exhausts": null,
-        "unique": false,
-        "availableIn": [31670, 31669],
-        "factions": [24],
-        "addProperties": [
-          [
-            {
-              "property": "keywords",
-              "value": [141, 9]
-            }
-          ]
-        ],
-        "cardText": "During Setup, choose another allied non-Commander, non-Operative Trooper unit. The chosen unit gains Prepared Position."
-      },
-      {
         "id": 20279,
         "name": "Unseen Saboteur",
         "points": 5,
@@ -19674,6 +19719,30 @@
           }
         ],
         "factions": [1, 2, 4, 5, 13],
+        "addProperties": [
+          [
+            {
+              "property": "keywords",
+              "value": [141, 9]
+            }
+          ]
+        ],
+        "cardText": "During Setup, choose another allied non-Commander, non-Operative Trooper unit. The chosen unit gains Prepared Position."
+      },
+      {
+        "id": 24096,
+        "name": "Unseen Saboteur",
+        "points": 5,
+        "type": 24,
+        "keywords": [141, 9],
+        "imageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/trimmed/24096.webp?version=12",
+        "highResImageUrl": "https://d26oqf9i6fvic.cloudfront.net/upgrades-new/24096.webp?version=12",
+        "limit": null,
+        "exhaustsPerTurn": null,
+        "exhausts": null,
+        "unique": false,
+        "availableIn": [31670, 31669],
+        "factions": [24],
         "addProperties": [
           [
             {
@@ -20371,6 +20440,7 @@
         "exhausts": null,
         "unique": null,
         "addsFigures": 3,
+        "miniature": "Weequay Pirates",
         "availableIn": [32591],
         "modifiedPointsWith": [
           {
@@ -24007,6 +24077,7 @@
           }
         ],
         "ttsName": "Wookiee Warriors Freedom Fighters",
+        "miniature": "Wookiee Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/24.webp?version=1798251928",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/24.webp?version=1798506479"
       },
@@ -27316,6 +27387,7 @@
           }
         ],
         "ttsName": "Wookiee Warriors Kashyyyk Defenders",
+        "miniature": "Wookiee Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1527.webp?version=1798251925",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1527.webp?version=1798506492"
       },
@@ -27374,6 +27446,7 @@
           }
         ],
         "ttsName": "Wookiee Warriors Kashyyyk Resistance",
+        "miniature": "Wookiee Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1529.webp?version=1798251925",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1529.webp?version=1798506493"
       },
@@ -27433,6 +27506,7 @@
           }
         ],
         "ttsName": "Wookiee Warriors Noble Fighters",
+        "miniature": "Wookiee Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/1563.webp?version=1798251925",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/1563.webp?version=1798506493"
       },
@@ -29083,6 +29157,7 @@
           }
         ],
         "ttsName": "Stormtroopers Heavy Response Unit",
+        "miniature": "Stormtroopers",
         "limits": [
           {
             "key": "battle-force-5-unit-5880",
@@ -30395,6 +30470,7 @@
           }
         ],
         "ttsName": "IG-100 MagnaGuard Prototype Assassin Droids",
+        "miniature": "IG-100 MagnaGuard",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19077.webp?version=1798251947",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19077.webp?version=1798506504"
       },
@@ -30500,6 +30576,7 @@
           }
         ],
         "ttsName": "Geonosian Warriors Soldiers of the Hive",
+        "miniature": "Geonosian Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/19103.webp?version=1798251923",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/19103.webp?version=1798506504"
       },
@@ -31613,6 +31690,7 @@
           }
         ],
         "ttsName": "Rebel Commandos Strike Team",
+        "miniature": "Rebel Commandos",
         "tierCounting": {
           "ignoreMaximum": true
         },
@@ -31696,6 +31774,7 @@
           }
         ],
         "ttsName": "ARC Troopers Strike Team",
+        "miniature": "ARC Troopers",
         "tierCounting": {
           "ignoreMaximum": true
         },
@@ -31776,6 +31855,7 @@
           }
         ],
         "ttsName": "Scout Troopers Strike Team",
+        "miniature": "Scout Troopers",
         "tierCounting": {
           "ignoreMaximum": true
         },
@@ -31849,6 +31929,7 @@
           }
         ],
         "ttsName": "BX-series Droid Commandos Strike Team",
+        "miniature": "BX-Series Droid Commandos",
         "tierCounting": {
           "ignoreMaximum": true
         },
@@ -35562,6 +35643,7 @@
           }
         ],
         "ttsName": "Mandalorian Warriors Fire Support",
+        "miniature": "Mandalorian Warriors",
         "requiredChildren": [
           {
             "id": 22595,
@@ -36654,6 +36736,7 @@
           }
         ],
         "ttsName": "Wookiee Warriors Treetop Defenders",
+        "miniature": "Wookiee Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37051.webp?version=1798251922",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37051.webp?version=1798506521"
       },
@@ -36713,6 +36796,7 @@
           }
         ],
         "ttsName": "Wookiee Warriors Fearsome Guardians",
+        "miniature": "Wookiee Warriors",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37052.webp?version=1798251922",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37052.webp?version=1798506522"
       },
@@ -36823,6 +36907,7 @@
           }
         ],
         "ttsName": "Stormtrooper Riot Squad Trench Busters",
+        "miniature": "Stormtrooper Riot Squad",
         "imageBackUrl": "https://d26oqf9i6fvic.cloudfront.net/new-unit-cards/back/37054.webp?version=1798251922",
         "artUrl": "https://d26oqf9i6fvic.cloudfront.net/units-new/art/37054.webp?version=1798506522"
       },
